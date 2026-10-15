@@ -1,6 +1,6 @@
 # Writing and argument
 
-Twelve of the twenty-five marks on every paper — response to the question, organisation and development, and expression — are decided by how you write, before any content is weighed. This is the only topic examined three times.
+On Papers 3 and 4, three of the five criteria (response to the question, organisation and development, and expression) are decided by how you write: 15 of the 25 marks. On Paper 1, organisation and expression are 10 of the 25. This is the only topic examined in all three papers.
 
 ## Unpack the question first
 
@@ -27,7 +27,7 @@ Then ask two further questions. **Does it contain "and/or"?** If so, choose, and
 | **How does the writer** | Method only. The subject of your sentences should be the writer, the playwright or the director, not the characters. |
 | **Comment on how, and with what effects** | Two obligations: the method, and its effect on the reader or viewer. An answer that names methods without effects answers half the question. |
 | **Compare** | Sustained two-way comparison inside each paragraph, not one text and then the other. Use *whereas*, *by contrast*, *similarly*. |
-| **With this comment in mind** | The quoted comment is a position to test. Say how far it holds, and where it does not. |
+| **With this comment in mind / How far do you agree / How valid is this assessment** | The quoted comment is a position to test. Say how far it holds, and where it does not. All three wordings have been set on Paper 3. |
 
 ## From question to thesis
 
@@ -51,9 +51,9 @@ Place the thesis as the **last sentence of the introduction**, and open it with 
 
 | Move | Function |
 |---|---|
-| **Hook** | A broad, universally applicable claim about some facet of human experience. Not a dictionary definition, not a biography of the author. |
+| **Hook** | In the school's definition, an opening statement that introduces a broad, universally applicable idea about a facet of human experience. For a studied text, relevant context or a critic's view also works. Not a dictionary definition, not praise of the text, not a sweeping claim about all of history, not a biography of the author. |
 | **Transition** | Narrows that claim to this text. **Name the title and the writer, playwright or director accurately here.** Repeating a small phrase from the hook stitches the two sentences together and reads as control. |
-| **Rationale** | A brief indication of the sequence of points to come, in the order they will come. |
+| **Rationale** | A brief indication of the sequence of points to come, in the order they will come. Write it at the level of character, event, relationship or setting. Do not list the devices you will analyse, and avoid *firstly, secondly*. |
 | **Thesis** | The arguable claim, answering the question, in one sentence. |
 
 For a passage-based question, add one further move: one or two sentences placing the extract in the plot. Do not retell the story. No evidence or analysis is needed in the introduction at all.
@@ -64,13 +64,15 @@ Do not open by identifying audience and purpose. It earns nothing.
 
 | Move | Function |
 |---|---|
-| **Point** | A claim that supports the thesis and gives a reason to believe it. Its substance should already have been signalled in the rationale. |
-| **Evidence** | A short quotation or precise textual detail, integrated into your own sentence. |
-| **Analysis** | How the wording, form or technique produces meaning. This moves beyond what is stated to what is implied. |
-| **Explanation** | How that meaning proves the point sentence. |
-| **Link** | How the paragraph advances the thesis and answers the question. |
+| **Point** | A statement of informed opinion that supports the thesis and gives a reason to believe it. Its substance should already have been signalled in the rationale. Open with a discourse marker. |
+| **Evidence** | A direct quotation, contextualised and integrated, that directly illustrates the point. |
+| **Analysis** | An examination of the evidence that moves beyond its superficial meaning and shows how literary or filmic conventions imply further meaning. |
+| **Explanation** | Exactly how the evidence illustrates or proves the point sentence, at the level of theme. |
+| **Link** | How the point and analysis address the question and develop the thesis. Reuse a key word from the question. |
 
-Evidence and analysis **repeat** inside a paragraph: aim for at least two language features from different categories, and three to five short quotations. Point and evidence together carry about a quarter of the weight; the exploration carries the rest. If your paragraph is mostly quotation and summary, the structure itself has capped your mark.
+Evidence and analysis **repeat** inside a paragraph: aim for at least two language features from different categories, and three to five short quotations. The school's shorthand is **P.E.E.: Point, Evidence, Explore**, with point and evidence carrying 25% of the weight and exploration 75%. If your paragraph is mostly quotation and summary, the structure itself has capped your mark.
+
+**The colon trick.** When a point sentence leans on a vague abstract noun or adjective, add a colon and say exactly what you mean: *Othello is presented as insecure: he believes, at some level, that an outsider can never be good enough for a Venetian wife.*
 
 A template for the link sentence:
 
@@ -80,7 +82,9 @@ Every paragraph must pass through three levels: **language → literary or filmi
 
 ## Embedding quotations
 
-Three legal methods. Never let a quotation stand as its own sentence.
+The school's rule is **SICK**: every quotation should be **S**elective (only the words you will analyse), **I**ntegrated (inside your own sentence), **C**ontextualised (who says it, when and why) and given with **K**nowledge of purpose (signal why you are using it).
+
+Three legal methods of integration. Never let a quotation stand as its own sentence.
 
 | Method | Form | Example |
 |---|---|---|
@@ -121,7 +125,9 @@ Concession is not weakness; on *to what extent* and *discuss* questions it is wh
 
 - **Concede and qualify.** *It is true that the speaker's grief appears to resolve in the final stanza; the half rhyme, however, withholds the closure the sense asserts.*
 - **Name a competing reading and adjudicate.** *The gesture may equally register habit rather than fear; the surrounding paragraph's repeated conditionals make the second reading harder to sustain.*
-- **Argue against the premise.** If a question asserts something the text does not support — that characters interest us only when they transform, for instance — say so, and build the essay on the better claim. Examiners reward engagement with the premise, not obedience to it.
+- **Argue against the premise.** If a question asserts something the text does not support (that characters interest us only when they transform, for instance), say so, and build the essay on the better claim. Examiners reward engagement with the premise, not obedience to it.
+
+**Quoted critics.** Paper 3 general questions often quote a critic, such as Coleridge on Iago's *"motiveless malignity"*. The school's essay guide gives three options: wholesale agreement, wholesale disagreement, or **agreement with qualifications**. The third scores best. Test the claim against all the characters and every stage of the play, and ask whether its language is too strong or too weak.
 
 Concession markers to use deliberately: *Although*, *While it is true that*, *Even though*, *It may well be that… however*, *Regardless of the fact that*, *Nonetheless*, *Be that as it may*.
 
@@ -129,12 +135,12 @@ Concession markers to use deliberately: *Although*, *While it is true that*, *Ev
 
 Two moves, and nothing else.
 
-1. **Summation** — the thesis restated as something you have now demonstrated, in different words from the introduction.
-2. **Widening** — what the text, and the broad idea it yields, finally argues in moral or philosophical terms.
+1. **Summation**: a brief restatement of the thesis as something you have now demonstrated, in different words from the introduction, reusing key words of the question.
+2. **Contemporary connect**: how the text, and the broad idea it yields, is relevant to the reader in a moral or philosophical way.
 
 Rules: introduce no new evidence; repeat no sentence verbatim; keep it to three or four sentences; and write it even if a body paragraph is unfinished. The conclusion is the last thing the marker reads before deciding the grade.
 
-For a historical text, the widening should be contemporary **to the writer** — a Jacobean audience for a Jacobean play. Anachronistic comparisons to the present are a named fault. For a film set in one period and made in another, you have two legitimate contexts; say which one you mean.
+Any historical context you use should be contemporary **to the writer**: a Jacobean audience for a Jacobean play. Anachronistic comparisons to current events are a named fault; the connection is to a moral or philosophical idea, not to the news. For a film set in one period and made in another, you have two legitimate contexts; say which one you mean.
 
 ## Register and sentence variety
 
@@ -143,8 +149,8 @@ For a historical text, the widening should be contemporary **to the writer** —
 - **Present tense for the text, past tense for history.** Iago *manipulates*; the play *was first performed* in 1604.
 - **Titles italicised** (underlined in handwriting). A play has a playwright, a film has a director, a novel has a novelist. Never "the author of the film", never "the book".
 - **Avoid vague praise** — *strong imagery, effective scene, powerfully written, interesting, important*. These are unsubstantiated and read as filler.
-- **Avoid assertion adverbs** used instead of argument — *clearly, obviously, undoubtedly*.
-- **Never write "this quote shows".** Name the device and describe its mechanism: *this metaphor compares… and the effect is to…*; or use a precise verb — *conveys, connotes, intimates, evinces, exposes, elucidates, undercuts*.
+- **Do not let emphasis words replace argument.** *Clearly, undoubtedly* and *without question* are on the school's list of emphasis markers, but only after the evidence has earned them. Never use them in place of analysis.
+- **Never write "this quote shows".** The school's advice is that you need never write the words *quote* or *theme* at all. Name the device and describe its mechanism: *A simile compares… and the effect is to highlight…*; or use a precise verb such as *conveys, connotes, intimates, evinces, exposes, elucidates* or *undercuts*.
 - **Vary sentence length on purpose.** A long accumulating sentence followed by a short declarative gives the short one force. Three long sentences in a row lose the reader; three short ones sound like notes.
 - **Only non-living things can be personified.** A human character cannot be personified.
 - **Spell names and titles correctly.** Drill them: *Othello*, *Desdemona*, *Iago*, *Emilia*, *Cassio*, *Brabantio*, *Roderigo*, *Bianca*, *Cyprus*. A misspelt title costs expression marks on sight.
@@ -159,7 +165,9 @@ Discourse markers, chosen for the relationship you actually mean:
 | Cause and effect | Consequently, Therefore, Thus, Accordingly, Hence, As a result, Since |
 | Illustration | For instance, As illustrated, Notably, In the case of |
 | Emphasis | Above all, Significantly, Crucially, In truth |
-| Conclusion | Ultimately, In summation, On the whole, To conclude |
+| Conclusion | Ultimately, In summation, On the whole, To conclude, As discussed |
+
+The school's full lists of discourse markers, analysis phrases and author-intention verbs are in [TERMS.md](English-Terms).
 
 ## Timing a 25-mark hour
 
@@ -171,7 +179,7 @@ Discourse markers, chosen for the relationship you actually mean:
 | 52–57 | Conclusion — summation and widening. Never rush it. |
 | 57–60 | Proofread for the four killers: comma splices, contractions, tense slippage, and misspelt names or titles. |
 
-Seven minutes of planning is not time lost. An essay with a thesis and an ordered rationale cannot drift, and drift is what the response-to-question and organisation criteria penalise. Treat **four body paragraphs** as the working target and three as the floor; a three-paragraph answer reads as underdeveloped at this level.
+Seven minutes of planning is not time lost. An essay with a thesis and an ordered rationale cannot drift, and drift is what the response-to-question and organisation criteria penalise. Aim for **about 650 words**, the school's target for the hour. Treat **four body paragraphs** as the working target and three as the minimum; the school's exemplar commentary uses four in 644 words. The literature-essay schedule ties its top expression bands to essays of over 600 words.
 
 If you run out of time mid-paragraph, stop and write the conclusion. A complete argument with a thin fourth paragraph outscores an incomplete one.
 
@@ -187,7 +195,7 @@ If you run out of time mid-paragraph, stop and write the conclusion. A complete 
 | Comma splices and contractions | Direct expression marks | Proofread the last three minutes for these two faults only |
 | Answering the question you prepared | Excellent expression cannot reach full marks on irrelevant material | Re-angle prepared material onto the printed focus noun |
 | Ignoring half the question | Loses the second obligation entirely | Underline *and/or*, *to what extent*, *and with what effects* |
-| Using the printed passage in a general answer | Explicitly prohibited on the 2025 paper | Answer from memory; keep the extract closed |
+| Using the printed passage in a general answer | Explicitly prohibited on every past Paper 3 | Answer from memory; keep the extract closed |
 | Anachronistic conclusions | A named fault | Widen to the writer's own moment |
 | No conclusion | Loses the final impression and the organisation marks | Fix the conclusion at minute 52 regardless of what is unfinished |
 | Writing about characters as real people | Misses the method the question asks for | Make the writer or director the subject of the sentence |

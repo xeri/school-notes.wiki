@@ -24,6 +24,8 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Voluntary migration** — a move the migrant chooses to make, usually for work or family.
 **Forced migration** — a move the migrant has no real choice about, caused by conflict, persecution or disaster.
 **Refugee** — a person who has fled their own country because of a well-founded fear of persecution, conflict or disaster.
+**Asylum seeker** — a person who has applied for refugee status in another country and is awaiting a decision.
+**Climate refugee** — a person forced to move by the effects of climate change, such as sea-level rise or worsening floods.
 **Internally displaced person** — a person forced to leave home but still within their own country.
 **Push factor** — a negative condition at the origin encouraging a person to leave.
 **Pull factor** — an attractive condition at the destination encouraging a person to move there.
@@ -32,6 +34,7 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Remittance** — money sent home by a migrant to family in the source area.
 
 **Demographic Transition Model** — a model describing the change in birth rate, death rate and total population as a country develops, in five stages.
+**Natural decrease** — a fall in population because the death rate exceeds the birth rate.
 **Population pyramid (age/sex pyramid)** — a pair of back-to-back horizontal bar graphs showing the proportion of males and females in each age group.
 **Dependency ratio** — the number of young and elderly dependants per 100 people of working age.
 **Youthful population** — a population with a high proportion of under-15s, caused by high birth and fertility rates.
@@ -64,20 +67,26 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Gentrification** — the buying and improvement of inner-city property by higher-income residents, raising prices and displacing poorer ones.
 **Central business district (CBD)** — the commercial and administrative core of a city, with the highest land values and accessibility.
 **Bid-rent theory** — the principle that land value falls with distance from the city centre, and that the activity able to pay most for accessibility occupies the centre.
+**Burgess model** — a model of an HIC city as concentric rings around the CBD: zone of transition, low-income housing, medium-income housing, high-income commuter zone.
+**Hoyt model** — a model of an HIC city as sectors radiating from the CBD along transport routes, with industry and low-income housing following one corridor.
+**Core–frame model** — a model of the CBD as an intensively used core of shops, offices and banks surrounded by a frame of car parks, transport terminals, warehousing and workshops.
+**Latin American city model** — a model of an LIC or MIC city with a CBD, a commercial spine and élite housing sector, zones of maturity and in-situ accretion, and peripheral squatter settlements.
 **Inner city** — the older zone just outside the CBD, typically of 19th-century housing and obsolete industry.
 **Rural–urban fringe** — the transition zone where the built-up area meets open countryside.
 **Urban sprawl** — the uncontrolled outward spread of a built-up area onto surrounding land.
 **Greenfield site** — undeveloped land on the edge of a built-up area.
 **Brownfield site** — previously developed land available for reuse.
 **Intensification** — increasing the number of dwellings within the existing urban area rather than expanding outwards.
-**Squatter settlement (informal settlement)** — an area of self-built housing erected without legal title to the land or planning permission.
+**Squatter settlement (informal settlement)** — an area of self-built housing erected without legal title to the land or planning permission; called favelas in Brazil.
+**Megacity** — an urban area with more than 10 million people.
+**Self-help scheme** — a scheme in which residents improve their own homes with materials, land title or basic services supplied by the authorities.
 **Informal sector** — unregistered, untaxed and insecure work such as street trading or waste picking.
 **Formal sector** — registered, taxed and regulated employment with contracts and legal protection.
 
 ## The natural environment
 
-**Weather** — the state of the atmosphere at one place over hours or days.
-**Climate** — the average pattern of weather at a place over a long period, conventionally 30 years or more. *Weather is what is happening; climate is what usually happens.*
+**Weather** — the state of the atmosphere at a particular place and time, over hours or days.
+**Climate** — the average weather of a place measured over a long period, at least 30 years. *Weather is what is happening; climate is what usually happens.*
 
 **Weathering** — the breakdown of rock in place by physical, chemical or biological processes.
 **Erosion** — the wearing away and removal of material by a moving agent: water, ice, wind or waves. *Weathering happens where the rock sits; erosion carries the loosened material away.*
@@ -85,25 +94,54 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Transportation** — the movement of eroded material by an agent.
 **Deposition** — the laying down of transported material when the agent loses the energy to carry it.
 **Mass movement** — the downslope movement of soil and rock under gravity, including slides, slumps and soil creep.
+**Geomorphic cycle** — the continuous building of land by tectonic processes, its wearing down by denudation, and the recycling of the eroded material into new rock.
+**Fluvial, glacial, aeolian** — produced by rivers, by ice and by wind respectively.
 
 **Freeze–thaw weathering** — repeated freezing and expansion of water in a crack, prising the rock apart.
 **Exfoliation** — the peeling away of the outer layers of rock caused by repeated heating and cooling.
 **Carbonation** — the chemical dissolving of calcium carbonate in limestone by weakly acidic rainwater.
 **Hydrolysis** — the chemical reaction of slightly acidic water with feldspar in granite, rotting it to clay.
 **Scree** — angular rock fragments accumulated at the base of a cliff by freeze–thaw.
+**Pressure release** — the cracking of rock into sheets parallel to the surface when overlying rock is removed and the pressure on it falls.
+**Limestone pavement** — a flat surface of limestone blocks (clints) separated by joints widened by carbonation (grikes).
+**Granite tor** — an isolated mass of jointed granite blocks left standing after the surrounding rotted rock has been removed.
+**Plucking** — glacial erosion in which ice freezes onto jointed rock and tears blocks away as it moves.
+**Glacial abrasion** — erosion by rock fragments embedded in the base of a glacier scraping the bedrock.
+**Cirque (corrie)** — an armchair-shaped hollow with a steep back wall, eroded at the head of a glacial valley.
+**U-shaped valley (glacial trough)** — a steep-sided, flat-floored valley eroded by a glacier.
+**Hanging valley** — a tributary valley left high above the main glacial trough, often with a waterfall.
+**Finger (ribbon) lake** — a long, narrow lake in an over-deepened section of a glacial trough.
+**Fiord** — a glacial trough eroded below sea level and drowned by the sea.
+**Moraine** — unsorted debris deposited by a glacier; terminal moraine marks the furthest advance, medial moraine forms where two glaciers join.
 
 **Plate tectonics** — the theory that the Earth's crust is divided into plates that move over the mantle, driven by convection currents.
 **Constructive (divergent) boundary** — where plates move apart and new crust forms from rising magma.
 **Destructive (convergent) boundary** — where plates move together and the denser oceanic plate is subducted.
 **Conservative boundary** — where plates slide past one another without creating or destroying crust.
 **Subduction** — the sinking of a denser plate beneath a less dense one at a destructive boundary.
+**Convection current** — the circulation of heated mantle rock that rises because it is less dense and sinks as it cools, dragging the plates above.
+**Folding** — the buckling of rock layers under compression into anticlines (upfolds) and synclines (downfolds).
+**Faulting** — the fracturing of rock and movement of the blocks on either side of the break.
+**Fold mountains** — mountain ranges formed where converging plates squeeze, fold and uplift sediments, e.g. the Himalayas.
 **Focus** — the point underground where an earthquake's rupture begins.
 **Epicentre** — the point on the Earth's surface directly above the focus.
+**Magnitude** — the energy released by an earthquake, measured on the Richter or moment magnitude scale; each whole number is about 32 times more energy.
+**Intensity** — the strength of shaking and damage at a place, measured on the Modified Mercalli scale (I–XII). *Magnitude is one number for the earthquake; intensity varies from place to place.*
+**Seismometer** — an instrument that records ground movement during an earthquake.
+**Liquefaction** — the turning of waterlogged sediment into a liquid-like state during shaking, so buildings sink and silt bursts to the surface.
 **Composite cone** — a steep-sided volcano built of alternating ash and andesitic lava layers.
 **Shield volcano** — a broad, gently sloping volcano built of runny basaltic lava.
 **Lahar** — a fast-moving flow of volcanic ash mixed with water.
+**Pyroclastic flow** — a fast, extremely hot avalanche of gas, ash and rock down the side of a volcano.
+**Lava dome** — a steep mound of very viscous rhyolitic lava piled up around a vent.
+**Caldera** — a large crater formed when a volcano collapses into its emptied magma chamber.
+**Phreatic eruption** — a steam-driven eruption caused by magma heating groundwater, as at Whakaari in 2019.
+**Magma chamber, vent, crater** — the underground store of molten rock; the pipe through which it rises; the hollow at the summit.
 
+**Hydrologic (water) cycle** — the continuous circulation of water between the oceans, atmosphere and land.
 **Drainage basin** — the area of land drained by one river and its tributaries.
+**Tributary** — a smaller river that joins a larger one.
+**Confluence** — the point where two rivers join.
 **Watershed** — the ridge of high land dividing one drainage basin from the next.
 **Infiltration** — the soaking of water into the soil.
 **Surface runoff (overland flow)** — the flow of water across the ground surface when rainfall exceeds infiltration.
@@ -117,7 +155,12 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Abrasion (corrasion)** — erosion by the load scraping against the bed and banks.
 **Attrition** — the wearing down of load particles as they collide with each other, making them smaller and rounder.
 **Corrosion (solution)** — the chemical dissolving of soluble rock by river or sea water.
+**Cavitation** — erosion by air bubbles collapsing against the bank in fast, turbulent water.
+**Traction, saltation, suspension, solution** — the four ways a river transports load: rolling, bouncing, carried in the flow, and dissolved.
+**Bradshaw model** — a model of downstream change: discharge, width, depth, velocity and load quantity increase; gradient, roughness and particle size decrease.
 **Hjulström curve** — a graph of water velocity against particle size showing the velocities at which material is eroded, transported and deposited.
+**Waterfall** — a sudden drop where hard rock overlies soft rock, which is undercut into a plunge pool; the fall retreats upstream to leave a gorge.
+**Interlocking spurs** — ridges of high land that a river winds between in a V-shaped valley.
 **Meander** — a sweeping bend in a river, with erosion on the outside bank and deposition on the inside.
 **Ox-bow lake** — a crescent-shaped lake formed when a meander neck is cut through and the loop is sealed off.
 **Flood plain** — the flat valley floor either side of a river, built of alluvium deposited during floods.
@@ -125,6 +168,9 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Delta** — a depositional landform of sediment at a river mouth where the river enters standing water.
 **Hard engineering** — flood or coastal defence by built structures such as dams, levées, sea walls and groynes.
 **Soft engineering** — flood or coastal defence working with natural processes: zoning, afforestation, beach nourishment, managed retreat.
+**Stopbank** — the New Zealand term for an artificial levée built to hold floodwater in the channel.
+**Managed retreat** — deliberately allowing land to flood or erode and moving people and property away from it.
+**Voluntary buy-out** — a government offer to purchase homes on land judged unsafe to live on, as after Cyclone Gabrielle.
 
 **Longshore drift** — the movement of sediment along a coast by waves approaching at an angle.
 **Wave refraction** — the bending of wave crests around a headland, concentrating energy on the headland.
@@ -133,26 +179,73 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Spit** — a long ridge of sand or shingle deposited by longshore drift, attached to the land at one end.
 **Tombolo** — a spit that has grown far enough to join an island to the mainland.
 **Wave-cut platform** — the gently sloping rock surface left as a cliff retreats.
+**Wave-cut notch** — the undercut at the base of a cliff at high-tide level, cut by hydraulic action and abrasion.
+**Stack** — an isolated pillar of rock left when the roof of an arch collapses.
+**Headland** — resistant rock projecting into the sea between bays of softer rock.
+**Groyne** — a barrier built across a beach to trap sediment moved by longshore drift.
+**Sea wall** — a concrete wall that reflects or absorbs wave energy at the foot of a cliff or along a promenade.
+**Revetment** — a sloping barrier of concrete or timber that breaks waves but lets some water through.
+**Rip-rap (rock armour)** — large boulders placed at the foot of a cliff to absorb wave energy.
+**Gabion** — a wire cage filled with rocks used to absorb wave or river energy.
+**Beach nourishment** — adding sand or shingle to a beach to replace material lost to erosion.
+**Storm surge** — a temporary rise in sea level caused by low pressure and strong onshore winds during a storm.
 
+**Elements of weather** — temperature, precipitation, humidity, wind, sunshine, cloud cover and air pressure.
 **Insolation** — incoming solar radiation received at the Earth's surface.
 **Adiabatic cooling** — the cooling of a parcel of air as it rises and expands, without heat being added or removed.
 **Lapse rate** — the rate at which air temperature falls with increasing altitude.
-**Dew point** — the temperature at which air becomes saturated and condensation begins.
+**Saturation** — the state of air holding the maximum water vapour it can at its temperature.
+**Absolute humidity** — the mass of water vapour in a given volume of air, in grams per cubic metre.
+**Dew point** — the temperature to which air must be cooled to become saturated, at which condensation begins.
+**Evaporation** — the change of liquid water into water vapour, taking in energy.
+**Condensation nuclei** — tiny particles of dust, smoke or salt on which water vapour condenses to form cloud droplets.
 **Condensation** — the change of water vapour into liquid water when air is cooled to its dew point.
 **Relative humidity** — the amount of water vapour in the air as a percentage of the maximum it could hold at that temperature.
 **Precipitation** — any form of water falling from the atmosphere: rain, snow, hail, sleet.
 **Convectional rainfall** — rainfall from air rising because the surface beneath it has been strongly heated.
 **Relief (orographic) rainfall** — rainfall from air forced to rise over a mountain barrier.
 **Frontal rainfall** — rainfall from warm, less dense air being forced to rise over colder air at a front.
+**Convergence** — air flowing together from different directions and being forced upwards, as at the ITCZ.
 **Rain shadow** — the drier area on the leeward side of a mountain barrier.
+**Föhn wind** — a warm, dry wind descending the leeward side of a mountain range, such as Canterbury's nor'wester.
 **Dew** — water condensed directly onto a cold surface on a clear, calm night.
 **Frost** — ice formed directly on a surface when the dew point is below 0 °C.
+**Fog** — cloud at ground level, formed when air near the ground is cooled to its dew point.
+**Air pressure** — the weight of the air pressing down on the Earth's surface, measured with a barometer in millibars (hPa).
+**Wind** — the movement of air from an area of high pressure to an area of low pressure.
+**Prevailing wind** — the wind direction that is most usual at a particular place or season.
+**Pressure gradient** — the change in pressure over a distance; the steeper it is, the stronger the wind.
+**Coriolis effect** — the deflection of moving air by the Earth's rotation: to the left in the Southern Hemisphere, to the right in the Northern; nil at the equator.
+**Buys Ballot's law** — in the Southern Hemisphere, if you look into the wind, low pressure is on your left.
 **Isobar** — a line on a map joining points of equal atmospheric pressure.
 **Depression (low)** — an area of low pressure with rising air, cloud, rain and fronts.
 **Anticyclone (high)** — an area of high pressure with sinking air, settled weather and clear skies.
+**Ridge** — an elongated extension of high pressure, bringing weather like an anticyclone.
+**Trough** — an elongated extension of low pressure, bringing weather like a depression.
+**Col** — an area of slack pressure between two highs and two lows, with light variable winds.
+**Air mass** — a large body of air with uniform temperature and humidity, named by its source: tropical, polar, maritime, continental.
+**Front** — the boundary between two air masses.
+**Warm front** — the boundary where warm air replaces cold air; shown with red semicircles; brings long, steady rain.
+**Cold front** — the boundary where cold air replaces warm air; shown with blue triangles; brings short heavy showers and a temperature drop.
+**Occluded front** — where a cold front has caught up with a warm front; shown with purple triangles and semicircles.
+**Warm sector** — the area of milder air between the warm front and the cold front of a depression.
 **Synoptic chart** — a map showing the state of the atmosphere at one time, using isobars, fronts and pressure centres.
-**Stevenson screen** — a white, louvred box about 1.25 m above short grass that holds thermometers in standard, comparable conditions.
-**Tri-cellular model** — a model of global atmospheric circulation using three pairs of cells: Hadley, Ferrel and Polar.
+**Stevenson screen** — a white, louvred box on legs over grass, with the thermometers about 1.2 m above the ground and the door facing away from the Sun, holding instruments in standard, comparable conditions.
+**Maximum–minimum thermometer** — a thermometer recording the present temperature and the highest and lowest temperatures since it was last reset.
+**Wet-and-dry bulb thermometer (hygrometer)** — a pair of thermometers whose difference in reading gives the relative humidity.
+**Anemometer** — an instrument with rotating cups that measures wind speed.
+**Wind vane** — an instrument that shows the direction the wind is blowing from.
+**Tri-cellular model** — a model of global atmospheric circulation using three cells in each hemisphere: Hadley, Ferrel and Polar.
+**Hadley cell** — the circulation cell in which air rises at the equator and sinks at about 30°.
+**Ferrel cell** — the mid-latitude cell between about 30° and 60°, with surface westerlies.
+**Polar cell** — the cell in which air sinks at the poles and rises at about 60°.
+**ITCZ (Inter-Tropical Convergence Zone)** — the zone of low pressure near the equator where the trade winds meet and air rises.
+**Trade winds** — surface winds blowing from the subtropical highs towards the equator: north-easterly in the Northern Hemisphere, south-easterly in the Southern.
+**Westerlies** — prevailing winds blowing from the west between the subtropical highs and about 60°.
+**Temperature range** — the difference between the highest and lowest temperatures.
+**Maritime climate** — a climate moderated by the sea: cool summers, mild winters, small temperature range.
+**Continental climate** — the climate of a continental interior: hot summers, cold winters, large temperature range.
+**Temperature inversion** — a layer of warm air lying above cooler air near the ground, trapping pollution.
 
 **Ecosystem** — a community of living organisms interacting with the non-living parts of their environment as one system.
 **Biomass** — the total mass of living material in an ecosystem.
@@ -160,7 +253,9 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Leaching** — the washing of soluble nutrients downwards out of the upper soil by percolating water.
 **Latosol** — the deep, red, leached, nutrient-poor soil typical of tropical rainforests.
 **Deforestation** — the clearance of forest for other land uses.
-**Desertification** — the degradation of dry land into desert-like conditions through overgrazing, cultivation, deforestation and drought.
+**Desertification** — the degradation of dry land into desert-like conditions through overgrazing, over-cultivation, deforestation and drought.
+**Tropical rainforest** — a dense, layered forest near the equator, with high temperatures and heavy rain all year.
+**Hot desert** — an area with under about 250 mm of rain a year, high daytime temperatures and a large daily range.
 
 ## Economic development and resources
 
@@ -174,6 +269,10 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Human Development Index (HDI)** — a composite measure of development combining income, education and life expectancy on a 0–1 scale.
 **Happy Planet Index (HPI)** — a composite measure of how efficiently a country converts resources into long, happy lives.
 **Brandt Line** — the 1980 line dividing a richer "North" from a poorer "South", now badly out of date.
+**GNI (GNP) per capita** — the income earned by a country's people and businesses in a year, divided by population.
+**SEEP** — the social, economic, environmental and political causes of uneven development.
+**Rostow's model** — a 1960 model of development in five stages: traditional society, pre-take-off, take-off, drive to maturity, high mass consumption.
+**Frank's dependency theory** — the view that a developed core grew rich by buying low-value raw materials from a dependent periphery and selling back high-value goods.
 **HIC, MIC, LIC** — high-, middle- and low-income countries, classified by income per head.
 **Core and periphery** — the pattern in which investment and services concentrate in favoured regions while remote regions lose people and services.
 **Urbanisation of poverty** — the shift of poverty from being mainly rural to mainly urban as cities grow faster than formal employment.
@@ -183,6 +282,7 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Tertiary sector** — providing services.
 **Quaternary sector** — knowledge, research and information services.
 **Economic transition** — the change in the relative importance of the sectors as a country develops.
+**Clark–Fisher model** — a model of how employment shifts from the primary to the secondary and then the tertiary sector as a country develops.
 **Globalisation** — the increasing interconnection of the world's economies, cultures and populations through trade, investment, migration and technology.
 **Transnational corporation (TNC)** — a company with its headquarters in one country and operations in others.
 **Multiplier effect** — the way an initial investment generates further jobs, income and spending in an area.
@@ -201,9 +301,17 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 
 **Renewable resource** — a resource replenished on a human timescale, such as wind, solar or hydro energy.
 **Non-renewable resource** — a resource present in a finite stock that is used up faster than it forms, such as coal, oil, gas and uranium. *Renewable describes the rate of replacement, not the absence of environmental impact — a dam is renewable and still floods a valley.*
+**Resource** — a naturally occurring substance that can be used.
 **Fossil fuel** — coal, oil or natural gas, formed from the remains of organisms over geological time.
+**Fuelwood** — wood burned for cooking and heating; the main fuel for many people in LICs, renewable only if trees are replanted.
+**Peak oil** — the point at which oil production reaches its maximum and then declines as the remaining oil becomes harder to extract.
+**Energy security** — reliable access to enough affordable energy, without dependence on unstable suppliers.
+**Nuclear power** — electricity generated from the heat released by splitting uranium atoms.
+**Biofuel** — fuel made from plant material or organic waste.
 **Geothermal energy** — energy from heat in the Earth's crust, usable where volcanic activity brings it near the surface.
 **Hydroelectric power** — electricity generated by water falling through turbines.
+**Wind power** — electricity generated by the wind turning turbine blades.
+**Solar power** — electricity generated from sunlight by photovoltaic cells, or water heated directly by the Sun.
 **Energy mix** — the combination of sources a country uses to meet its energy demand.
 **Sustainability** — meeting present needs without preventing future generations from meeting theirs.
 **Sustainable development** — development that keeps resource use within the rate of replacement and waste within the environment's capacity to absorb it.
@@ -219,6 +327,8 @@ Definitions earn marks on their own, and precision matters. Where two terms are 
 **Mitigation** — action to reduce the causes of climate change, mainly by cutting emissions.
 **Adaptation** — action to reduce the harm from climate change that is already happening.
 **Eutrophication** — the enrichment of water by nitrate and phosphate, causing algal growth that strips oxygen from the water.
+**Ocean acidification** — the fall in ocean pH as seawater absorbs extra carbon dioxide.
+**Farming system** — a farm viewed as inputs (physical and human), processes, outputs (products and waste) and feedback.
 **Leakage** — the share of tourist spending that leaves the host area, typically to foreign-owned airlines and hotel chains.
 **Ecotourism** — small-scale, locally run tourism designed to conserve the environment and benefit local people.
 

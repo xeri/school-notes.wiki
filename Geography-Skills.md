@@ -14,7 +14,7 @@ Practise on that extract: it has a grid of 1 km squares, a linear scale, a north
 | Scale | every distance, area and gradient answer depends on it |
 | North arrow | all directions and bearings are measured from grid north |
 | Key | you may only name features the key allows you to name |
-| Grid interval | on a 1:50 000 map each grid square is 1 km × 1 km |
+| Grid interval | on both 1:25 000 and 1:50 000 maps the grid lines are usually 1 km apart — 4 cm on a 1:25 000 map, 2 cm on a 1:50 000 map |
 
 ## Grid references
 
@@ -45,7 +45,7 @@ $$\text{ground distance} = \text{map distance} \times \text{scale factor}$$
 
 **Direction** is given on the 16-point compass: N, NNE, NE, ENE, E, ESE, SE, SSE, S, SSW, SW, WSW, W, WNW, NW, NNW. Always state direction **from** the first place named **to** the second — reversing it loses the mark.
 
-**Bearing** is the clockwise angle from grid north, written as three digits: 000° to 360°. Draw a line between the two points, lay the protractor's centre on the *starting* point with 0° pointing to grid north (up the page, parallel to a northing line), and read the angle clockwise to your line. North is 000°, east 090°, south 180°, west 270°.
+**Bearing** is the clockwise angle from grid north, written as three digits, from 000° to 359°. Draw a line between the two points, lay the protractor's centre on the *starting* point with 0° pointing to grid north (up the page, parallel to a northing line), and read the angle clockwise to your line. North is 000°, east 090°, south 180°, west 270°.
 
 ## Relief, gradient and cross-sections
 
@@ -167,23 +167,35 @@ Always: show the working, give the unit, and round sensibly — one decimal plac
 | Coastal | beach profile with a clinometer, sediment size up the profile, longshore drift by float timing, groyne height difference |
 | Urban | land-use mapping, pedestrian and traffic counts, environmental quality surveys, questionnaires, building-age and quality surveys along a transect from the CBD |
 
+**The Rangitoto field trip** is a transect enquiry: from the ferry jetty to the summit, vegetation density and height, slope steepness and soil depth all change, and each is a *variable* that can be measured at regular intervals and plotted against height or distance. The island is young basaltic lava, so soil is thin or absent in many places, which is why soil depth and vegetation vary so much over short distances.
+
 More data raises confidence but cannot correct a biased sample: three sites all on the same straight reach will not test a hypothesis about meanders.
 
 ## Answering each question family
 
+The specification uses the CAIE IGCSE glossary of command words.
+
 | Command | What it demands |
 |---|---|
-| **Define / state the meaning of** | the meaning of the term, in one precise sentence, no example needed |
-| **Identify / name / state** | pick it out; one or two words |
+| **Define / state the meaning of / what is meant by** | the meaning of the term, in one precise sentence, no example needed |
+| **Identify** | pick something out from the information you have been given |
+| **Name / state / list** | give the word or words by which it is known; a list names several to meet a purpose |
+| **Locate** | say where something is, or mark it on a map or diagram |
 | **Describe** | what something is like, or where it is — pattern, size, shape, trend, location. No reasons |
 | **Explain / give reasons for / account for** | why it happens: causes and the mechanism linking them to the result |
 | **Compare / what differences are shown** | comparative statements using "whereas", "more than", "by contrast". Two separate descriptions score poorly |
 | **Suggest** | apply your knowledge to an unfamiliar resource where you cannot be certain |
 | **Evaluate / to what extent / how far do you agree** | evidence on both sides, then a judgement |
 | **Justify** | say why you chose that option and why you rejected the others |
-| **Draw / label / annotate** | a sketch, with names added, and with notes explaining the process |
+| **Give your views / comment on** | say what you think, with a reason |
+| **Draw / insert / label / annotate** | a sketch, with names added, and with notes explaining the process |
+| **Illustrate your answer** | support it with specific examples or diagrams |
 | **Measure** | read the value off the instrument or the scale |
-| **Using the information provided / with the help of** | base the answer on the resource; "with the help of" also allows your own knowledge |
+| **Predict** | use your knowledge and the information provided to say what might happen next |
+| **Devise / plan** | design something, such as a questionnaire or fieldwork method, to meet a requirement |
+| **Study** | look carefully at the figure named — the answer will depend on it |
+| **Using the information provided** | base the answer on the resource only |
+| **With the help of / refer to** | use the resource *and* your own knowledge or a case study |
 
 **Describe vs explain.** These are the two most commonly confused commands.
 
@@ -196,7 +208,40 @@ If your sentence contains no *because*, *so*, *this causes* or *as a result*, it
 
 **Using data as evidence.** Three steps: state the pattern, quote the figure with its unit and date, then say what it shows. "Life expectancy is far higher in the HIC — 82 years against 58 years in 2020, a gap of 24 years — which indicates much better nutrition and healthcare." Never quote a number without saying what it proves, and never claim a trend you have not quantified.
 
-**Structuring an evaluated paragraph — SDEEL.**
+Paragraph structure (SDEEL) and the level descriptors for essays are in the next section.
+
+## Exam technique: how the marks are awarded
+
+**Time.** The final paper is 100 marks in three hours — a little under two minutes per mark. Each 10-mark essay is marked as **15–20 minutes of work**; plan it for two minutes first. In school papers, write the option letter clearly when an essay offers a choice: an essay without its option identified has been capped at 5 marks.
+
+**Short-answer questions are point-marked.** "4 @ 1 mark" means four separate creditable points, or fewer points each with a development. So for a 4-mark *explain*, write four distinct reasons, or two reasons each with a "so…" or "because…" that develops it.
+
+| What the mark scheme does | What that means for you |
+|---|---|
+| "1 mark for identification, 1 for explanation" (e.g. coastal defences, farm location factors) | name the method or factor in official terminology, then say *how* it works — a description of what it looks like does not earn the second mark |
+| "Max 2 if no diagram" (convectional rainfall) or "diagram alone enough … must be annotated" (Rangitoto) | draw it, and annotate every label with what is happening |
+| "Max 3 if nothing about the Coriolis force" (trade winds) | the mechanism that explains the *direction* or the *key step* is reserved; leave it out and the top mark is gone |
+| "Max 2 … that do not explore why convection currents rise and fall" | say *why* (density) as well as *what* |
+| "Comparison needed" | use comparative words — *higher than*, *whereas*, *both* — not two separate lists |
+| "Credit 1 mark for paired data" / "MAX 1 reserved" for statistics | quote two figures from the same point on the resource side by side (e.g. 190 vehicles in 2016 against 67 in 2018) |
+| "Do not use statistics" / "Use statistics" | obey it — figures are not credited where the question bans them, and are required where it asks |
+| "Using Fig. 1 only" | evidence must come from the resource; general knowledge is not credited, and naming places without describing a pattern scores 0 |
+| "Too vague — do not reward": *government policy*, *migration*, *pollution*, *be eco-friendly* | a vague phrase scores nothing; give the specific mechanism or method |
+| "Anything visible in the picture" (photo questions) | name only what you can actually see, using the correct landform term |
+
+**Essays are level-marked (10 marks).** The same four levels appear on every school mark scheme:
+
+| Level | Marks | What the marker is looking for |
+|---|---|---|
+| 4 | 9–10 | comprehensive: every element of the question covered; **developed, place-specific examples** woven through the argument; accurate specific terminology and processes; clear evaluation with an over-arching conclusion. Markers are told only the top 5–10% reach it |
+| 3 | 6–8 | thorough explanation of why, but less comprehensive or less balanced; terminology used throughout; **at least one developed example**; evaluation visible at the top of the level |
+| 2 | 3–5 | some reasons and some features identified but weakly developed; mostly description; solutions *named* rather than explained; examples used in name only ("as seen in Omaha…") |
+| 1 | 1–2 | the question is understood and started, but nothing is developed |
+| 0 | 0 | no creditable content — including an introduction on its own |
+
+Two caps apply to almost every essay: **maximum 6 marks if no examples are used**, and Levels 3 and 4 need **developed** examples, not tags — "as seen in Waikato" is not a developed example. Higher-level answers also explain the *processes* behind the hazard or pattern (the specific erosion processes, the pressure systems, the plate movement), not just the outcome.
+
+**SDEEL paragraphs.** Mark schemes say there should be evidence of SDEEL, though at Level 4 it need not be explicit:
 
 | Step | What goes in it |
 |---|---|
@@ -206,7 +251,9 @@ If your sentence contains no *because*, *so*, *this causes* or *as a result*, it
 | **E**xample | a named, dated, located illustrative example with a fact that does work |
 | **L**ink | tie it back to the words of the question |
 
-For a full **evaluation**, write SDEEL paragraphs on both sides, state the criteria you are judging against — cost, number of people helped, durability, environmental effect, who gained and who lost — and finish with a conclusion that answers the question and says what the judgement depends on. A conclusion that merely repeats both sides scores nothing; a conclusion that takes a position and names its condition scores well.
+**Evaluative essays** ("to what extent", "how far do you agree", "should…"): write SDEEL paragraphs on both sides, state the criteria you are judging by — cost, number of people helped, durability, environmental effect, who gained and who lost — and finish with a conclusion that answers the question and says what the judgement depends on. A conclusion that merely repeats both sides scores little; one that takes a position and names its condition scores well. Diagrams earn credit in essays when they are referred to in the text.
+
+**A named example that earns marks** has a place, a date, a scale and at least one specific fact or figure used in an argument. "Christchurch, 22 February 2011, magnitude 6.2, 185 deaths — most in two collapsed office buildings, which is why the building code and earthquake-prone building rules were tightened" is developed. "Christchurch had an earthquake" is a tag.
 
 ## Common exam errors
 

@@ -1,8 +1,8 @@
 # Film analysis
 
-One hour, 25 marks, one essay on the film studied in class. The questions are **not text-specific** — they are written so that any film studied anywhere in the year group can answer them. That single fact determines how you prepare: you memorise **sequences and techniques**, not essays, and you re-angle them onto whichever question appears.
+One hour, 25 marks, one essay on the film studied in class: ***Tinker Tailor Soldier Spy*** **(Tomas Alfredson, 2011)**. The 2026 details give a choice of four questions; every Paper 4 from 2021 to 2025 printed five. The questions are **not text-specific**. They are written so that any film studied anywhere in the year group can answer them. That single fact determines how you prepare: you memorise **sequences and techniques**, not essays, and you re-angle them onto whichever question appears.
 
-Marked against the same five criteria as the drama essay, with criterion 3 reading **filmic** conventions: identified **and analysed in detail**, with sensitivity to effect. Naming a technique earns one or two marks out of five; explaining how it generates meaning earns four or five.
+The paper asks for "an appreciation for a range of filmic conventions used by the director to create effect and meaning". The literature-essay criteria apply, with criterion 3 covering **filmic** conventions: at 5 marks, extensive and relevant examples perceptively identified and analysed in detail, with sensitive appreciation of effect. Naming a technique with little analysis sits in the 1–2 band; explaining how it generates meaning earns 4 or 5.
 
 ## Shot types and framing
 
@@ -163,23 +163,78 @@ A hypothetical illustration of what "evidence from different categories" means i
 
 Note that the illustration above is invented to show the method. **Your evidence must come from the film you actually studied, described accurately.** Never report a shot you have not seen.
 
+## The studied film: *Tinker Tailor Soldier Spy*
+
+| | |
+|---|---|
+| Title | *Tinker Tailor Soldier Spy*, italicised (underlined in handwriting) |
+| Director | Tomas Alfredson, a Swedish director; his previous film was *Let the Right One In* (2008) |
+| Year | 2011, British |
+| Source | John le Carré's 1974 novel; screenplay by Bridget O'Connor and Peter Straughan |
+| Camera and music | Cinematography by Hoyte van Hoytema; score by Alberto Iglesias |
+| Setting | The Cold War, 1973: London, with Budapest and Istanbul |
+| Premise | George Smiley (Gary Oldman), forced into retirement from "the Circus" (British intelligence, MI6), is recalled in secret to find a Soviet mole at the top of the service |
+
+**The suspects.** Control (John Hurt), the dying head of the Circus, gives the five senior men code names from the nursery rhyme and tapes their photographs to chess pieces. **Tinker** is Percy Alleline (Toby Jones). **Tailor** is Bill Haydon (Colin Firth), who is the mole. **Soldier** is Roy Bland (Ciarán Hinds), **Poorman** is Toby Esterhase (David Dencik), and **Beggarman** is Smiley himself.
+
+**The others.** Peter Guillam (Benedict Cumberbatch) is Smiley's man inside the Circus. Jim Prideaux (Mark Strong) is the agent shot in Budapest, later a teacher at a boys' school and Haydon's closest friend. Ricki Tarr (Tom Hardy) is the field agent whose story starts the hunt. Connie Sachs (Kathy Burke) is the sacked researcher who remembers everything. Karla, the Soviet spymaster, is never seen. Smiley's wife Ann is barely seen.
+
+**Two contexts.** The film is *set* in 1973, a declining Britain in the Cold War, and draws on the real case of Kim Philby, the charming establishment insider at MI6 who was exposed as a Soviet agent and defected in 1963. Le Carré had worked for British intelligence himself. It was *made* in 2011. Say which context you mean before you argue from it.
+
+### Sequences to know
+
+Learn each one as narrative context, three observable details from different categories, and what they mean. Describe only what you have seen on screen; if your memory of a detail is shaky, rewatch it or leave it out.
+
+| Sequence | What happens | Techniques to analyse | What it means |
+|---|---|---|---|
+| **Budapest (the opening)** | Control sends Prideaux to meet a Hungarian contact who can name the mole. In a café the waiter is sweating and Prideaux glances up at a window. He realises it is a trap, walks away, and is shot | Slow, near-wordless build; the camera adopts Prideaux's watching eyes; small physical details (sweat, a face at a window) carry the information; sudden violence breaking the stillness | Surveillance is mutual and the watcher is watched. Information arrives as detail, not speech. The failure ends Control's and Smiley's careers |
+| **Smiley in retirement** | Smiley is pushed out with Control. He barely speaks in the opening stretch of the film, swims alone in the open-air ponds on Hampstead Heath, and changes his glasses, which marks past from present | Performance of stillness; costume and props (the spectacles); static framing that makes the viewer watch him | The anti-Bond hero: patience, watching and listening are his weapons. The glasses tie the film's theme of seeing clearly to its non-linear structure |
+| **The Circus** | Meetings of the top men in a windowless, soundproofed room padded in orange; Control's chess pieces with faces taped on | Production design as argument; the muted palette of browns, greys and mustard everywhere else; frames within frames of glass, doors and corridors | An institution sealed off so it can hear only itself, and so cannot detect the enemy inside it. Men reduced to pieces in a game |
+| **Ricki Tarr's story** | Tarr is waiting in Smiley's house at night. In flashback he tells of Istanbul, where he fell in love with Irina, a Soviet agent who wanted to defect and knew of the mole | Low-key lighting that hides Tarr's face at first (the school's model paragraph); a mid-shot of Smiley sensing his visitor; flashback as a story within a story; the colloquial *"your lot"* and *"their lot"* | Tarr is the one character who acts on love, and love is punished. Both sides want him dead, so the audience's sympathy is engaged before his story begins |
+| **Guillam steals the file** | Guillam takes the logbook for the night of Tarr's signal from the Circus archive, under the eyes of his colleagues. He then ends his relationship with his partner to protect himself | Suspense built through duration and near-silence; ambient sound; elliptical editing in the break-up, where the conversation itself is not shown | The secret world charges its costs to private life. Guillam must lie to the one person he does not want to lie to, which suits a *supporting character* or *relationship* question |
+| **Smiley's Karla monologue** | Late at night Smiley tells Guillam about meeting Karla in Delhi in 1955. Karla said nothing and kept Smiley's lighter, a gift inscribed from Ann. Smiley speaks partly to an empty chair | A long, unbroken take; the empty chair standing in for the absent antagonist; no score | The film's great antagonist is an absence. Smiley's account of a fanatic hiding a secret doubt reads as a portrait of himself, and Ann is shown to be his weak point |
+| **The Christmas party** | A recurring flashback to the Circus party. Father Christmas in a Lenin mask leads the room in the Soviet anthem; Smiley sees Ann in an embrace with another man. Its last return shows a look between Haydon and Prideaux | Fragmented, non-linear flashback, revealing more each time; warmer light for memory than for the present; diegetic singing as irony | The enemy's anthem sung with delight inside British intelligence: loyalties are not where the institution assumes. The betrayals are visible to anyone who looks |
+| **The owl** | At the boys' school, an owl comes down the chimney and panics in the classroom; Prideaux kills it with his bare hands | Sudden violence puncturing a calm scene; the boys' shocked reaction shots | A trapped creature killed by a trained man's reflexes. It foreshadows Prideaux's killing of Haydon |
+| **The trap and the ending** | Smiley forces the mole to a meeting at a safe house and waits in the dark; Haydon walks in. Haydon claims his choice was aesthetic as much as moral, because the West had grown ugly. Prideaux later kills him with a rifle. The film closes on a montage over Julio Iglesias's *"La Mer"*, and Smiley takes the head chair in the Circus room | Waiting in darkness, with sound doing the work; the closing montage; an ironic non-diegetic song, warm and romantic over loneliness and death; circular structure | Betrayal is personal before it is political. Prideaux's shot is grief, not duty. Smiley inherits Control's place, and the game goes on |
+
+### Matching the archetypes to the film
+
+| Question type | Strongest material |
+|---|---|
+| Conflict | The Cold War outside against betrayal inside the Circus; Smiley against the absent Karla; Prideaux and Haydon |
+| Supporting character | Ricki Tarr (the catalyst), Peter Guillam (the cost), Connie Sachs (memory), Jim Prideaux |
+| Relationship | Haydon and Prideaux; Smiley and Ann through Haydon; Tarr and Irina |
+| Sound | Near-silence and ambient sound; the Soviet anthem at the party; *"La Mer"* at the end; Iglesias's sparse score |
+| Symbolism | Smiley's glasses, the chess pieces, Ann's lighter, the owl, the soundproofed room |
+| Setting and place | The Circus and its orange room; the Budapest café; Istanbul against grey London |
+| Context | Set in 1973 against Philby and British decline; made in 2011 |
+| Antihero, agency, active or passive | Smiley the passive watcher who wins; Haydon the charming traitor |
+| Allusion | The nursery rhyme behind the code names |
+
 ## Answering a non-text-specific question
 
-The questions recur in a small number of shapes. Prepare the shapes.
+The questions recur in a small number of shapes. Each one opens with a quoted claim or a general statement about film, then asks you to *discuss*, *analyse* or *comment on the extent to which* it applies "with reference to the film you have studied".
 
-| Archetype | Typical wording |
+| Year | The five questions |
 |---|---|
-| **Technique** | *Analyse how sound is used to enhance the visual storytelling.* *Analyse how one or more visual symbols were used to convey meaning.* *Discuss the degree to which the audience is encouraged to view events from a subjective perspective.* |
-| **Character** | *Analyse how a supporting character is used to advance the central theme.* *Discuss how the director has depicted an antihero.* *Comment on the extent to which characters hold interest only when they undergo transformation.* |
-| **Relationship** | *Discuss how a relationship between characters evolves over time to reveal key themes.* *Discuss the play of power and persuasion in a relationship.* |
-| **Conflict** | *Analyse how conflict is used to drive narrative and develop characters.* *Discuss how the director has presented one or more sources of conflict.* |
-| **Theme** | *Discuss how the director presents freedom and/or constraint.* *Explore how a transgression of boundaries contributed to meaning.* *Discuss how the director has used allusion to enrich their work.* |
-| **Setting** | *Place can assume so much importance that it almost becomes another character.* |
-| **Context** | *Discuss the ways the film reflects the cultural and/or historical context in which it was made or set.* |
+| 2021 | Universal and timeless, or specific to a time and place · a transgression of boundaries · characters hold interest only when they transform · cinema challenges conventional values · visual symbols |
+| 2022 | A subjective perspective · characters as representatives of a group · the search for a sense of purpose · freedom and/or constraint · place as almost another character |
+| 2023 | The antihero · allusion · power and persuasion in a relationship · material wealth as motivation · sources of conflict |
+| 2024 | Symbolism · setting · agency · active and passive characters · conflict furthering the ideas |
+| 2025 | Sound · a supporting character · conflict driving narrative and character · cultural and/or historical context · a relationship evolving over time |
 
-Conflict and a character or relationship question have appeared most often; a technique question has appeared in most years; context and setting recur.
+| Archetype | How often | Typical wording |
+|---|---|---|
+| **Character** | Every year | *Analyse how a supporting character is used to advance the central theme.* *Discuss how the director has depicted an antihero.* *Discuss the extent to which characters have agency.* |
+| **Technique** | Every year | *Analyse how sound is used to enhance the visual storytelling.* *Discuss how symbolism is used to convey meaning.* *Discuss how the director has used allusion to enrich their work.* |
+| **Conflict** | 2023, 2024, 2025 | *Analyse how conflict is used to drive narrative and develop characters.* |
+| **Relationship** | 2023, 2025 | *Discuss how a relationship between characters evolves over time to reveal key themes.* |
+| **Setting and context** | 2021, 2022, 2024, 2025 | *Discuss how setting is used to enrich the ideas.* *Discuss the ways the film reflects the cultural and/or historical context in which it was made or set.* |
+| **Theme or value** | 2021–2023 | *Discuss how the director presents freedom and/or constraint.* *Explore how a transgression of boundaries contributed to meaning.* |
 
-**How to prepare.** Build **five sequences** you know in forensic detail — ideally an opening, a confrontation, a sequence of concealment or surveillance, a revelation, and the ending. For each, record in your own words: the narrative context in one sentence, three observable details from three different categories, one effect per detail, and one thematic connection. Five well-known sequences recombine to answer every archetype above. Candidates who memorise essays are defeated by a question they did not predict; candidates who memorise sequences are not.
+A character question and a technique question have appeared every year, and conflict in each of the last three.
+
+**How to prepare.** Build **five or six sequences** from the table above that you know in forensic detail: ideally an opening, a confrontation, a sequence of concealment or surveillance, a revelation, and the ending. For each, record in your own words: the narrative context in one sentence, three observable details from three different categories, one effect per detail, and one thematic connection. Five or six well-known sequences recombine to answer every archetype above. Candidates who memorise essays are defeated by a question they did not predict; candidates who memorise sequences are not.
 
 **In the room.** Underline the archetype and the focus noun. Choose the three or four sequences that bear on it most directly, in narrative order. Write the thesis as a claim about the **director's** method, not about the characters. Name the film and the director accurately in the introduction and use the present tense throughout.
 
