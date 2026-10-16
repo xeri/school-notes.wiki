@@ -6,19 +6,21 @@ A wave transfers **energy** without transferring **matter**. Drop a stone in a p
 
 | Term | Meaning |
 |---|---|
-| Wavelength $\lambda$ | distance between matching points on consecutive waves (m) |
-| Frequency $f$ | oscillations per second (Hz) |
-| Period $T$ | time for one oscillation (s), $T = 1/f$ |
+| Wavelength $`\lambda`$ | distance between matching points on consecutive waves (m) |
+| Frequency $`f`$ | oscillations per second (Hz) |
+| Period $`T`$ | time for one oscillation (s), $`T = 1/f`$ |
 | Amplitude | maximum displacement from the undisturbed position (m) |
-| Wave speed $v$ | distance travelled per second by the wave pattern (m/s) |
+| Wave speed $`v`$ | distance travelled per second by the wave pattern (m/s) |
 | Wavefront | a line joining points oscillating in step |
 | Crest (peak) / trough | highest / lowest point of a transverse wave |
 
 ![Transverse wave labelled with wavelength from crest to crest, amplitude from rest line to crest, crest and trough; below it a longitudinal wave with compressions and rarefactions, wavelength from compression to compression](phys-wave.svg)
 
-$$v = f\lambda$$
+```math
+v = f\lambda
+```
 
-$v$ in m/s, $f$ in Hz, $\lambda$ in m. A 50 Hz wave of wavelength 0.40 m travels at $50 \times 0.40 = 20$ m/s with period $1/50 = 0.020$ s. Rearranged: a radio station broadcasting at 100 MHz has $\lambda = c/f = 3.0\times10^8/1.0\times10^8 = 3.0$ m.
+$`v`$ in m/s, $`f`$ in Hz, $`\lambda`$ in m. A 50 Hz wave of wavelength 0.40 m travels at $`50 \times 0.40 = 20`$ m/s with period $`1/50 = 0.020`$ s. Rearranged: a radio station broadcasting at 100 MHz has $`\lambda = c/f = 3.0\times10^8/1.0\times10^8 = 3.0`$ m.
 
 **Transverse** — vibration at right angles to the direction of propagation. Water waves, all electromagnetic waves, seismic **S-waves**, a wave on a rope.
 **Longitudinal** — vibration parallel to the direction of propagation. Sound, seismic **P-waves**, a slinky pushed along its length.
@@ -57,35 +59,39 @@ Light changes speed when it enters a new medium, so it bends — **towards** the
 
 Through a **parallel-sided** glass block the ray bends towards the normal on entry and away by the same angle on exit, so it emerges parallel to its original direction, just displaced sideways.
 
-$$n = \frac{\sin i}{\sin r} = \frac{\text{speed in vacuum (air)}}{\text{speed in the medium}}$$
+```math
+n = \frac{\sin i}{\sin r} = \frac{\text{speed in vacuum (air)}}{\text{speed in the medium}}
+```
 
-The **refractive index** $n$ of a material is the ratio of the speed of light in a vacuum (air) to its speed in the material. Glass has $n \approx 1.5$, so light travels about 1.5 times slower in glass: $v = 3.0\times10^8/1.5 = 2.0\times10^8$ m/s.
+The **refractive index** $`n`$ of a material is the ratio of the speed of light in a vacuum (air) to its speed in the material. Glass has $`n \approx 1.5`$, so light travels about 1.5 times slower in glass: $`v = 3.0\times10^8/1.5 = 2.0\times10^8`$ m/s.
 
 ![Refraction through a parallel-sided glass block; then three semicircular blocks showing i less than c (refraction plus weak reflection), i equal to c (refracted ray along the surface) and i greater than c (total internal reflection)](phys-refraction-tir.svg)
 
-**Worked example.** Light in air hits glass at $i = 40°$ and refracts at $r = 25°$. $n = \sin 40°/\sin 25° = 0.643/0.423 = 1.52$.
+**Worked example.** Light in air hits glass at $`i = 40°`$ and refracts at $`r = 25°`$. $`n = \sin 40°/\sin 25° = 0.643/0.423 = 1.52`$.
 
-*Experiment.* Place a glass block on paper and draw round it. Shine a ray from a ray box at the block; mark the incident and emerging rays with crosses. Remove the block, join the points, draw the normal, and measure $i$ and $r$ with a protractor. Repeat for several $i$; a graph of $\sin i$ against $\sin r$ is a straight line of gradient $n$.
+*Experiment.* Place a glass block on paper and draw round it. Shine a ray from a ray box at the block; mark the incident and emerging rays with crosses. Remove the block, join the points, draw the normal, and measure $`i`$ and $`r`$ with a protractor. Repeat for several $`i`$; a graph of $`\sin i`$ against $`\sin r`$ is a straight line of gradient $`n`$.
 
-**This loses marks:** measuring angles from the surface instead of the normal; putting the glass angle on top of $n = \sin i/\sin r$ (the angle in **air** goes on top).
+**This loses marks:** measuring angles from the surface instead of the normal; putting the glass angle on top of $`n = \sin i/\sin r`$ (the angle in **air** goes on top).
 
 **Total internal reflection** needs **both**:
 1. light travelling from the denser to the less dense medium, and
-2. an angle of incidence **greater than the critical angle** $c$.
+2. an angle of incidence **greater than the critical angle** $`c`$.
 
-$$n = \frac{1}{\sin c}$$
+```math
+n = \frac{1}{\sin c}
+```
 
-For $n = 1.5$, $\sin c = 1/1.5$, so $c = 42°$.
+For $`n = 1.5`$, $`\sin c = 1/1.5`$, so $`c = 42°`$.
 
-Demonstrate it with a semicircular glass block: aim the ray at the flat face's centre and rotate. Below $c$ the ray refracts out; at $c$ it grazes along the surface; above $c$ all of it reflects internally.
+Demonstrate it with a semicircular glass block: aim the ray at the flat face's centre and rotate. Below $`c`$ the ray refracts out; at $`c`$ it grazes along the surface; above $`c`$ all of it reflects internally.
 
-The **critical angle** is the angle of incidence (in the denser medium) for which the angle of refraction is 90°. Everyday examples of total internal reflection: optical fibres, the prisms in binoculars and periscopes, the sparkle of a cut diamond ($n = 2.4$, so $c = 25°$).
+The **critical angle** is the angle of incidence (in the denser medium) for which the angle of refraction is 90°. Everyday examples of total internal reflection: optical fibres, the prisms in binoculars and periscopes, the sparkle of a cut diamond ($`n = 2.4`$, so $`c = 25°`$).
 
 **Optical fibres** keep light inside a thin glass core by repeated total internal reflection. In **medicine**, an endoscope carries light in and an image out of the body without surgery. In **communications**, fibres carry far more data than copper, with less signal loss and no electrical interference.
 
 ## Lenses
 
-A thin **converging** (convex) lens bends a parallel beam to meet at the **principal focus** (focal point) F on the **principal axis** (the line through the centre of the lens, at right angles to it). The distance from the centre of the lens to F is the **focal length** $f$. A thin **diverging** (concave) lens spreads a parallel beam out so that it appears to come from a principal focus on the same side as the incoming light.
+A thin **converging** (convex) lens bends a parallel beam to meet at the **principal focus** (focal point) F on the **principal axis** (the line through the centre of the lens, at right angles to it). The distance from the centre of the lens to F is the **focal length** $`f`$. A thin **diverging** (concave) lens spreads a parallel beam out so that it appears to come from a principal focus on the same side as the incoming light.
 
 ![A parallel beam converging to the principal focus after a convex lens, and diverging as if from F after a concave lens](phys-lens-beams.svg)
 
@@ -100,10 +106,10 @@ Two rays are enough; the image is where they cross. Draw rays with a ruler and a
 
 | Object distance | Image |
 |---|---|
-| Beyond $2f$ | real, inverted, diminished |
-| At $2f$ | real, inverted, same size |
-| Between $f$ and $2f$ | real, inverted, enlarged |
-| Inside $f$ | **virtual**, upright, enlarged — a magnifying glass |
+| Beyond $`2f`$ | real, inverted, diminished |
+| At $`2f`$ | real, inverted, same size |
+| Between $`f`$ and $`2f`$ | real, inverted, enlarged |
+| Inside $`f`$ | **virtual**, upright, enlarged — a magnifying glass |
 
 A **real** image is formed where rays actually cross and can be caught on a screen (camera, projector, eye's retina). A **virtual** image is formed where **diverging rays, extrapolated backwards**, appear to come from; it does not form a visible image on a screen (plane mirror, magnifying glass).
 
@@ -149,7 +155,9 @@ In order of **increasing** frequency and **decreasing** wavelength:
 
 All electromagnetic waves are transverse and all travel at the same speed in a vacuum:
 
-$$c = 3.0\times10^8\ \text{m/s}$$
+```math
+c = 3.0\times10^8\ \text{m/s}
+```
 
 approximately the same in air.
 
@@ -196,16 +204,16 @@ The healthy human audible range is about **20 Hz to 20 000 Hz**. **Ultrasound** 
 
 All use **distance = speed × time ÷ 2**, because the pulse goes there and back.
 
-**Worked example (sonar).** A ship's ultrasound pulse returns 0.40 s after it was sent. Speed of sound in water 1500 m/s. Depth $= 1500 \times 0.40/2 = 300$ m.
+**Worked example (sonar).** A ship's ultrasound pulse returns 0.40 s after it was sent. Speed of sound in water 1500 m/s. Depth $`= 1500 \times 0.40/2 = 300`$ m.
 
 - **Loudness** depends on **amplitude**.
 - **Pitch** depends on **frequency**.
 
 An **echo** is a reflection of sound from a hard surface.
 
-**Echo method for the speed of sound.** Stand a measured distance $d$ (at least 50 m) from a large flat wall, clap, and time the interval $t$ until the echo returns. The sound travels $2d$, so $v = 2d/t$. Timing twenty claps in rhythm with the echoes and dividing reduces the reaction-time error. *Example.* $d = 80$ m, 20 echo intervals take 9.6 s, so $t = 0.48$ s and $v = 160/0.48 = 330$ m/s.
+**Echo method for the speed of sound.** Stand a measured distance $`d`$ (at least 50 m) from a large flat wall, clap, and time the interval $`t`$ until the echo returns. The sound travels $`2d`$, so $`v = 2d/t`$. Timing twenty claps in rhythm with the echoes and dividing reduces the reaction-time error. *Example.* $`d = 80`$ m, 20 echo intervals take 9.6 s, so $`t = 0.48`$ s and $`v = 160/0.48 = 330`$ m/s.
 
-**Two-microphone method.** Two microphones a measured distance apart (e.g. 1.00 m) are connected to a fast timer. A sharp sound (hammer on a block) in line with them starts the timer at the first and stops it at the second. $v = d/t$. No reaction time is involved.
+**Two-microphone method.** Two microphones a measured distance apart (e.g. 1.00 m) are connected to a fast timer. A sharp sound (hammer on a block) in line with them starts the timer at the first and stops it at the second. $`v = d/t`$. No reaction time is involved.
 
 **This loses marks:** forgetting to halve (or double) for an echo; standing too close to the wall, so the echo time is too short to measure.
 

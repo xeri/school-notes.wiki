@@ -58,10 +58,12 @@ Read in a fixed order: **shape → base → apex → sides → bulges and notche
 | Economically active | 15–64 | taxpayers and producers |
 | Elderly dependants | 65 and over | pensions, healthcare, residential care |
 
-$$\text{dependency ratio} = \frac{(0\text{–}14) + (65+)}{15\text{–}64}\times100$$
+```math
+\text{dependency ratio} = \frac{(0\text{–}14) + (65+)}{15\text{–}64}\times100
+```
 
 **Worked example.** 3 200 000 young, 1 100 000 elderly and 5 500 000 of working age:
-$(3\,200\,000 + 1\,100\,000)\div5\,500\,000\times100 = 78$ dependants per 100 people of working age.
+$`(3\,200\,000 + 1\,100\,000)\div5\,500\,000\times100 = 78`$ dependants per 100 people of working age.
 
 - In LICs most dependants are **young** (Niger's ratio is over 100).
 - In HICs a growing share are **elderly** (Japan's ratio is about 70, mostly old).

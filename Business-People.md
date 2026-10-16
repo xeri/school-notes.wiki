@@ -258,7 +258,9 @@ An **employment contract** sets out the employer and employee, start date, job t
 
 **Labour turnover** is the proportion of the workforce leaving in a year:
 
-$$\text{labour turnover} = \frac{\text{number of employees leaving in a year}}{\text{number of people employed}}\times100$$
+```math
+\text{labour turnover} = \frac{\text{number of employees leaving in a year}}{\text{number of people employed}}\times100
+```
 
 High turnover brings recruitment and training costs, lower output, and weak loyalty and team spirit — but also fresh ideas, a chance to hire better staff, and a natural way to cut labour costs. Modern firms also support **work–life balance** through flexible hours, working from home, job sharing and sabbaticals.
 

@@ -28,7 +28,9 @@ Firms compete on **price** (cuts, discounts, free delivery, special offers) and 
 
 **Market share** compares one firm's sales with the total market's, using the **same period and the same measurement basis**:
 
-$$\text{market share} = \frac{\text{firm's sales}}{\text{total market sales}}\times100$$
+```math
+\text{market share} = \frac{\text{firm's sales}}{\text{total market sales}}\times100
+```
 
 **Market growth** is the percentage increase in the size of the whole market.
 
@@ -136,14 +138,16 @@ Price is the only element of the mix that directly affects revenue rather than c
 
 **Price elasticity of demand (PED)** measures the responsiveness of quantity demanded to a change in price:
 
-$$\text{PED} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in price}}$$
+```math
+\text{PED} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in price}}
+```
 
 Ignore the minus sign when judging the size. (The IGCSE syllabus examines the **meaning** of elastic and inelastic demand and its use in pricing decisions; it does not examine the PED calculation itself.)
 
 - Between 0 and 1 — **inelastic** (essentials such as petrol, few substitutes, a strong brand): a price *rise* increases total revenue; a cut reduces it.
 - Greater than 1 — **elastic** (luxuries, many substitutes): a price *rise* reduces total revenue; a cut increases it.
 
-*Numerical example.* A seller shifts 400 bottles at \$20 — revenue \$8000. Cutting the price to \$18 requires $8000/18 = 444.4$, so **445 whole bottles**, merely to match the old revenue. And matching revenue is not matching profit: the extra units carry extra variable cost and the promotion itself costs money. Compare **contribution** after variable costs, less the extra fixed cost of the campaign.
+*Numerical example.* A seller shifts 400 bottles at \$20 — revenue \$8000. Cutting the price to \$18 requires $`8000/18 = 444.4`$, so **445 whole bottles**, merely to match the old revenue. And matching revenue is not matching profit: the extra units carry extra variable cost and the promotion itself costs money. Compare **contribution** after variable costs, less the extra fixed cost of the campaign.
 
 ## Promotion
 

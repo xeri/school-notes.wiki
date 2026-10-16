@@ -6,8 +6,12 @@
 
 **Production** turns raw materials into goods and services; it is an **absolute** measure of the amount produced in a period. **Productivity** is the ratio of outputs to inputs — how **efficient** the business is. (Of four farms, the one with most milk has the highest production; the one with most milk per cow has the highest productivity.)
 
-$$\text{labour productivity} = \frac{\text{total output in a period}}{\text{number of employees}}$$
-$$\text{revenue productivity of labour} = \frac{\text{total revenue}}{\text{number of employees}}$$
+```math
+\text{labour productivity} = \frac{\text{total output in a period}}{\text{number of employees}}
+```
+```math
+\text{revenue productivity of labour} = \frac{\text{total revenue}}{\text{number of employees}}
+```
 
 Higher productivity lowers **unit labour cost** — provided pay and quality are unchanged. Ways to raise it: training, performance-related pay, a better working environment, cutting waste, managing inventory well, lean production, and new technology and automation. The benefits: more output and revenue, lower average cost, fewer resources used, more competitive prices, higher wages and higher profit.
 
@@ -69,26 +73,34 @@ The **costs of holding inventory**: storage, handling, shrinkage (damaged, lost 
 
 ## Break-even analysis
 
-Let $F$ be total fixed costs, $p$ the selling price per unit and $v$ the variable cost per unit.
+Let $`F`$ be total fixed costs, $`p`$ the selling price per unit and $`v`$ the variable cost per unit.
 
-$$\text{contribution per unit} = p - v$$
-$$\text{break-even output} = \frac{F}{p-v}$$
-$$\text{profit} = q(p-v) - F$$
-$$\text{margin of safety} = \text{actual output} - \text{break-even output}$$
+```math
+\text{contribution per unit} = p - v
+```
+```math
+\text{break-even output} = \frac{F}{p-v}
+```
+```math
+\text{profit} = q(p-v) - F
+```
+```math
+\text{margin of safety} = \text{actual output} - \text{break-even output}
+```
 
 **Break-even analysis** uses charts or calculations to find the output at which a business covers its costs. The **break-even point** is where total cost = total revenue, so profit is zero.
 
 **Using cost data to decide.** Cost information helps set prices, decide whether to continue or stop making a product, choose a location or supplier, and set budgets. *Example:* a product sells for \$10 with a variable cost of \$7, so each unit still contributes \$3 towards fixed costs. Stopping it would not remove the shared fixed costs, so in the short run the firm is better off continuing — unless the resources could earn more contribution making something else.
 
-**Fixed costs** (overheads) do not change with output and must be paid even with no sales (rent, insurance, salaries). **Variable costs** (direct costs) change with output (materials, piece-rate wages, power used in production). **Total cost** $= F + vq$. **Total revenue** $=$ price × quantity sold. **Average cost** $=$ total cost ÷ output. Each unit's **contribution** goes first towards the fixed costs, then to profit.
+**Fixed costs** (overheads) do not change with output and must be paid even with no sales (rent, insurance, salaries). **Variable costs** (direct costs) change with output (materials, piece-rate wages, power used in production). **Total cost** $`= F + vq`$. **Total revenue** $`=`$ price × quantity sold. **Average cost** $`=`$ total cost ÷ output. Each unit's **contribution** goes first towards the fixed costs, then to profit.
 
-**Worked example.** $F = \$4800$, $p = \$20$, $v = \$12$.
+**Worked example.** $`F = \$4800`$, $`p = \$20`$, $`v = \$12`$.
 
-- Contribution $= 20 - 12 = \$8$ per unit
-- Break-even $= 4800/8 = 600$ units
-- At 750 units: margin of safety $= 150$ units
-- Profit $= 750(8) - 4800 = \$1200$
-- Check: revenue $750\times20 = \$15\,000$; total cost $4800 + 750(12) = \$13\,800$; profit $\$1200$ ✓
+- Contribution $`= 20 - 12 = \$8`$ per unit
+- Break-even $`= 4800/8 = 600`$ units
+- At 750 units: margin of safety $`= 150`$ units
+- Profit $`= 750(8) - 4800 = \$1200`$
+- Check: revenue $`750\times20 = \$15\,000`$; total cost $`4800 + 750(12) = \$13\,800`$; profit $`\$1200`$ ✓
 
 **Break-even chart.** Output on the horizontal axis, costs and revenue in dollars on the vertical. Plot fixed cost as a horizontal line, total cost rising from the fixed-cost intercept, and total revenue rising from the origin. Break-even is where total revenue crosses total cost; the vertical gap between them to the right is profit, to the left is loss.
 

@@ -8,8 +8,8 @@ State the relationship being investigated, then name three things explicitly:
 
 | | Example: how does pendulum length affect period? |
 |---|---|
-| **Independent variable** — what you change | length $l$, five values from 0.20 m to 1.00 m |
-| **Dependent variable** — what you measure | period $T$ |
+| **Independent variable** — what you change | length $`l`$, five values from 0.20 m to 1.00 m |
+| **Dependent variable** — what you measure | period $`T`$ |
 | **Control variables** — what you keep the same | mass of bob, amplitude (small), same pivot, no push on release |
 
 Then say **how**, with apparatus and units:
@@ -38,11 +38,11 @@ Justify the choice by the precision: "a micrometer, because the wire is about 0.
 - Independent variable in the first column, in order.
 - All values in a column to the **same number of decimal places**, set by the instrument's resolution.
 - Do not invent precision the instrument cannot deliver — a metre rule gives 0.452 m, not 0.4523 m.
-- Include a column for the mean of repeats, and for any processed quantity (e.g. $T^2$).
+- Include a column for the mean of repeats, and for any processed quantity (e.g. $`T^2`$).
 
 ## Graphs
 
-- Independent variable on the **horizontal** axis, unless the analysis needs otherwise (e.g. plotting $T^2$ against $l$ to get a straight line).
+- Independent variable on the **horizontal** axis, unless the analysis needs otherwise (e.g. plotting $`T^2`$ against $`l`$ to get a straight line).
 - Label both axes with quantity **and** unit.
 - Choose a scale in easy steps (1, 2, 5, 10) that uses **more than half** the grid in both directions. Awkward scales like 3 per square lose marks and cause plotting errors.
 - Plot points as small crosses or encircled dots.
@@ -50,9 +50,11 @@ Justify the choice by the precision: "a micrometer, because the wire is about 0.
 
 **Gradient.** Pick two widely separated points **on the line** (not data points), draw a large triangle, and calculate
 
-$$\text{gradient} = \frac{\Delta y}{\Delta x}$$
+```math
+\text{gradient} = \frac{\Delta y}{\Delta x}
+```
 
-with units. State the units — a $T^2$-against-$l$ gradient is in s²/m.
+with units. State the units — a $`T^2`$-against-$`l`$ gradient is in s²/m.
 
 **Intercept.** Read where the best-fit line crosses the axis. A non-zero intercept where the physics predicts zero usually indicates a **systematic** error.
 

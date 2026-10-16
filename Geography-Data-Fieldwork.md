@@ -80,37 +80,37 @@ This page covers graphs, calculations and the full fieldwork method for river, c
 
 | Quantity | Formula |
 |---|---|
-| Population density | $\dfrac{\text{population}}{\text{area in km}^2}$ |
-| Percentage | $\dfrac{\text{part}}{\text{whole}}\times100$ |
-| Percentage change | $\dfrac{\text{new}-\text{old}}{\text{old}}\times100$ |
-| Rate per 1000 | $\dfrac{\text{events}}{\text{population}}\times1000$ |
-| Natural increase | $\text{birth rate} - \text{death rate}$ |
-| Dependency ratio | $\dfrac{(0\text{–}14)+(65+)}{15\text{–}64}\times100$ |
-| Mean | $\dfrac{\sum x}{n}$ |
+| Population density | $`\dfrac{\text{population}}{\text{area in km}^2}`$ |
+| Percentage | $`\dfrac{\text{part}}{\text{whole}}\times100`$ |
+| Percentage change | $`\dfrac{\text{new}-\text{old}}{\text{old}}\times100`$ |
+| Rate per 1000 | $`\dfrac{\text{events}}{\text{population}}\times1000`$ |
+| Natural increase | $`\text{birth rate} - \text{death rate}`$ |
+| Dependency ratio | $`\dfrac{(0\text{–}14)+(65+)}{15\text{–}64}\times100`$ |
+| Mean | $`\dfrac{\sum x}{n}`$ |
 | Median | the middle value when the data are ranked |
 | Mode | the most frequently occurring value |
-| Range | $\text{maximum} - \text{minimum}$ |
-| Interquartile range | $Q_3 - Q_1$ |
-| Gradient | $\dfrac{\text{vertical rise}}{\text{horizontal distance}}$ |
-| River discharge | $\text{cross-sectional area} \times \text{velocity}$ (m³/s) |
-| Cross-sectional area | $\text{width}\times\text{mean depth}$ |
-| Map distance to ground distance | $\text{map distance}\times\text{scale factor}$ |
-| Pie-graph sector | $\text{percentage}\times3.6°$ |
+| Range | $`\text{maximum} - \text{minimum}`$ |
+| Interquartile range | $`Q_3 - Q_1`$ |
+| Gradient | $`\dfrac{\text{vertical rise}}{\text{horizontal distance}}`$ |
+| River discharge | $`\text{cross-sectional area} \times \text{velocity}`$ (m³/s) |
+| Cross-sectional area | $`\text{width}\times\text{mean depth}`$ |
+| Map distance to ground distance | $`\text{map distance}\times\text{scale factor}`$ |
+| Pie-graph sector | $`\text{percentage}\times3.6°`$ |
 
 **Mean, median, mode and range.** Data: 4, 7, 7, 9, 13, 15, 17.
-- Mean $= 72\div7 = 10.3$.
-- Median $= 9$ (the fourth of seven values).
-- Mode $= 7$.
-- Range $= 17-4 = 13$.
+- Mean $`= 72\div7 = 10.3`$.
+- Median $`= 9`$ (the fourth of seven values).
+- Mode $`= 7`$.
+- Range $`= 17-4 = 13`$.
 
-**Interquartile range.** Ranked data: 11, 14, 16, 18, 21, 25, 28, 33 ($n = 8$).
-- $Q_1$ is the mean of the 2nd and 3rd values: $(14+16)\div2 = 15$.
-- $Q_3$ is the mean of the 6th and 7th: $(25+28)\div2 = 26.5$.
-- $\text{IQR} = 26.5-15 = 11.5$. It describes the middle half of the data, so it is not distorted by one extreme value.
+**Interquartile range.** Ranked data: 11, 14, 16, 18, 21, 25, 28, 33 ($`n = 8`$).
+- $`Q_1`$ is the mean of the 2nd and 3rd values: $`(14+16)\div2 = 15`$.
+- $`Q_3`$ is the mean of the 6th and 7th: $`(25+28)\div2 = 26.5`$.
+- $`\text{IQR} = 26.5-15 = 11.5`$. It describes the middle half of the data, so it is not distorted by one extreme value.
 
-**Percentage change.** A town grows from 40 000 to 46 000: $(46\,000-40\,000)\div40\,000\times100 = 15\%$.
+**Percentage change.** A town grows from 40 000 to 46 000: $`(46\,000-40\,000)\div40\,000\times100 = 15\%`$.
 
-**Pie graph.** A sector measured as 126°: $126\div360\times100 = 35\%$.
+**Pie graph.** A sector measured as 126°: $`126\div360\times100 = 35\%`$.
 
 Always show the working, give the unit, and round sensibly. One decimal place is usually enough, and a population cannot be 3.7 people.
 

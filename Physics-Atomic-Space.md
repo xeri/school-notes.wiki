@@ -15,7 +15,7 @@
 2. Some were **deflected** through small angles — there is a concentrated **positive** charge repelling them.
 3. A very few **bounced back** through more than 90° — that positive charge is in a very small nucleus that holds **most of the mass** of the atom.
 
-The plum-pudding model predicts only tiny deflections, so it had to go. The nucleus is roughly $10^5$ times smaller than the diameter of the inner electron orbits.
+The plum-pudding model predicts only tiny deflections, so it had to go. The nucleus is roughly $`10^5`$ times smaller than the diameter of the inner electron orbits.
 
 **Ions.** An atom that **loses** electrons becomes a **positive ion**; one that **gains** electrons becomes a **negative ion**. The nucleus is unchanged.
 
@@ -31,37 +31,39 @@ The nucleus contains **protons** and **neutrons** (together, **nucleons**). Elec
 
 A **nuclide** is one specific nucleus, written in **nuclide notation**:
 
-$${}^{A}_{Z}\mathrm{X}$$
+```math
+{}^{A}_{Z}\mathrm{X}
+```
 
-- $Z$ = **proton number** (atomic number) — identifies the element, and is the relative **charge** of the nucleus ($+Z$)
-- $A$ = **nucleon number** (mass number) = protons + neutrons — the relative **mass** of the nucleus
-- number of neutrons $= A - Z$
+- $`Z`$ = **proton number** (atomic number) — identifies the element, and is the relative **charge** of the nucleus ($`+Z`$)
+- $`A`$ = **nucleon number** (mass number) = protons + neutrons — the relative **mass** of the nucleus
+- number of neutrons $`= A - Z`$
 
-**Worked example.** ${}^{235}_{\ 92}\mathrm{U}$ has 92 protons, $235 - 92 = 143$ neutrons and 235 nucleons. Its nucleus has charge $+92$ (in units of the proton charge).
+**Worked example.** $`{}^{235}_{\ 92}\mathrm{U}`$ has 92 protons, $`235 - 92 = 143`$ neutrons and 235 nucleons. Its nucleus has charge $`+92`$ (in units of the proton charge).
 
-**Isotopes** are nuclides of the same element — same $Z$, different $A$, so different numbers of neutrons. Carbon-12 and carbon-14 are isotopes: both $Z = 6$, with 6 and 8 neutrons. An element can have several isotopes; some are stable, some radioactive.
+**Isotopes** are nuclides of the same element — same $`Z`$, different $`A`$, so different numbers of neutrons. Carbon-12 and carbon-14 are isotopes: both $`Z = 6`$, with 6 and 8 neutrons. An element can have several isotopes; some are stable, some radioactive.
 
 Particles and radiations in nuclide notation — learn these, they are the building blocks of every nuclear equation:
 
-| Particle | Symbol | $A$ | $Z$ |
+| Particle | Symbol | $`A`$ | $`Z`$ |
 |---|---|---|---|
-| α-particle (helium nucleus) | ${}^{4}_{2}\mathrm{He}$ or ${}^{4}_{2}\alpha$ | 4 | 2 |
-| β-particle (fast electron) | ${}^{\ \ 0}_{-1}\mathrm{e}$ or ${}^{\ \ 0}_{-1}\beta$ | 0 | −1 |
-| γ-ray | ${}^{0}_{0}\gamma$ | 0 | 0 |
-| neutron | ${}^{1}_{0}\mathrm{n}$ | 1 | 0 |
-| proton | ${}^{1}_{1}\mathrm{p}$ (or ${}^{1}_{1}\mathrm{H}$) | 1 | 1 |
+| α-particle (helium nucleus) | $`{}^{4}_{2}\mathrm{He}`$ or $`{}^{4}_{2}\alpha`$ | 4 | 2 |
+| β-particle (fast electron) | $`{}^{\ \ 0}_{-1}\mathrm{e}`$ or $`{}^{\ \ 0}_{-1}\beta`$ | 0 | −1 |
+| γ-ray | $`{}^{0}_{0}\gamma`$ | 0 | 0 |
+| neutron | $`{}^{1}_{0}\mathrm{n}`$ | 1 | 0 |
+| proton | $`{}^{1}_{1}\mathrm{p}`$ (or $`{}^{1}_{1}\mathrm{H}`$) | 1 | 1 |
 
-The β-particle gets $Z = -1$ because it carries one negative charge; $A = 0$ because an electron is not a nucleon.
+The β-particle gets $`Z = -1`$ because it carries one negative charge; $`A = 0`$ because an electron is not a nucleon.
 
 ## The three emissions
 
 | | α (alpha) | β⁻ (beta) | γ (gamma) |
 |---|---|---|---|
 | What it is | helium nucleus, 2p + 2n | fast electron **from the nucleus** | high-frequency EM wave |
-| Notation | ${}^{4}_{2}\mathrm{He}$ | ${}^{\ \ 0}_{-1}\mathrm{e}$ | ${}^{0}_{0}\gamma$ |
+| Notation | $`{}^{4}_{2}\mathrm{He}`$ | $`{}^{\ \ 0}_{-1}\mathrm{e}`$ | $`{}^{0}_{0}\gamma`$ |
 | Relative charge | +2 | −1 | 0 |
 | Relative mass | 4 | about 1/1840 | 0 |
-| Typical speed | slow (about 5% of $c$) | fast (up to 98% of $c$) | $c$ |
+| Typical speed | slow (about 5% of $`c`$) | fast (up to 98% of $`c`$) | $`c`$ |
 | Ionising effect | **most** | medium | **least** |
 | Range in air | a few cm | about a metre | very large; intensity falls with distance |
 | Stopped by | a sheet of paper (or skin) | a few mm of aluminium | reduced by thick lead or concrete, never fully stopped |
@@ -80,7 +82,7 @@ The β-particle gets $Z = -1$ because it carries one negative charge; $A = 0$ be
 
 Deflection in a field is the test that tells α, β and γ apart by **charge**; absorption (paper, aluminium, lead) tells them apart by **penetration**.
 
-β⁺ (positron) emission is **not in scope** — the Pre-Q objectives and the IGCSE 0625 syllabus both say every β here means β⁻. (For reference only: in β⁺ decay a proton becomes a neutron and $Z$ falls by 1. Do not use it in answers.)
+β⁺ (positron) emission is **not in scope** — the Pre-Q objectives and the IGCSE 0625 syllabus both say every β here means β⁻. (For reference only: in β⁺ decay a proton becomes a neutron and $`Z`$ falls by 1. Do not use it in answers.)
 
 ## Radioactive decay
 
@@ -94,39 +96,53 @@ In **α or β decay** the proton number changes, so the nucleus becomes a **diff
 
 **α-decay** — the nucleus loses 2 protons and 2 neutrons.
 
-$${}^{A}_{Z}\mathrm{X} \rightarrow {}^{A-4}_{Z-2}\mathrm{Y} + {}^{4}_{2}\mathrm{He}$$
+```math
+{}^{A}_{Z}\mathrm{X} \rightarrow {}^{A-4}_{Z-2}\mathrm{Y} + {}^{4}_{2}\mathrm{He}
+```
 
 *Example.* Uranium-238 decays by α emission:
 
-$${}^{238}_{\ 92}\mathrm{U} \rightarrow {}^{234}_{\ 90}\mathrm{Th} + {}^{4}_{2}\mathrm{He}$$
+```math
+{}^{238}_{\ 92}\mathrm{U} \rightarrow {}^{234}_{\ 90}\mathrm{Th} + {}^{4}_{2}\mathrm{He}
+```
 
-Check: $238 = 234 + 4$ ✓ and $92 = 90 + 2$ ✓. Uranium (92) has become thorium (90).
+Check: $`238 = 234 + 4`$ ✓ and $`92 = 90 + 2`$ ✓. Uranium (92) has become thorium (90).
 
 **β⁻-decay** — inside the nucleus **a neutron changes into a proton and an electron**, and the electron is shot out as the β-particle:
 
-$${}^{1}_{0}\mathrm{n} \rightarrow {}^{1}_{1}\mathrm{p} + {}^{\ \ 0}_{-1}\mathrm{e}$$
+```math
+{}^{1}_{0}\mathrm{n} \rightarrow {}^{1}_{1}\mathrm{p} + {}^{\ \ 0}_{-1}\mathrm{e}
+```
 
 So the nucleon number stays the same (one neutron swapped for one proton) and the proton number goes **up by one**:
 
-$${}^{A}_{Z}\mathrm{X} \rightarrow {}^{\ \ \ A}_{Z+1}\mathrm{Y} + {}^{\ \ 0}_{-1}\mathrm{e}$$
+```math
+{}^{A}_{Z}\mathrm{X} \rightarrow {}^{\ \ \ A}_{Z+1}\mathrm{Y} + {}^{\ \ 0}_{-1}\mathrm{e}
+```
 
 *Example.* Carbon-14 decays by β emission:
 
-$${}^{14}_{\ 6}\mathrm{C} \rightarrow {}^{14}_{\ 7}\mathrm{N} + {}^{\ \ 0}_{-1}\mathrm{e}$$
+```math
+{}^{14}_{\ 6}\mathrm{C} \rightarrow {}^{14}_{\ 7}\mathrm{N} + {}^{\ \ 0}_{-1}\mathrm{e}
+```
 
-Check: $14 = 14 + 0$ ✓ and $6 = 7 + (-1)$ ✓. Carbon (6) has become nitrogen (7). Strontium-90 does the same: ${}^{90}_{38}\mathrm{Sr} \rightarrow {}^{90}_{39}\mathrm{Y} + {}^{\ \ 0}_{-1}\mathrm{e}$.
+Check: $`14 = 14 + 0`$ ✓ and $`6 = 7 + (-1)`$ ✓. Carbon (6) has become nitrogen (7). Strontium-90 does the same: $`{}^{90}_{38}\mathrm{Sr} \rightarrow {}^{90}_{39}\mathrm{Y} + {}^{\ \ 0}_{-1}\mathrm{e}`$.
 
-**γ-emission** — the nucleus loses surplus energy as an electromagnetic wave. Nothing changes in $A$ or $Z$; the element is the same. γ is usually emitted **straight after an α or β decay**, when the new nucleus is left with excess energy (an "excited" nucleus, marked with an asterisk).
+**γ-emission** — the nucleus loses surplus energy as an electromagnetic wave. Nothing changes in $`A`$ or $`Z`$; the element is the same. γ is usually emitted **straight after an α or β decay**, when the new nucleus is left with excess energy (an "excited" nucleus, marked with an asterisk).
 
-$${}^{A}_{Z}\mathrm{X}^{*} \rightarrow {}^{A}_{Z}\mathrm{X} + {}^{0}_{0}\gamma$$
+```math
+{}^{A}_{Z}\mathrm{X}^{*} \rightarrow {}^{A}_{Z}\mathrm{X} + {}^{0}_{0}\gamma
+```
 
 *Example.* Cobalt-60 β-decays to an excited nickel-60 nucleus, which then emits γ:
 
-$${}^{60}_{27}\mathrm{Co} \rightarrow {}^{60}_{28}\mathrm{Ni}^{*} + {}^{\ \ 0}_{-1}\mathrm{e} \qquad {}^{60}_{28}\mathrm{Ni}^{*} \rightarrow {}^{60}_{28}\mathrm{Ni} + {}^{0}_{0}\gamma$$
+```math
+{}^{60}_{27}\mathrm{Co} \rightarrow {}^{60}_{28}\mathrm{Ni}^{*} + {}^{\ \ 0}_{-1}\mathrm{e} \qquad {}^{60}_{28}\mathrm{Ni}^{*} \rightarrow {}^{60}_{28}\mathrm{Ni} + {}^{0}_{0}\gamma
+```
 
 ### What happens to A and Z
 
-| Emission | Change to $A$ | Change to $Z$ | Neutrons | Protons | New element? |
+| Emission | Change to $`A`$ | Change to $`Z`$ | Neutrons | Protons | New element? |
 |---|---|---|---|---|---|
 | α | **−4** | **−2** | −2 | −2 | yes, two places down the periodic table |
 | β⁻ | **0** | **+1** | −1 | +1 | yes, one place up |
@@ -134,21 +150,21 @@ $${}^{60}_{27}\mathrm{Co} \rightarrow {}^{60}_{28}\mathrm{Ni}^{*} + {}^{\ \ 0}_{
 
 ### How to balance a nuclear equation
 
-1. Write the parent nucleus on the left and every product on the right, all in ${}^{A}_{Z}\mathrm{X}$ form.
-2. **Top numbers**: total $A$ on the left = total $A$ on the right.
-3. **Bottom numbers**: total $Z$ on the left = total $Z$ on the right (the β-particle counts as $-1$).
-4. Use the new $Z$ to name the element (from the periodic table given in the question).
+1. Write the parent nucleus on the left and every product on the right, all in $`{}^{A}_{Z}\mathrm{X}`$ form.
+2. **Top numbers**: total $`A`$ on the left = total $`A`$ on the right.
+3. **Bottom numbers**: total $`Z`$ on the left = total $`Z`$ on the right (the β-particle counts as $`-1`$).
+4. Use the new $`Z`$ to name the element (from the periodic table given in the question).
 
-*Worked example — find the unknown.* ${}^{222}_{\ 86}\mathrm{Rn} \rightarrow {}^{218}_{\ 84}\mathrm{Po} + \mathrm{X}$. Then $A_X = 222 - 218 = 4$ and $Z_X = 86 - 84 = 2$, so X is ${}^{4}_{2}\mathrm{He}$ — an **α-particle**.
+*Worked example — find the unknown.* $`{}^{222}_{\ 86}\mathrm{Rn} \rightarrow {}^{218}_{\ 84}\mathrm{Po} + \mathrm{X}`$. Then $`A_X = 222 - 218 = 4`$ and $`Z_X = 86 - 84 = 2`$, so X is $`{}^{4}_{2}\mathrm{He}`$ — an **α-particle**.
 
-*Worked example — a decay chain.* ${}^{238}_{\ 92}\mathrm{U}$ emits an α, then two β⁻ in turn. After α: $A = 234$, $Z = 90$ (thorium). After the first β: $A = 234$, $Z = 91$ (protactinium). After the second β: $A = 234$, $Z = 92$ — **uranium again**, now ${}^{234}_{\ 92}\mathrm{U}$, an isotope of the original.
+*Worked example — a decay chain.* $`{}^{238}_{\ 92}\mathrm{U}`$ emits an α, then two β⁻ in turn. After α: $`A = 234`$, $`Z = 90`$ (thorium). After the first β: $`A = 234`$, $`Z = 91`$ (protactinium). After the second β: $`A = 234`$, $`Z = 92`$ — **uranium again**, now $`{}^{234}_{\ 92}\mathrm{U}`$, an isotope of the original.
 
 **This loses marks**
 
-- Writing the β-particle as ${}^{0}_{1}\mathrm{e}$ — its proton number is **−1**.
-- Taking 2 off $A$ for an α-decay instead of 4. α changes $A$ by 4 and $Z$ by 2.
+- Writing the β-particle as $`{}^{0}_{1}\mathrm{e}`$ — its proton number is **−1**.
+- Taking 2 off $`A`$ for an α-decay instead of 4. α changes $`A`$ by 4 and $`Z`$ by 2.
 - Saying β-decay "removes an electron from the shell". The electron is **created in the nucleus** when a neutron turns into a proton.
-- Saying γ-emission changes the element. It changes neither $A$ nor $Z$.
+- Saying γ-emission changes the element. It changes neither $`A`$ nor $`Z`$.
 - Not checking both rows of numbers. Always add up the top row and the bottom row separately.
 
 ## Background radiation and detection
@@ -171,7 +187,7 @@ To identify an emission experimentally, place paper, then aluminium, then lead b
 
 The **half-life** of an isotope is the time taken for **half the nuclei** of that isotope in any sample to decay — equivalently, for the **count rate** (activity) to fall to half. Each isotope has its own fixed half-life, from fractions of a second to billions of years.
 
-After 1 half-life, ½ remains; after 2, ¼; after 3, ⅛; after $n$, $(\tfrac12)^n$.
+After 1 half-life, ½ remains; after 2, ¼; after 3, ⅛; after $`n`$, $`(\tfrac12)^n`$.
 
 ![Decay curve: count rate halves from 800 to 400 to 200 to 100 counts per minute every hour, approaching but never reaching zero](phys-half-life.svg)
 
@@ -179,13 +195,13 @@ After 1 half-life, ½ remains; after 2, ¼; after 3, ⅛; after $n$, $(\tfrac12)
 
 **Worked example (table).** A source has a corrected count rate of 800 counts/min. Four hours later it reads 50 counts/min. Find the half-life.
 
-$800 \to 400 \to 200 \to 100 \to 50$ is **4 half-lives** in 4 hours, so the half-life is **1 hour**.
+$`800 \to 400 \to 200 \to 100 \to 50`$ is **4 half-lives** in 4 hours, so the half-life is **1 hour**.
 
-**Worked example (what remains).** A 6.4 g sample of iodine-131 has a half-life of 8 days. How much is left after 24 days? $24/8 = 3$ half-lives: $6.4 \to 3.2 \to 1.6 \to 0.80$ g.
+**Worked example (what remains).** A 6.4 g sample of iodine-131 has a half-life of 8 days. How much is left after 24 days? $`24/8 = 3`$ half-lives: $`6.4 \to 3.2 \to 1.6 \to 0.80`$ g.
 
 **Worked example with background.** The background is 20 counts/min. A sample reads 340 counts/min initially and 100 counts/min after 90 minutes.
 
-Corrected: $340 - 20 = 320$ and $100 - 20 = 80$. That is a fall by a factor of 4, so 2 half-lives in 90 min — a half-life of **45 minutes**.
+Corrected: $`340 - 20 = 320`$ and $`100 - 20 = 80`$. That is a fall by a factor of 4, so 2 half-lives in 90 min — a half-life of **45 minutes**.
 
 If the graph shows **uncorrected** counts, the curve levels off at the background count instead of heading towards zero. Subtract the background from every reading before halving.
 
@@ -229,15 +245,21 @@ A slow neutron is absorbed by a uranium-235 nucleus, making it very unstable. It
 
 General form:
 
-$${}^{1}_{0}\mathrm{n} + {}^{235}_{\ 92}\mathrm{U} \rightarrow \text{two smaller nuclei} + 2\text{ or }3\,{}^{1}_{0}\mathrm{n} + \text{energy}$$
+```math
+{}^{1}_{0}\mathrm{n} + {}^{235}_{\ 92}\mathrm{U} \rightarrow \text{two smaller nuclei} + 2\text{ or }3\,{}^{1}_{0}\mathrm{n} + \text{energy}
+```
 
 Two possible splits — the daughter nuclei vary from one fission to the next:
 
-$${}^{1}_{0}\mathrm{n} + {}^{235}_{\ 92}\mathrm{U} \rightarrow {}^{141}_{\ 56}\mathrm{Ba} + {}^{92}_{36}\mathrm{Kr} + 3\,{}^{1}_{0}\mathrm{n} + \text{energy}$$
+```math
+{}^{1}_{0}\mathrm{n} + {}^{235}_{\ 92}\mathrm{U} \rightarrow {}^{141}_{\ 56}\mathrm{Ba} + {}^{92}_{36}\mathrm{Kr} + 3\,{}^{1}_{0}\mathrm{n} + \text{energy}
+```
 
-$${}^{1}_{0}\mathrm{n} + {}^{235}_{\ 92}\mathrm{U} \rightarrow {}^{140}_{\ 54}\mathrm{Xe} + {}^{94}_{38}\mathrm{Sr} + 2\,{}^{1}_{0}\mathrm{n} + \text{energy}$$
+```math
+{}^{1}_{0}\mathrm{n} + {}^{235}_{\ 92}\mathrm{U} \rightarrow {}^{140}_{\ 54}\mathrm{Xe} + {}^{94}_{38}\mathrm{Sr} + 2\,{}^{1}_{0}\mathrm{n} + \text{energy}
+```
 
-Check the first: $A$: $1 + 235 = 141 + 92 + 3(1) = 236$ ✓; $Z$: $0 + 92 = 56 + 36 + 3(0) = 92$ ✓. Remember to multiply the neutron by how many there are.
+Check the first: $`A`$: $`1 + 235 = 141 + 92 + 3(1) = 236`$ ✓; $`Z`$: $`0 + 92 = 56 + 36 + 3(0) = 92`$ ✓. Remember to multiply the neutron by how many there are.
 
 **Chain reaction.** The neutrons released can each split another U-235 nucleus, which releases more neutrons, and so on. In a **nuclear reactor** the chain reaction is kept steady:
 
@@ -251,11 +273,15 @@ Check the first: $A$: $1 + 235 = 141 + 92 + 3(1) = 236$ ✓; $Z$: $0 + 92 = 56 +
 
 Two light nuclei, such as isotopes of hydrogen, collide and **join** to form a heavier nucleus, releasing energy. Because both nuclei are **positive**, they repel strongly; fusion only happens at **extremely high temperature** (millions of °C, so the nuclei move fast enough) and **high pressure/density** (so they collide often enough) — conditions found in the cores of **stars**.
 
-$${}^{2}_{1}\mathrm{H} + {}^{3}_{1}\mathrm{H} \rightarrow {}^{4}_{2}\mathrm{He} + {}^{1}_{0}\mathrm{n} + \text{energy}$$
+```math
+{}^{2}_{1}\mathrm{H} + {}^{3}_{1}\mathrm{H} \rightarrow {}^{4}_{2}\mathrm{He} + {}^{1}_{0}\mathrm{n} + \text{energy}
+```
 
-$${}^{1}_{1}\mathrm{H} + {}^{2}_{1}\mathrm{H} \rightarrow {}^{3}_{2}\mathrm{He} + {}^{0}_{0}\gamma$$
+```math
+{}^{1}_{1}\mathrm{H} + {}^{2}_{1}\mathrm{H} \rightarrow {}^{3}_{2}\mathrm{He} + {}^{0}_{0}\gamma
+```
 
-Check the first: $A$: $2 + 3 = 4 + 1$ ✓; $Z$: $1 + 1 = 2 + 0$ ✓. In the **Sun** and other stable stars, hydrogen nuclei fuse, in several steps, into **helium**.
+Check the first: $`A`$: $`2 + 3 = 4 + 1`$ ✓; $`Z`$: $`1 + 1 = 2 + 0`$ ✓. In the **Sun** and other stable stars, hydrogen nuclei fuse, in several steps, into **helium**.
 
 **Mass and energy.** In both fission and fusion the total mass of the products is slightly **less** than the total mass before; that "missing" mass has been converted into the energy released. (No values are needed.)
 
@@ -300,13 +326,17 @@ The force that keeps a planet in orbit is the **gravitational attraction of the 
 
 For a near-circular orbit, the average orbital speed is the circumference divided by the period:
 
-$$v = \frac{2\pi r}{T}$$
+```math
+v = \frac{2\pi r}{T}
+```
 
-where $r$ is the average orbital radius (m) and $T$ the orbital period (s).
+where $`r`$ is the average orbital radius (m) and $`T`$ the orbital period (s).
 
-**Worked example.** A satellite orbits at $r = 7.0\times10^6$ m with a period of 100 minutes (6000 s):
+**Worked example.** A satellite orbits at $`r = 7.0\times10^6`$ m with a period of 100 minutes (6000 s):
 
-$$v = \frac{2\pi(7.0\times10^6)}{6000} = 7.3\times10^3\ \text{m/s}$$
+```math
+v = \frac{2\pi(7.0\times10^6)}{6000} = 7.3\times10^3\ \text{m/s}
+```
 
 Gravitational field strength:
 
@@ -317,13 +347,15 @@ So planets further from the Sun feel a weaker pull and **orbit more slowly**, as
 
 **Speed around an elliptical orbit.** A body moves **fastest when closest** to the Sun. Explained by **conservation of energy**: as it falls inwards it loses gravitational potential energy and gains the same amount of kinetic energy; moving outwards, kinetic energy is converted back into gravitational potential energy and it slows.
 
-**Interpreting planetary data.** Questions give a table (orbital distance, orbital period, density, surface temperature, surface $g$). Look for trends: period increases with distance; surface temperature generally falls with distance (Venus is the exception, because of its thick CO₂ atmosphere); inner planets have high density (rock and metal), outer planets low density (gas).
+**Interpreting planetary data.** Questions give a table (orbital distance, orbital period, density, surface temperature, surface $`g`$). Look for trends: period increases with distance; surface temperature generally falls with distance (Venus is the exception, because of its thick CO₂ atmosphere); inner planets have high density (rock and metal), outer planets low density (gas).
 
-**Light travel time.** Light crosses space at $c = 3.0\times10^8$ m/s, so
+**Light travel time.** Light crosses space at $`c = 3.0\times10^8`$ m/s, so
 
-$$t = \frac{d}{c}$$
+```math
+t = \frac{d}{c}
+```
 
-Sun to Earth, $d = 1.5\times10^{11}$ m: $t = 1.5\times10^{11}/3.0\times10^8 = 500$ s, about **8 minutes**. We see the Sun as it was 8 minutes ago.
+Sun to Earth, $`d = 1.5\times10^{11}`$ m: $`t = 1.5\times10^{11}/3.0\times10^8 = 500`$ s, about **8 minutes**. We see the Sun as it was 8 minutes ago.
 
 ## Stars and galaxies
 
@@ -331,7 +363,7 @@ Sun to Earth, $d = 1.5\times10^{11}$ m: $t = 1.5\times10^{11}/3.0\times10^8 = 50
 
 A **galaxy** is a group of many billions of stars. The Sun is one star in the **Milky Way** galaxy. The other stars of the Milky Way are much further from Earth than the Sun is.
 
-A **light-year** is a **distance** — not a time — equal to the distance light travels in (the vacuum of) space in one year, about $9.5\times10^{15}$ m. Check: $3.0\times10^8 \times 365 \times 24 \times 3600 = 9.5\times10^{15}$ m.
+A **light-year** is a **distance** — not a time — equal to the distance light travels in (the vacuum of) space in one year, about $`9.5\times10^{15}`$ m. Check: $`3.0\times10^8 \times 365 \times 24 \times 3600 = 9.5\times10^{15}`$ m.
 
 The Milky Way is one of many billions of galaxies making up the Universe. Its diameter is about **100 000 light-years**.
 
@@ -353,13 +385,13 @@ The Milky Way is one of many billions of galaxies making up the Universe. Its di
 
 ## Astronomical distances
 
-The distance $d$ to a far galaxy can be found from the **brightness of a supernova** in it: supernovae of a given type have a known actual brightness, so the observed brightness reveals how far away they are.
+The distance $`d`$ to a far galaxy can be found from the **brightness of a supernova** in it: supernovae of a given type have a known actual brightness, so the observed brightness reveals how far away they are.
 
 ## Redshift and the expanding Universe
 
 **Redshift** is an increase in the observed wavelength of electromagnetic radiation emitted from receding stars and galaxies.
 
-Light from distant galaxies is redshifted compared with the same light emitted on Earth. Almost every galaxy is redshifted, and the further away it is the greater the shift — evidence that the **Universe is expanding**, which supports the **Big Bang theory**. The recession speed $v$ can be calculated from the size of the wavelength change.
+Light from distant galaxies is redshifted compared with the same light emitted on Earth. Almost every galaxy is redshifted, and the further away it is the greater the shift — evidence that the **Universe is expanding**, which supports the **Big Bang theory**. The recession speed $`v`$ can be calculated from the size of the wavelength change.
 
 **Cosmic microwave background radiation (CMBR).** Microwave radiation of a specific frequency is observed coming from **all directions**, at all points in space around us. It was produced **shortly after the Universe was formed** (as high-energy radiation); as the Universe expanded, its wavelength was stretched until it is now in the **microwave** region. It is the second key piece of evidence for the Big Bang.
 
@@ -370,17 +402,21 @@ Light from distant galaxies is redshifted compared with the same light emitted o
 
 ## Hubble's law
 
-The **Hubble constant** $H_0$ is the ratio of a galaxy's recession speed to its distance from Earth:
+The **Hubble constant** $`H_0`$ is the ratio of a galaxy's recession speed to its distance from Earth:
 
-$$H_0 = \frac{v}{d}$$
+```math
+H_0 = \frac{v}{d}
+```
 
-with $v$ in m/s, $d$ in m, so $H_0$ in s⁻¹. The current estimate is $H_0 \approx 2.2\times10^{-18}$ s⁻¹.
+with $`v`$ in m/s, $`d`$ in m, so $`H_0`$ in s⁻¹. The current estimate is $`H_0 \approx 2.2\times10^{-18}`$ s⁻¹.
 
-**Worked example.** A galaxy is $5.0\times10^{24}$ m away. Its recession speed is $v = H_0 d = 2.2\times10^{-18} \times 5.0\times10^{24} = 1.1\times10^7$ m/s.
+**Worked example.** A galaxy is $`5.0\times10^{24}`$ m away. Its recession speed is $`v = H_0 d = 2.2\times10^{-18} \times 5.0\times10^{24} = 1.1\times10^7`$ m/s.
 
-Rearranged, $\dfrac{d}{v} = \dfrac{1}{H_0}$ gives an **estimate of the age of the Universe** — the time for which galaxies have been separating at their present rates. That a single number works for galaxies in every direction is evidence that all the matter in the Universe was once at a single point.
+Rearranged, $`\dfrac{d}{v} = \dfrac{1}{H_0}`$ gives an **estimate of the age of the Universe** — the time for which galaxies have been separating at their present rates. That a single number works for galaxies in every direction is evidence that all the matter in the Universe was once at a single point.
 
-$$\frac{1}{H_0} = \frac{1}{2.2\times10^{-18}} = 4.5\times10^{17}\ \text{s} \approx 14\ \text{billion years}$$
+```math
+\frac{1}{H_0} = \frac{1}{2.2\times10^{-18}} = 4.5\times10^{17}\ \text{s} \approx 14\ \text{billion years}
+```
 
 
 ---

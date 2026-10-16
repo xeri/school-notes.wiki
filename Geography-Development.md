@@ -59,7 +59,9 @@ Brazil and Indonesia score *higher* on the HPI than the UK or NZ because they re
 
 **Worked example — percentage change.** GNI per capita rises from US\$1800 to US\$2340:
 
-$$\text{\% change} = \frac{\text{new} - \text{old}}{\text{old}}\times100 = \frac{2340-1800}{1800}\times100 = 30\%$$
+```math
+\text{\% change} = \frac{\text{new} - \text{old}}{\text{old}}\times100 = \frac{2340-1800}{1800}\times100 = 30\%
+```
 
 ## The development gap
 

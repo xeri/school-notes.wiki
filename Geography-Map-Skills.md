@@ -42,7 +42,9 @@ Practise on this extract. It has a grid of 1 km squares, a linear scale, a north
 
 ## Scale, distance and area
 
-$$\text{ground distance} = \text{map distance} \times \text{scale factor}$$
+```math
+\text{ground distance} = \text{map distance} \times \text{scale factor}
+```
 
 | Scale | 1 cm on the map represents | 1 km on the ground is | One grid square |
 |---|---|---|---|
@@ -51,7 +53,7 @@ $$\text{ground distance} = \text{map distance} \times \text{scale factor}$$
 | 1:100 000 | 1 km | 1 cm | |
 
 - A scale may be given as a **ratio** (1:50 000), a **linear scale bar**, or a **statement** ("2 cm to 1 km").
-- **Straight-line distance.** On a 1:50 000 map, a line of 7.4 cm is $7.4 \times 500 = 3700$ m $= 3.7$ km. Better still, mark it on the paper strip and read it off the scale bar.
+- **Straight-line distance.** On a 1:50 000 map, a line of 7.4 cm is $`7.4 \times 500 = 3700`$ m $`= 3.7`$ km. Better still, mark it on the paper strip and read it off the scale bar.
 - **Curved route** (a road, railway or river):
   1. Lay the straight edge of the plain paper at the start and mark it.
   2. Follow the route to the first bend, mark the paper, and pivot it to follow the next straight section.
@@ -59,7 +61,7 @@ $$\text{ground distance} = \text{map distance} \times \text{scale factor}$$
   4. Hold the finished edge against the linear scale and read off the distance.
 
   Say whether you measured the *route* or the *straight line*; a winding road is always longer. The specification recommends this paper method over rulers.
-- **Area.** Count the whole grid squares, then add part-squares as halves. On 1:50 000 and 1:25 000 maps each square is 1 km², so 14 whole squares plus 6 part-squares is about $14 + 3 = 17$ km².
+- **Area.** Count the whole grid squares, then add part-squares as halves. On 1:50 000 and 1:25 000 maps each square is 1 km², so 14 whole squares plus 6 part-squares is about $`14 + 3 = 17`$ km².
 - **Translate scale into real size and shape:** "the lake is about 1.5 km long, elongated north–south, and 300 m wide".
 
 ## Direction and bearings
@@ -95,11 +97,13 @@ $$\text{ground distance} = \text{map distance} \times \text{scale factor}$$
 
 **Relief vocabulary:** ridge, plateau, scarp, escarpment, col, saddle, spur, interlocking spurs, re-entrant, flood plain, terrace, valley floor, valley side, watershed, steep-sided, deeply incised (cut), broad, gently sloping, undulating, dissected, rugged.
 
-$$\text{gradient} = \frac{\text{vertical rise (m)}}{\text{horizontal distance (m)}}$$
+```math
+\text{gradient} = \frac{\text{vertical rise (m)}}{\text{horizontal distance (m)}}
+```
 
 **Worked example.** A slope rises from 120 m to 300 m over 3 cm on a 1:50 000 map.
-- Rise $= 300-120 = 180$ m. Horizontal distance $= 3\times500 = 1500$ m.
-- Gradient $= 180/1500 = 0.12$. As a ratio that is $1500/180 = 8.3$, so **1 in 8.3**. As a percentage, $0.12\times100 = 12\%$.
+- Rise $`= 300-120 = 180`$ m. Horizontal distance $`= 3\times500 = 1500`$ m.
+- Gradient $`= 180/1500 = 0.12`$. As a ratio that is $`1500/180 = 8.3`$, so **1 in 8.3**. As a percentage, $`0.12\times100 = 12\%`$.
 - **Height difference** is just the higher height minus the lower, in metres.
 
 ![Drawing a cross-section: contour crossings on line X–Y transferred to a height profile](geo-cross-section.svg)

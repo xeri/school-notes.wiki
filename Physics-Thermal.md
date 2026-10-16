@@ -22,7 +22,9 @@ Temperature measures the **average kinetic energy** of the molecules — faster 
 
 The **Kelvin** scale is the scientific temperature scale because it is proportional to molecular kinetic energy. **0 K = −273 °C** (absolute zero) is the lowest possible temperature, where the particles have the least kinetic energy (the Pre-Q wording: molecular motion stops).
 
-$$T/\mathrm{K} = T/^\circ\mathrm{C} + 273$$
+```math
+T/\mathrm{K} = T/^\circ\mathrm{C} + 273
+```
 
 So 27 °C = 300 K. Note that a *change* of 20 °C equals a *change* of 20 K — the interval is identical, only the zero differs.
 
@@ -38,31 +40,35 @@ Collisions lose no kinetic energy — molecules do not slow down and stop even a
 
 | Law | Held constant | Relationship |
 |---|---|---|
-| Boyle | temperature | $pV = \text{constant}$ |
-| Gay-Lussac | volume | $P/T = \text{constant}$ |
-| Charles | pressure | $V/T = \text{constant}$ |
+| Boyle | temperature | $`pV = \text{constant}`$ |
+| Gay-Lussac | volume | $`P/T = \text{constant}`$ |
+| Charles | pressure | $`V/T = \text{constant}`$ |
 
 Combined, for a fixed mass of gas:
 
-$$\frac{P_1V_1}{T_1} = \frac{P_2V_2}{T_2}$$
+```math
+\frac{P_1V_1}{T_1} = \frac{P_2V_2}{T_2}
+```
 
 **Temperatures must be in kelvin.** Always. Pressure and volume can be in any units, as long as both sides use the same ones.
 
-As graphs: $p$ against $V$ at constant temperature is a curve (inverse proportion), and $p$ against $1/V$ is a straight line through the origin. $P$ against $T$ (constant volume) and $V$ against $T$ (constant pressure) are straight lines through the origin when $T$ is in kelvin; against °C they cut the temperature axis at −273 °C.
+As graphs: $`p`$ against $`V`$ at constant temperature is a curve (inverse proportion), and $`p`$ against $`1/V`$ is a straight line through the origin. $`P`$ against $`T`$ (constant volume) and $`V`$ against $`T`$ (constant pressure) are straight lines through the origin when $`T`$ is in kelvin; against °C they cut the temperature axis at −273 °C.
 
 These laws describe an **ideal gas**. A real gas follows them well at ordinary conditions, but the combined equation becomes unreliable at very high pressure or at low temperature close to where the gas liquefies, because the molecules' own size and the forces between them start to matter.
 
 *Molecular explanations.* Reducing the volume at constant temperature packs the same molecules into less space, so they hit the walls more often per second and the pressure rises. Raising the temperature at constant volume makes the molecules faster, so they hit harder and more often, and the pressure rises.
 
-**Worked example (Boyle's law).** A syringe holds 60 cm³ of air at 100 kPa. It is slowly pushed in to 20 cm³ at constant temperature. $p_2 = p_1V_1/V_2 = 100\times60/20 = 300$ kPa — a third of the volume, three times the pressure.
+**Worked example (Boyle's law).** A syringe holds 60 cm³ of air at 100 kPa. It is slowly pushed in to 20 cm³ at constant temperature. $`p_2 = p_1V_1/V_2 = 100\times60/20 = 300`$ kPa — a third of the volume, three times the pressure.
 
-**This loses marks:** using °C in $P/T$ or $V/T$ (always convert to K); applying $pV$ = constant when the temperature changes; saying the molecules "get bigger" when a gas expands.
+**This loses marks:** using °C in $`P/T`$ or $`V/T`$ (always convert to K); applying $`pV`$ = constant when the temperature changes; saying the molecules "get bigger" when a gas expands.
 
 **Worked example (combined).** 250 cm³ of gas at 100 kPa and 27 °C is compressed to 150 cm³ at 57 °C.
 
-$T_1 = 300$ K, $T_2 = 330$ K.
+$`T_1 = 300`$ K, $`T_2 = 330`$ K.
 
-$$P_2 = \frac{P_1V_1T_2}{T_1V_2} = \frac{100\times250\times330}{300\times150} = 183\ \text{kPa}$$
+```math
+P_2 = \frac{P_1V_1T_2}{T_1V_2} = \frac{100\times250\times330}{300\times150} = 183\ \text{kPa}
+```
 
 ## Evaporation
 
@@ -86,7 +92,9 @@ A body in contact with an evaporating liquid loses energy to it and cools — sw
 
 Heating increases molecular vibration and average separation, so solids, liquids and gases all expand at constant pressure. The order of magnitude is:
 
-$$\text{gases} \gg \text{liquids} > \text{solids}$$
+```math
+\text{gases} \gg \text{liquids} > \text{solids}
+```
 
 because the weaker the forces between molecules, the more freely the separation can grow.
 
@@ -115,28 +123,34 @@ Raising a body's temperature increases its internal energy: the molecules vibrat
 
 **Heat** is energy transferred from a hotter body to a colder one because of the temperature difference.
 
-**Thermal capacity** $C$ of a whole object is the energy needed to raise its temperature by 1 K: $C = mc$, in J/K.
+**Thermal capacity** $`C`$ of a whole object is the energy needed to raise its temperature by 1 K: $`C = mc`$, in J/K.
 
-**Specific heat capacity** $c$ is the energy required per unit mass per unit temperature increase — the energy needed to raise **1 kg** of a substance by **1 K** (or 1 °C):
+**Specific heat capacity** $`c`$ is the energy required per unit mass per unit temperature increase — the energy needed to raise **1 kg** of a substance by **1 K** (or 1 °C):
 
-$$Q = mc\Delta T \qquad c = \frac{\Delta E}{m\Delta\theta}$$
+```math
+Q = mc\Delta T \qquad c = \frac{\Delta E}{m\Delta\theta}
+```
 
-$Q$ (or $\Delta E$) in J, $m$ in kg, $\Delta T$ (or $\Delta\theta$) in K or °C, $c$ in J/(kg·K) = J/(kg·°C). A rise in temperature means an increase in the **average kinetic energy** of all the particles.
+$`Q`$ (or $`\Delta E`$) in J, $`m`$ in kg, $`\Delta T`$ (or $`\Delta\theta`$) in K or °C, $`c`$ in J/(kg·K) = J/(kg·°C). A rise in temperature means an increase in the **average kinetic energy** of all the particles.
 
-*Experiment.* Mass a metal block, insert an electric immersion heater and a thermometer into drilled holes, lag the block, record the starting temperature. Run the heater at known $V$ and $I$ for time $t$, so $Q = VIt$. Record the final temperature and calculate $c = Q/(m\Delta T)$. Lagging reduces heat loss, the main source of error, which makes the measured $c$ too high.
+*Experiment.* Mass a metal block, insert an electric immersion heater and a thermometer into drilled holes, lag the block, record the starting temperature. Run the heater at known $`V`$ and $`I`$ for time $`t`$, so $`Q = VIt`$. Record the final temperature and calculate $`c = Q/(m\Delta T)`$. Lagging reduces heat loss, the main source of error, which makes the measured $`c`$ too high.
 
 *Experiment (liquid).* Same method with a known mass of water in a lagged beaker or polystyrene cup with a lid, stirring before each temperature reading.
 
-**Worked example (finding c).** A 1.0 kg aluminium block is heated by a 12 V, 4.0 A heater for 5.0 min and rises from 20 °C to 36 °C. $Q = VIt = 12 \times 4.0 \times 300 = 14\,400$ J, so $c = 14\,400/(1.0 \times 16) = 900$ J/(kg·K). Energy lost to the surroundings makes the measured rise smaller, so the calculated $c$ comes out **too high**.
+**Worked example (finding c).** A 1.0 kg aluminium block is heated by a 12 V, 4.0 A heater for 5.0 min and rises from 20 °C to 36 °C. $`Q = VIt = 12 \times 4.0 \times 300 = 14\,400`$ J, so $`c = 14\,400/(1.0 \times 16) = 900`$ J/(kg·K). Energy lost to the surroundings makes the measured rise smaller, so the calculated $`c`$ comes out **too high**.
 
-**Worked example.** Heating 0.50 kg of water ($c = 4200$ J/(kg·K)) by 20 K needs $0.50\times4200\times20 = 42\,000$ J.
+**Worked example.** Heating 0.50 kg of water ($`c = 4200`$ J/(kg·K)) by 20 K needs $`0.50\times4200\times20 = 42\,000`$ J.
 
-$Q = mc\Delta T$ cannot be used during a change of state, because the temperature does not change then — use $Q = ml$ instead.
+$`Q = mc\Delta T`$ cannot be used during a change of state, because the temperature does not change then — use $`Q = ml`$ instead.
 
-**Mixing (conservation of energy).** With no losses, the energy given out by the hot body equals the energy taken in by the cold one. Example: a 0.20 kg copper block ($c = 390$ J/(kg·K)) at 100 °C is dropped into 0.50 kg of water at 20 °C. At final temperature $T$:
+**Mixing (conservation of energy).** With no losses, the energy given out by the hot body equals the energy taken in by the cold one. Example: a 0.20 kg copper block ($`c = 390`$ J/(kg·K)) at 100 °C is dropped into 0.50 kg of water at 20 °C. At final temperature $`T`$:
 
-$$0.20\times390\times(100 - T) = 0.50\times4200\times(T - 20)$$
-$$7800 - 78T = 2100T - 42\,000 \Rightarrow T = \frac{49\,800}{2178} = 22.9\ ^\circ\text{C}$$
+```math
+0.20\times390\times(100 - T) = 0.50\times4200\times(T - 20)
+```
+```math
+7800 - 78T = 2100T - 42\,000 \Rightarrow T = \frac{49\,800}{2178} = 22.9\ ^\circ\text{C}
+```
 
 **Latent heat.** During melting or boiling, energy input changes the molecular *arrangement* rather than the temperature, so the temperature stays constant. Breaking molecular bonds requires energy; forming them releases it.
 
@@ -147,13 +161,15 @@ Water melts at **0 °C** and boils at **100 °C** at standard atmospheric pressu
 
 The **melting point** is the fixed temperature at which a pure solid turns to liquid; the **boiling point** is the fixed temperature at which a liquid boils throughout, at a given pressure (100 °C for pure water at standard atmospheric pressure). In **condensation** gas molecules slow and come close enough for attractive forces to hold them as a liquid; in **solidification** liquid molecules lose energy and settle into fixed positions in a lattice. Both release the latent heat that was absorbed in the reverse change, so the temperature stays constant while they happen.
 
-**Specific latent heat** $l$ is the energy per kilogram to change state:
+**Specific latent heat** $`l`$ is the energy per kilogram to change state:
 
-$$Q = ml$$
+```math
+Q = ml
+```
 
-*Experiment (ice).* Put crushed melting ice in a funnel with an immersion heater; collect and mass the water that drips in a known time, with a second unheated funnel as a control for room-temperature melting. Subtract the control mass. Then $l = VIt/m$.
+*Experiment (ice).* Put crushed melting ice in a funnel with an immersion heater; collect and mass the water that drips in a known time, with a second unheated funnel as a control for room-temperature melting. Subtract the control mass. Then $`l = VIt/m`$.
 
-*Experiment (steam).* Boil water with a heater of known power, mass the water lost in a measured time once boiling is steady, and use $l = VIt/m$.
+*Experiment (steam).* Boil water with a heater of known power, mass the water lost in a measured time once boiling is steady, and use $`l = VIt/m`$.
 
 A cooling curve for a pure substance shows flat plateaus at the melting and boiling points — temperature constant while energy leaves.
 

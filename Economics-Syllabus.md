@@ -85,7 +85,9 @@ The Pre-Q data question is worth 20 marks, so expect a shorter version of the sa
 2. **Read the data carefully.** For a table, check the **units** (\$m or \$bn, %, index numbers), the **time period** and the **base year**. For a graph, read the axis titles and scale before the line. Note whether figures are **levels** (GDP in \$bn) or **rates** (growth in %) — a falling growth rate still means GDP is rising, just more slowly.
 3. **Describe trends precisely**: the overall direction, the highest and lowest points with their years and values, and any exception ("rose every year except 2020, when it fell from 4.1% to −1.4%").
 4. **Calculate percentage changes** from the original value:
-   $$\%\ \text{change} = \frac{\text{new} - \text{original}}{\text{original}}\times100$$
+   ```math
+   \%\ \text{change} = \frac{\text{new} - \text{original}}{\text{original}}\times100
+   ```
    Keep percentage **points** separate from per cent: unemployment rising from 4% to 5% is a rise of **1 percentage point** but **25%**.
 5. **"Use the data" / "refer to the source"** marks are only earned by **quoting figures** from the source in your answer. If a question says *using the information*, every paragraph should contain a number or fact from it — answers that ignore the case are capped.
 6. **Spot the economics in the case** — a fall in the exchange rate, a new tax, rising unemployment — and apply the theory to *that* country, firm or market.
@@ -118,7 +120,7 @@ Treat the marks as a guide to length: roughly one developed sentence per mark.
 | **Analyse** | examine in detail to show meaning, identify elements and the relationship between them |
 | **Discuss** | write about issues or topics in depth, in a structured way |
 
-**What "analyse" needs.** A logical chain of cause and effect in which **every link is explained**: *the Reserve Bank raises the OCR* → *borrowing costs rise* → *households cut spending on credit* → *demand falls* → *firms raise prices less* → *inflation falls*. Use connectives — "because", "which leads to", "so", "as a result". Where a diagram fits, **draw it and refer to it** ("price rises from $P_1$ to $P_2$"). A list of unexplained points scores little however long it is.
+**What "analyse" needs.** A logical chain of cause and effect in which **every link is explained**: *the Reserve Bank raises the OCR* → *borrowing costs rise* → *households cut spending on credit* → *demand falls* → *firms raise prices less* → *inflation falls*. Use connectives — "because", "which leads to", "so", "as a result". Where a diagram fits, **draw it and refer to it** ("price rises from $`P_1`$ to $`P_2`$"). A list of unexplained points scores little however long it is.
 
 **What "discuss" needs.** Two developed sides — why it might, and why it might not — followed by a judgement. Point-based mark schemes typically cap each side (for example up to 5 marks for each side of an 8-mark discussion), so a one-sided answer cannot score full marks. The department's guidance adds that a **conclusion is required**: 1 mark for a limited conclusion, 2 for a strong one.
 
@@ -178,8 +180,7 @@ The teaching material describes long answers worth 8 or 10 marks — in the 20-m
 - Barter and its problems; the characteristics and functions of money; the money supply.
 - Spending, saving and borrowing, and the factors that influence them; disposable income; interest rates and the real return.
 - The money market: commercial banks, investment banks, credit unions and the central bank; how banks make a profit; why banks matter to consumers, producers and government.
-- Classifying firms by sector (primary, secondary, tertiary) and by ownership (private, public); why small firms survive and the challenges they face.
-- What determines the demand for factors of production.
+- The stock exchange (NZX): its functions; market capitalisation; IPOs; preference shares, ordinary shares and government bonds; bullish and bearish markets.
 
 ## 4. Demand, supply and the market
 

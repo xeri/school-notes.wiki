@@ -85,7 +85,7 @@ The **money market** is like any other market: everyone who wants to borrow mone
 
 ### Interest rates and the real return
 
-The **interest rate** is the price of money: the reward for saving and the cost of borrowing. Simple interest on \$2000 saved for a year at 5% is $2000 \times 0.05 = 100$ — \$100.
+The **interest rate** is the price of money: the reward for saving and the cost of borrowing. Simple interest on \$2000 saved for a year at 5% is $`2000 \times 0.05 = 100`$ — \$100.
 
 What matters to savers and borrowers is the **real** interest rate — the nominal rate minus inflation. At 5% interest and 3% inflation, the real return is about 2%: the \$2100 at the end of the year buys only about 2% more than the \$2000 did. If inflation is above the interest rate, the real rate is **negative** — savers lose purchasing power and borrowers gain, which is why high inflation discourages saving.
 
@@ -93,7 +93,9 @@ What matters to savers and borrowers is the **real** interest rate — the nomin
 
 The **stock exchange** (stock market) is where shares and government bonds are bought and sold. New Zealand's is the **NZX**; others include the New York, London and Tokyo exchanges. Both Ltds and plcs sell shares to raise finance, but **only plcs** can sell shares on the stock exchange. The total value of a company's issued shares is its **market capitalisation**.
 
-$$\text{market capitalisation} = \text{share price} \times \text{number of shares issued}$$
+```math
+\text{market capitalisation} = \text{share price} \times \text{number of shares issued}
+```
 
 | Function | What happens |
 |---|---|

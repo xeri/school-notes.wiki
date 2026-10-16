@@ -23,23 +23,23 @@ Everything else is derived from these: speed m/s, acceleration m/s², force N (=
 Convert **before** substituting into an equation.
 
 - 72 km/h = 72 × 1000 / 3600 = **20 m/s**
-- 1 cm³ = $10^{-6}$ m³ — all three dimensions shrink by 100, so the factor is $100^3$
+- 1 cm³ = $`10^{-6}`$ m³ — all three dimensions shrink by 100, so the factor is $`100^3`$
 - 2.7 g/cm³ = 2700 kg/m³
 - 5 kJ = 5000 J
 
-Standard form keeps very large and very small numbers manageable: the speed of light is $3.00\times10^8$ m/s, not 300000000 m/s.
+Standard form keeps very large and very small numbers manageable: the speed of light is $`3.00\times10^8`$ m/s, not 300000000 m/s.
 
 | Prefix | Symbol | Multiplier |
 |---|---|---|
-| giga | G | $10^9$ |
-| mega | M | $10^6$ |
-| kilo | k | $10^3$ |
-| centi | c | $10^{-2}$ |
-| milli | m | $10^{-3}$ |
-| micro | μ | $10^{-6}$ |
-| nano | n | $10^{-9}$ |
+| giga | G | $`10^9`$ |
+| mega | M | $`10^6`$ |
+| kilo | k | $`10^3`$ |
+| centi | c | $`10^{-2}`$ |
+| milli | m | $`10^{-3}`$ |
+| micro | μ | $`10^{-6}`$ |
+| nano | n | $`10^{-9}`$ |
 
-*Examples.* 450 nm $= 4.50\times10^{-7}$ m; 2.4 MW $= 2.4\times10^6$ W; 35 mA $= 0.035$ A.
+*Examples.* 450 nm $`= 4.50\times10^{-7}`$ m; 2.4 MW $`= 2.4\times10^6`$ W; 35 mA $`= 0.035`$ A.
 
 **This loses marks:** rounding in the middle of a calculation (only round the final answer); confusing m (milli) with M (mega).
 
@@ -60,7 +60,9 @@ Read a scale with your eye directly in line with the mark to avoid **parallax**.
 
 ## Averaging and repeats
 
-$$\text{average} = \frac{\text{sum of } n \text{ readings}}{n}$$
+```math
+\text{average} = \frac{\text{sum of } n \text{ readings}}{n}
+```
 
 Timing a single pendulum swing of about 2 s with a ±0.2 s reaction error gives a 10% error. Time **ten** swings (about 20 s) and divide by ten: the same ±0.2 s is now 1%. The same trick works for any short, repeatable interval.
 
@@ -79,7 +81,9 @@ A scatter graph of experimental data should have:
 
 Gradient, using a large triangle on the best-fit line:
 
-$$\text{gradient} = \frac{\Delta y}{\Delta x}$$
+```math
+\text{gradient} = \frac{\Delta y}{\Delta x}
+```
 
 The gradient carries units: a distance–time gradient is a speed in m/s; a speed–time gradient is an acceleration in m/s².
 
@@ -97,7 +101,7 @@ A **scalar** has magnitude only. A **vector** has magnitude and direction.
 | time, energy, temperature | force, acceleration, momentum |
 | | electric field strength, gravitational field strength |
 
-Walk 3 m east then 4 m north: the **distance** travelled is 7 m, but the **displacement** is 5 m (by Pythagoras) at $\tan^{-1}(3/4) = 37°$ east of north.
+Walk 3 m east then 4 m north: the **distance** travelled is 7 m, but the **displacement** is 5 m (by Pythagoras) at $`\tan^{-1}(3/4) = 37°`$ east of north.
 
 ### Adding vectors by scale diagram
 
@@ -109,7 +113,7 @@ Walk 3 m east then 4 m north: the **distance** travelled is 7 m, but the **displ
 
 Forces along the same line just add or subtract: 12 N right and 5 N left give 7 N right.
 
-Forces at right angles: calculate with Pythagoras and trigonometry instead of drawing. 3.0 N east and 4.0 N north give a resultant of magnitude $\sqrt{3.0^2 + 4.0^2} = 5.0$ N at $\tan^{-1}(3/4) = 37°$ east of north.
+Forces at right angles: calculate with Pythagoras and trigonometry instead of drawing. 3.0 N east and 4.0 N north give a resultant of magnitude $`\sqrt{3.0^2 + 4.0^2} = 5.0`$ N at $`\tan^{-1}(3/4) = 37°`$ east of north.
 
 
 ---

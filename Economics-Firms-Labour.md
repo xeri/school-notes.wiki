@@ -10,7 +10,9 @@ These two words are not interchangeable, and the exam tests the difference.
 | Example | total output | output per person employed per period |
 | Rises when | more is produced, by any means | the *same* inputs produce more |
 
-$$\text{labour productivity} = \frac{\text{total output}}{\text{number of workers}}$$
+```math
+\text{labour productivity} = \frac{\text{total output}}{\text{number of workers}}
+```
 
 **An increase in production does not always mean an increase in productivity.** If output doubles because twice as many workers were hired, output per worker is unchanged. Say which one the figures show.
 
@@ -147,7 +149,9 @@ No single measure settles it, so use **at least two or three together**. Custome
 | **Market share** | the firm's sales as a percentage of the whole market | needs a clear definition of the market |
 | **Market capitalisation** | total value of shares | only works for companies with traded shares |
 
-$$\text{market share} = \frac{\text{the firm's sales}}{\text{total sales in the market}}\times100$$
+```math
+\text{market share} = \frac{\text{the firm's sales}}{\text{total sales in the market}}\times100
+```
 
 *Worked example.* Four stores:
 
@@ -244,24 +248,24 @@ For **workers**, a merger can mean redundancies but also more training and promo
 | **Indirect cost** | not directly linked to production — the telephone bill |
 | **Fixed cost (FC)** | does not change with output — rent, insurance, market research, advertising, senior management salaries |
 | **Variable cost (VC)** | changes with output — raw materials, components, ingredients, hourly wages, delivery and transport of ingredients |
-| **Total cost** | $TC = FC + VC$ — all the costs the business incurs |
-| **Average (unit) cost** | $AC = TC \div \text{total output}$ |
+| **Total cost** | $`TC = FC + VC`$ — all the costs the business incurs |
+| **Average (unit) cost** | $`AC = TC \div \text{total output}`$ |
 | **Marginal cost** | the extra cost of producing one more unit |
-| **Total revenue** | $TR = \text{price per unit} \times \text{quantity sold}$ |
-| **Average revenue** | $AR = TR \div \text{units sold}$ |
-| **Profit** | $\text{profit} = TR - TC$ |
-| **Contribution per unit** | $\text{selling price} - \text{variable cost per unit}$ |
-| **Break-even output** | $\text{fixed costs} \div \text{contribution per unit}$ |
+| **Total revenue** | $`TR = \text{price per unit} \times \text{quantity sold}`$ |
+| **Average revenue** | $`AR = TR \div \text{units sold}`$ |
+| **Profit** | $`\text{profit} = TR - TC`$ |
+| **Contribution per unit** | $`\text{selling price} - \text{variable cost per unit}`$ |
+| **Break-even output** | $`\text{fixed costs} \div \text{contribution per unit}`$ |
 
 The Cambridge IGCSE syllabus also uses the **averages** of fixed and variable cost; marginal cost and marginal revenue are **not** required.
 
 | Average cost | Formula | Shape as output rises |
 |---|---|---|
-| **Average fixed cost** | $AFC = FC \div \text{output}$ | falls continuously — the same fixed cost is spread over more units |
-| **Average variable cost** | $AVC = VC \div \text{output}$ | usually falls then rises (U-shaped) |
-| **Average total cost** | $ATC = TC \div \text{output} = AFC + AVC$ | U-shaped |
+| **Average fixed cost** | $`AFC = FC \div \text{output}`$ | falls continuously — the same fixed cost is spread over more units |
+| **Average variable cost** | $`AVC = VC \div \text{output}`$ | usually falls then rises (U-shaped) |
+| **Average total cost** | $`ATC = TC \div \text{output} = AFC + AVC`$ | U-shaped |
 
-*Average cost.* If making 10 000 cars costs \$30m in total, average cost is $30\,000\,000/10\,000 = \$3000$ per car — the car must sell for more than \$3000 to make a profit.
+*Average cost.* If making 10 000 cars costs \$30m in total, average cost is $`30\,000\,000/10\,000 = \$3000`$ per car — the car must sell for more than \$3000 to make a profit.
 
 *Worked example — a magazine.* Each copy sells for \$5. Printing-machine hire is \$2400 a month and factory rent \$1600, so FC = \$4000. Materials and wages are \$3 a copy.
 
@@ -276,9 +280,9 @@ The Cambridge IGCSE syllabus also uses the **averages** of fixed and variable co
 | 6000 | \$4000 | \$18 000 | \$22 000 | \$3.67 | \$30 000 | \$8000 |
 | 8000 | \$4000 | \$24 000 | \$28 000 | \$3.50 | \$40 000 | \$12 000 |
 
-Contribution per copy is \$5 − \$3 = \$2, so break-even output is $4000 \div 2 = 2000$ copies — matching the table. Average cost falls as output rises because the fixed cost is spread over more copies.
+Contribution per copy is \$5 − \$3 = \$2, so break-even output is $`4000 \div 2 = 2000`$ copies — matching the table. Average cost falls as output rises because the fixed cost is spread over more copies.
 
-*Averages from the same table.* At 4000 copies: $AFC = 4000 \div 4000 = \$1.00$, $AVC = 12\,000 \div 4000 = \$3.00$, so $ATC = \$4.00$ — matching the AC column. At 8000 copies AFC has halved to \$0.50 while AVC is still \$3.00. Here AVC is constant because each copy costs exactly \$3 to make; in most firms AVC eventually rises (diminishing returns), which gives the U-shaped ATC below.
+*Averages from the same table.* At 4000 copies: $`AFC = 4000 \div 4000 = \$1.00`$, $`AVC = 12\,000 \div 4000 = \$3.00`$, so $`ATC = \$4.00`$ — matching the AC column. At 8000 copies AFC has halved to \$0.50 while AVC is still \$3.00. Here AVC is constant because each copy costs exactly \$3 to make; in most firms AVC eventually rises (diminishing returns), which gives the U-shaped ATC below.
 
 ![Break-even chart for the magazine: FC flat at 4000 dollars, TC rising from 4000 to 28 000 dollars and TR rising from 0 to 40 000 dollars over 0 to 8000 copies; TR crosses TC at 2000 copies and 10 000 dollars, the break-even point, with a loss area to the left and a profit area to the right](econ-break-even.svg)
 
@@ -332,7 +336,7 @@ People choose a job on **wage and non-wage factors**. Pay matters, but so do: th
 
 **Wages are set by the demand for labour against the supply of workers.** A neurosurgeon is very highly paid because demand is high and the supply of neurosurgeons is very low.
 
-**The demand for labour is a *derived* demand** — labour is wanted for the goods and services it produces, not for itself. Bakers are demanded for the bread they bake. The demand curve slopes **downward**: as wages rise from $W$ to $W_1$ the number employed falls from $N$ to $N_1$, because workers are **more affordable at lower wages**.
+**The demand for labour is a *derived* demand** — labour is wanted for the goods and services it produces, not for itself. Bakers are demanded for the bread they bake. The demand curve slopes **downward**: as wages rise from $`W`$ to $`W_1`$ the number employed falls from $`N`$ to $`N_1`$, because workers are **more affordable at lower wages**.
 
 | Shifts demand for labour **right** | Shifts it **left** |
 |---|---|
@@ -358,9 +362,11 @@ It can **bend backwards**: a builder works 35 hours at \$7 an hour (\$245), 40 h
 
 The **labour force** is the part of the working-age population that is **employed or unemployed and looking for work**. The **working-age population** is non-institutionalised people aged 15 and over.
 
-$$\text{LFPR} = \frac{\text{labour force}}{\text{working-age population}}\times100$$
+```math
+\text{LFPR} = \frac{\text{labour force}}{\text{working-age population}}\times100
+```
 
-*Worked example.* Country A: labour force 35 million, working-age population 50 million → $35/50\times100 = 70\%$. Country B: $4.5/7\times100 \approx 64\%$. The total population and the number employed are not used.
+*Worked example.* Country A: labour force 35 million, working-age population 50 million → $`35/50\times100 = 70\%`$. Country B: $`4.5/7\times100 \approx 64\%`$. The total population and the number employed are not used.
 
 **Why the LFPR varies:** how easy it is to live on welfare benefits; the changing social climate (more women working and delaying families); demographics (an older population such as Japan's has a lower rate); cultural attitudes to women working; and geographical mobility (willing to work, but unable to move to where the jobs are). NZ men's participation is higher than women's.
 
@@ -391,11 +397,11 @@ $$\text{LFPR} = \frac{\text{labour force}}{\text{working-age population}}\times1
 
 A **national minimum wage** is the legal minimum a firm may pay. It is introduced when the equilibrium wage is below **subsistence** (workers cannot afford basic needs), to stop **exploitation** (including of migrant workers), and to **reduce income inequality**.
 
-If the labour market is in equilibrium at $W_1$, $N_1$ and a minimum wage $W_2$ is set above it, more workers offer themselves ($N_2$, read from supply) but firms want fewer ($N_3$, read from demand). The minimum wage **raises the pay of those still in work but can increase unemployment**.
+If the labour market is in equilibrium at $`W_1`$, $`N_1`$ and a minimum wage $`W_2`$ is set above it, more workers offer themselves ($`N_2`$, read from supply) but firms want fewer ($`N_3`$, read from demand). The minimum wage **raises the pay of those still in work but can increase unemployment**.
 
 ![Labour market with a minimum wage: demand for labour DL and supply SL cross at E with wage W1 and employment N1. A minimum wage W2 above W1 cuts employment to N3 on DL while N2 workers want jobs on SL; the gap N3 to N2 is unemployment](econ-labour-min-wage.svg)
 
-*Worked example.* At the equilibrium wage of \$22 an hour, 10 000 workers are employed. A minimum wage of \$25 is set: firms now want 9000 workers while 11 500 want jobs. Employment falls by 1000 and unemployment (excess supply) is $11\,500 - 9000 = 2500$. Those still employed earn \$3 an hour more.
+*Worked example.* At the equilibrium wage of \$22 an hour, 10 000 workers are employed. A minimum wage of \$25 is set: firms now want 9000 workers while 11 500 want jobs. Employment falls by 1000 and unemployment (excess supply) is $`11\,500 - 9000 = 2500`$. Those still employed earn \$3 an hour more.
 
 | Positive effects | Negative effects |
 |---|---|

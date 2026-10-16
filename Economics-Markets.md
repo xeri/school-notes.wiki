@@ -111,7 +111,7 @@ Equilibrium is a point of balance, not of fairness. It does **not** mean everyon
 
 ![Market diagram: demand increases while supply is held constant, so both equilibrium price and quantity rise](equilibrium.svg)
 
-Reading the diagram: price is on the vertical axis, quantity per week on the horizontal. $D_1$ shifts right to $D_2$ when demand increases. At the old price $P_1$ buyers now want more than producers supply — a shortage. The price rises, quantity supplied **increases along** $S$, and the market settles at the new intersection $E_2$. Both equilibrium price and quantity rise.
+Reading the diagram: price is on the vertical axis, quantity per week on the horizontal. $`D_1`$ shifts right to $`D_2`$ when demand increases. At the old price $`P_1`$ buyers now want more than producers supply — a shortage. The price rises, quantity supplied **increases along** $`S`$, and the market settles at the new intersection $`E_2`$. Both equilibrium price and quantity rise.
 
 **Two separate steps:** the *shift* of one curve, then the *movement along* the other. Describe both.
 
@@ -130,19 +130,19 @@ Equilibrium changes only when ceteris paribus is broken — a condition of deman
 
 ![Market diagram: supply increases from S1 to S2 with demand unchanged; equilibrium moves from E1 to E2, price falls from P1 to P2 and quantity rises from Q1 to Q2](econ-supply-shift.svg)
 
-*Worked example — supply increases.* An excellent kiwifruit season (a condition of supply) shifts supply right from $S_1$ to $S_2$. At the old price $P_1$ there is now a **surplus**, so sellers cut prices; as the price falls, quantity demanded **extends along** $D$ until the new equilibrium $E_2$: a **lower price** $P_2$ and a **higher quantity** $Q_2$.
+*Worked example — supply increases.* An excellent kiwifruit season (a condition of supply) shifts supply right from $`S_1`$ to $`S_2`$. At the old price $`P_1`$ there is now a **surplus**, so sellers cut prices; as the price falls, quantity demanded **extends along** $`D`$ until the new equilibrium $`E_2`$: a **lower price** $`P_2`$ and a **higher quantity** $`Q_2`$.
 
 **When both curves shift, one outcome becomes ambiguous.** If demand and supply both increase, quantity definitely rises but price depends on which shift is larger. Say so, and state what it depends on — that is the evaluation mark.
 
 ## Numerical equilibrium
 
-Let $Q_d = 100 - 2P$ and $Q_s = 20 + 2P$.
+Let $`Q_d = 100 - 2P`$ and $`Q_s = 20 + 2P`$.
 
-Set them equal: $100 - 2P = 20 + 2P \Rightarrow 80 = 4P \Rightarrow P = 20$, and $Q = 100 - 40 = 60$.
+Set them equal: $`100 - 2P = 20 + 2P \Rightarrow 80 = 4P \Rightarrow P = 20`$, and $`Q = 100 - 40 = 60`$.
 
-If demand rises to $Q_d = 120 - 2P$: $120 - 2P = 20 + 2P \Rightarrow 100 = 4P \Rightarrow P = 25$, and $Q = 120 - 50 = 70$.
+If demand rises to $`Q_d = 120 - 2P`$: $`120 - 2P = 20 + 2P \Rightarrow 100 = 4P \Rightarrow P = 25`$, and $`Q = 120 - 50 = 70`$.
 
-Always substitute back into **both** equations to check ($20 + 2\times25 = 70$).
+Always substitute back into **both** equations to check ($`20 + 2\times25 = 70`$).
 
 ## Price controls
 
@@ -173,7 +173,7 @@ A **price war** is rival firms repeatedly cutting prices to win market share. Co
 
 ## Practice
 
-1. Analyse, using a demand and supply diagram, the effect on the market for tomatoes of a report that tomatoes are good for health. *Model points:* diagram with labelled axes, $D$ and $S$, demand shifted right, $E_1$ and $E_2$ marked; the report changes tastes, so demand increases; a shortage at the old price pushes price up and output rises; if tomato supply is **inelastic** in the short run, the effect falls more on price than on quantity.
+1. Analyse, using a demand and supply diagram, the effect on the market for tomatoes of a report that tomatoes are good for health. *Model points:* diagram with labelled axes, $`D`$ and $`S`$, demand shifted right, $`E_1`$ and $`E_2`$ marked; the report changes tastes, so demand increases; a shortage at the old price pushes price up and output rises; if tomato supply is **inelastic** in the short run, the effect falls more on price than on quantity.
 2. Explain why an increase in price does **not** cause a decrease in demand. *Model points:* law of demand; a price rise reduces **quantity demanded**, a movement along the curve; a decrease in demand is a leftward shift caused by a condition of demand such as falling income.
 3. A long-answer prompt — *discuss whether demand for cars is likely to increase in the future* — is worked through in the exam-technique section of the [syllabus](Economics-Syllabus).
 

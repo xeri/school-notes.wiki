@@ -4,9 +4,13 @@
 
 **Price elasticity of demand (PED)** is the **responsiveness of quantity demanded to a change in price**. Everyone knows quantity demanded falls when price rises; PED tells a firm **by how much**. A train company raising fares wants to know whether peak-hour commuters, who rely on the train, will cut back as much as weekend travellers.
 
-$$\text{PED} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in price}}$$
+```math
+\text{PED} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in price}}
+```
 
-$$\%\ \text{change} = \frac{\text{new} - \text{original}}{\text{original}}\times100$$
+```math
+\%\ \text{change} = \frac{\text{new} - \text{original}}{\text{original}}\times100
+```
 
 Because price and quantity move in opposite directions, the answer is negative. The teaching material reports the **size** of the number and ignores the minus sign — that is the convention used below. Write the sign if a question asks for it.
 
@@ -20,23 +24,25 @@ Because price and quantity move in opposite directions, the answer is negative. 
 
 *Worked example 1.* Price falls from \$5 to \$4; quantity demanded rises from 100 to 110.
 
-- % change in price $= -1/5\times100 = -20\%$
-- % change in quantity $= +10/100\times100 = +10\%$
-- PED $= 10 / 20 = 0.5$ → **inelastic**. Revenue falls from $5\times100 = \$500$ to $4\times110 = \$440$.
+- % change in price $`= -1/5\times100 = -20\%`$
+- % change in quantity $`= +10/100\times100 = +10\%`$
+- PED $`= 10 / 20 = 0.5`$ → **inelastic**. Revenue falls from $`5\times100 = \$500`$ to $`4\times110 = \$440`$.
 
 *Worked example 2.* Price falls from \$40 to \$30; quantity demanded rises from 1000 to 1500.
 
-- % change in price $= -10/40\times100 = -25\%$
-- % change in quantity $= +500/1000\times100 = +50\%$
-- PED $= 50 / 25 = 2$ → **elastic**, a relatively flat demand curve. Revenue rises from $40\times1000 = \$40\,000$ to $30\times1500 = \$45\,000$.
+- % change in price $`= -10/40\times100 = -25\%`$
+- % change in quantity $`= +500/1000\times100 = +50\%`$
+- PED $`= 50 / 25 = 2`$ → **elastic**, a relatively flat demand curve. Revenue rises from $`40\times1000 = \$40\,000`$ to $`30\times1500 = \$45\,000`$.
 
-*Worked example 3.* Price rises from \$10 to \$12; quantity falls from 100 to 70: $30\% / 20\% = 1.5$ → **elastic**. Revenue falls from $\$1000$ to $12\times70 = \$840$.
+*Worked example 3.* Price rises from \$10 to \$12; quantity falls from 100 to 70: $`30\% / 20\% = 1.5`$ → **elastic**. Revenue falls from $`\$1000`$ to $`12\times70 = \$840`$.
 
 Always divide by the **original** value. Getting the formula upside down (price over quantity) is the most common slip.
 
 ## PED and total revenue
 
-$$\text{total revenue} = \text{price} \times \text{quantity sold}$$
+```math
+\text{total revenue} = \text{price} \times \text{quantity sold}
+```
 
 | Demand | Price rises | Price falls |
 |---|---|---|
@@ -50,7 +56,7 @@ So a firm with **elastic** demand can **lower** its price to raise revenue — q
 
 Draw PED by applying the **same** price change to a **steep** curve (inelastic) and a **flat** curve (elastic), then compare the revenue gained on units still sold with the revenue lost on units no longer sold. A **vertical** demand curve is perfectly inelastic (PED = 0); a **horizontal** one is perfectly elastic.
 
-*Worked example — revenue both ways.* A café sells 400 coffees a day at \$5 (revenue \$2000). It raises the price to \$5.50 (+10%) and sales fall to 380 (−5%): PED $= 5/10 = 0.5$, inelastic, and revenue rises to $5.50 \times 380 = \$2090$. Had sales fallen to 320 (−20%), PED $= 2$, elastic, and revenue would have fallen to $5.50 \times 320 = \$1760$.
+*Worked example — revenue both ways.* A café sells 400 coffees a day at \$5 (revenue \$2000). It raises the price to \$5.50 (+10%) and sales fall to 380 (−5%): PED $`= 5/10 = 0.5`$, inelastic, and revenue rises to $`5.50 \times 380 = \$2090`$. Had sales fallen to 320 (−20%), PED $`= 2`$, elastic, and revenue would have fallen to $`5.50 \times 320 = \$1760`$.
 
 **Why PED matters to each decision maker.**
 
@@ -77,13 +83,15 @@ Draw PED by applying the **same** price change to a **steep** curve (inelastic) 
 
 **PES** is the **responsiveness of quantity supplied to a change in price**. Supply is about producers, so PES matters to firms' revenue, costs and output decisions.
 
-$$\text{PES} = \frac{\%\ \text{change in quantity supplied}}{\%\ \text{change in price}}$$
+```math
+\text{PES} = \frac{\%\ \text{change in quantity supplied}}{\%\ \text{change in price}}
+```
 
 PES is positive. Greater than 1 is **elastic** (Qs changes by a larger percentage than price); less than 1 is **inelastic**; 0 is **perfectly inelastic** (a vertical supply curve — a fixed stock); infinity is **perfectly elastic** (horizontal).
 
-*Worked example.* The price of a bunch of carnations rises from 100 cents to 200 cents (+100%) and quantity supplied rises from 10 000 to 12 000 a month (+20%). PES $= 20/100 = 0.2$ → **inelastic**.
+*Worked example.* The price of a bunch of carnations rises from 100 cents to 200 cents (+100%) and quantity supplied rises from 10 000 to 12 000 a month (+20%). PES $`= 20/100 = 0.2`$ → **inelastic**.
 
-*Quick checks.* Price +10%, Qs +20% → PES $= 2$, elastic. Price −12%, Qs −2% → PES $= 2/12 \approx 0.17$, inelastic.
+*Quick checks.* Price +10%, Qs +20% → PES $`= 2`$, elastic. Price −12%, Qs −2% → PES $`= 2/12 \approx 0.17`$, inelastic.
 
 **Inelastic supply is not the same as perfectly inelastic supply.** Inelastic: a price change causes a **smaller** percentage change in quantity supplied (PES < 1). Perfectly inelastic: **no** change at all (PES = 0, vertical curve).
 
@@ -113,7 +121,9 @@ A straight-line supply curve that starts on the **price** axis is elastic, one t
 
 The Cambridge IGCSE syllabus does not require **income elasticity of demand (YED)**, but it explains the normal, inferior and luxury goods met in [Demand, supply and the market](Economics-Markets).
 
-$$\text{YED} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in income}}$$
+```math
+\text{YED} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in income}}
+```
 
 | YED | Type of good | Example |
 |---|---|---|
@@ -121,7 +131,7 @@ $$\text{YED} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in
 | above 1 | **luxury** (income-elastic) normal good | overseas holidays |
 | negative (below 0) | **inferior** good | bus travel, own-brand groceries |
 
-Unlike PED, **the sign matters**. *Worked example:* incomes rise 10% and demand for bus trips falls 4%: YED $= -4/10 = -0.4$, an inferior good.
+Unlike PED, **the sign matters**. *Worked example:* incomes rise 10% and demand for bus trips falls 4%: YED $`= -4/10 = -0.4`$, an inferior good.
 
 ## Market failure
 
@@ -165,7 +175,9 @@ An **externality** is a cost or benefit that falls on a **third party** — some
 | **External benefit** | the positive side-effect enjoyed by third parties |
 | **Social benefit** | private benefit + external benefit |
 
-$$\text{social cost} = \text{private cost} + \text{external cost} \qquad \text{social benefit} = \text{private benefit} + \text{external benefit}$$
+```math
+\text{social cost} = \text{private cost} + \text{external cost} \qquad \text{social benefit} = \text{private benefit} + \text{external benefit}
+```
 
 **Why this is market failure.** Decisions are made on **private** costs and benefits only. A driver pays for the car and petrol but not for the pollution and congestion inflicted on others, so the social cost exceeds the private cost and the activity is **over-produced**. With education, the social benefit exceeds the private benefit, so it is **under-consumed** relative to the social optimum.
 
@@ -219,8 +231,8 @@ A **maximum price** (price ceiling) is a legal upper limit, set **below** equili
 | | Maximum price | Minimum price |
 |---|---|---|
 | Set | below equilibrium | above equilibrium |
-| Result | **shortage** — $Q_d > Q_s$ | **surplus** — $Q_s > Q_d$ |
-| Quantity actually traded | $Q_s$ | $Q_d$ (unless the state buys the surplus) |
+| Result | **shortage** — $`Q_d > Q_s`$ | **surplus** — $`Q_s > Q_d`$ |
+| Quantity actually traded | $`Q_s`$ | $`Q_d`$ (unless the state buys the surplus) |
 | Who gains | buyers who still get the good, at a lower price | producers who still sell, at a higher price |
 | Side effects | queues, waiting lists, rationing, **black markets** at prices above the ceiling, less investment and lower quality | unsold stock that may have to be bought, stored or destroyed; wasted resources; in a labour market, **unemployment** |
 
@@ -236,9 +248,9 @@ The teaching material's own summary of the policy options, with the school's dia
 | Policy | How it works | For | Against |
 |---|---|---|---|
 | **Indirect tax** on a demerit good (cigarettes) | the tax raises the firm's costs, so **supply shifts left**; equilibrium price rises and quantity falls | consumption falls; tax revenue can fund hospitals, anti-smoking campaigns and doctors | demand is **inelastic**, so consumption falls only a little; indirect taxes are **regressive** — they hit the poor hardest |
-| **Rules and regulations** (a minimum legal age for buying cigarettes; alcohol laws; noise controls; learner-driver limits; helmets; car seats; no phones while driving) | fewer people are willing and able to buy, so **demand shifts left** from $D_1$ to $D_2$ and quantity falls from $Q_1$ to $Q_2$ | demerit consumption falls and merit consumption rises; awareness grows and social norms change | black markets; people break rules; enforcement is expensive and slow |
+| **Rules and regulations** (a minimum legal age for buying cigarettes; alcohol laws; noise controls; learner-driver limits; helmets; car seats; no phones while driving) | fewer people are willing and able to buy, so **demand shifts left** from $`D_1`$ to $`D_2`$ and quantity falls from $`Q_1`$ to $`Q_2`$ | demerit consumption falls and merit consumption rises; awareness grows and social norms change | black markets; people break rules; enforcement is expensive and slow |
 | **Education and advertising** (smokefree campaigns, drink-driving campaigns, "5+ a day") | changes tastes and corrects information failure | fewer negative externalities (sick days, accidents, obesity), more positive ones | opportunity cost; may be ignored; ingrained habits change slowly |
-| **Subsidy** for a good with external benefits (public transport) | a payment cuts the firm's costs, so **supply shifts right** from $S_1$ to $S_2$; quantity rises from $Q_1$ to $Q_2$ | more use of buses means less congestion and pollution from cars | opportunity cost of government spending; firms may rely on the subsidy and stop seeking efficiency |
+| **Subsidy** for a good with external benefits (public transport) | a payment cuts the firm's costs, so **supply shifts right** from $`S_1`$ to $`S_2`$; quantity rises from $`Q_1`$ to $`Q_2`$ | more use of buses means less congestion and pollution from cars | opportunity cost of government spending; firms may rely on the subsidy and stop seeking efficiency |
 | **Direct provision**, funded by taxation (schools, libraries, parks, roads) | the state supplies goods with strong external benefits | goods that would be under-consumed are widely used | free riders benefit without paying tax; free provision can cause excess demand, leaving the state to decide who gets it |
 | **Tradable permits** | cap total pollution and let firms trade allowances | sets a firm limit on the harm | needs accurate measurement and a well-set cap |
 

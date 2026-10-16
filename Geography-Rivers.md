@@ -63,9 +63,11 @@ Stores: oceans (about 97% of all water), ice caps and glaciers, groundwater, lak
 
 **Discharge** = the volume of water passing a point in a given time, in **cumecs** (cubic metres per second, m³/s).
 
-$$\text{discharge }(Q) = \text{cross-sectional area} \times \text{mean velocity}$$
+```math
+\text{discharge }(Q) = \text{cross-sectional area} \times \text{mean velocity}
+```
 
-**Worked example.** Width 8 m, mean depth 0.75 m, mean velocity 1.2 m/s: area $= 8\times0.75 = 6$ m²; $Q = 6\times1.2 = 7.2$ m³/s.
+**Worked example.** Width 8 m, mean depth 0.75 m, mean velocity 1.2 m/s: area $`= 8\times0.75 = 6`$ m²; $`Q = 6\times1.2 = 7.2`$ m³/s.
 
 ## River processes
 

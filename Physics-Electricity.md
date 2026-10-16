@@ -60,9 +60,11 @@ An **electric field** is a region in which a charge experiences a force. The fie
 
 **Current** is the rate of flow of charge:
 
-$$I = \frac{Q}{t}$$
+```math
+I = \frac{Q}{t}
+```
 
-Current is the **charge passing a point per unit time**; $I$ in A, $Q$ in C, $t$ in s. *Example.* 120 C passes a point in 1 minute: $I = 120/60 = 2.0$ A.
+Current is the **charge passing a point per unit time**; $`I`$ in A, $`Q`$ in C, $`t`$ in s. *Example.* 120 C passes a point in 1 minute: $`I = 120/60 = 2.0`$ A.
 
 **Direct current (d.c.)** flows in one direction only (from a cell or battery). **Alternating current (a.c.)** repeatedly reverses direction (mains: 50 Hz in NZ).
 
@@ -70,35 +72,43 @@ In a metal, current is a flow of **free electrons**, from negative to positive. 
 
 **E.m.f.** (electromotive force) is the **electrical work done by a source in moving a unit charge around a complete circuit** — the energy changed inside the supply (chemical to electrical in a cell) per coulomb. Measured in volts.
 
-$$E = \frac{W}{Q}$$
+```math
+E = \frac{W}{Q}
+```
 
 **Potential difference** (p.d.) is the **work done by a unit charge passing through a component** — the energy transferred per coulomb in that component. Measured in volts; 1 V = 1 J/C.
 
-$$V = \frac{W}{Q}$$
+```math
+V = \frac{W}{Q}
+```
 
-Measure p.d. with a **voltmeter in parallel** across the component. *Example.* 30 C of charge passes through a lamp and transfers 180 J: $V = 180/30 = 6.0$ V.
+Measure p.d. with a **voltmeter in parallel** across the component. *Example.* 30 C of charge passes through a lamp and transfers 180 J: $`V = 180/30 = 6.0`$ V.
 
 **This loses marks:** "e.m.f. is the force that pushes the current" (it is energy per unit charge, not a force); "current is used up in the lamp" (charge is conserved — energy is transferred).
 
 **Resistance:**
 
-$$R = \frac{V}{I}$$
+```math
+R = \frac{V}{I}
+```
 
 Current is *not* used up passing through a resistor — charge is conserved. For a fixed p.d., more resistance means less current.
 
 **Ohm's law:** the current through a metallic conductor at constant temperature is directly proportional to the p.d. across it. A component that obeys it is **ohmic**.
 
-*Experiment.* Connect the unknown resistor in series with a cell, an ammeter and a variable resistor, with a voltmeter across it. Record several $V$ and $I$ pairs, plot $V$ against $I$: the gradient is $R$. Switch off between readings so the resistor does not heat up. *Example.* 4.5 V across a resistor drives 0.30 A: $R = 4.5/0.30 = 15$ Ω.
+*Experiment.* Connect the unknown resistor in series with a cell, an ammeter and a variable resistor, with a voltmeter across it. Record several $`V`$ and $`I`$ pairs, plot $`V`$ against $`I`$: the gradient is $`R`$. Switch off between readings so the resistor does not heat up. *Example.* 4.5 V across a resistor drives 0.30 A: $`R = 4.5/0.30 = 15`$ Ω.
 
-For a constant current, the p.d. across a conductor is larger when its resistance is larger ($V = IR$).
+For a constant current, the p.d. across a conductor is larger when its resistance is larger ($`V = IR`$).
 
 ### Resistance of a wire
 
 Resistance is **proportional to length** and **inversely proportional to cross-sectional area**:
 
-$$R = \frac{\rho L}{A}$$
+```math
+R = \frac{\rho L}{A}
+```
 
-where $\rho$ is the resistivity, a constant for the material. Double the length, double the resistance; double the diameter (so quadruple the area), quarter the resistance.
+where $`\rho`$ is the resistivity, a constant for the material. Double the length, double the resistance; double the diameter (so quadruple the area), quarter the resistance.
 
 ### I–V characteristics
 
@@ -110,7 +120,7 @@ where $\rho$ is the resistivity, a constant for the material. Double the length,
 
 ![Resistance against temperature for an NTC thermistor and against light intensity for an LDR: both curves fall](phys-sensors.svg)
 
-**This loses marks:** saying the lamp's resistance falls as it heats; drawing the lamp curve as straight; reading resistance as the gradient of an $I$–$V$ graph — on $I$ (y) against $V$ (x) the gradient is $1/R$, and for a curve use $R = V/I$ at the point, not the gradient.
+**This loses marks:** saying the lamp's resistance falls as it heats; drawing the lamp curve as straight; reading resistance as the gradient of an $`I`$–$`V`$ graph — on $`I`$ (y) against $`V`$ (x) the gradient is $`1/R`$, and for a curve use $`R = V/I`$ at the point, not the gradient.
 
 ## Series and parallel circuits
 
@@ -118,14 +128,14 @@ where $\rho$ is the resistivity, a constant for the material. Double the length,
 |---|---|---|
 | Current | the same at every point | source current = sum of branch currents |
 | P.d. | p.d.s across components add to the supply p.d. | the same across each branch |
-| Resistance | $R_T = R_1 + R_2 + \dots$ | $\dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dots$, so for two: $R_T = \dfrac{R_1R_2}{R_1+R_2}$ |
+| Resistance | $`R_T = R_1 + R_2 + \dots`$ | $`\dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dots`$, so for two: $`R_T = \dfrac{R_1R_2}{R_1+R_2}`$ |
 | One lamp fails | all go out | the others stay on |
 
 The combined parallel resistance is always **less** than either individual resistor, because there are more paths for charge to take. Cells in series add their e.m.f.s (a cell connected the wrong way round subtracts).
 
 **Junction rule.** The sum of the currents **entering** a junction equals the sum of the currents **leaving** it, because charge is conserved — it cannot pile up or vanish at the junction. *Example.* 3.0 A enters a junction; one branch carries 1.2 A, so the other carries 1.8 A.
 
-**Worked example (three in parallel).** 6.0 Ω, 3.0 Ω and 2.0 Ω in parallel: $1/R_T = 1/6 + 1/3 + 1/2 = 1/6 + 2/6 + 3/6 = 1$, so $R_T = 1.0$ Ω. Remember to take the reciprocal at the end.
+**Worked example (three in parallel).** 6.0 Ω, 3.0 Ω and 2.0 Ω in parallel: $`1/R_T = 1/6 + 1/3 + 1/2 = 1/6 + 2/6 + 3/6 = 1`$, so $`R_T = 1.0`$ Ω. Remember to take the reciprocal at the end.
 
 Household lamps are wired in **parallel** so each can be switched independently, each gets the full mains p.d., and one failing does not black out the house.
 
@@ -135,29 +145,33 @@ The diagram above is the basic meter circuit: the ammeter is in the main loop, s
 
 **Worked example.** A 6.0 V supply across a 3.0 Ω resistor:
 
-- $I = V/R = 6.0/3.0 = 2.0$ A
-- $P = VI = 6.0 \times 2.0 = 12$ W
-- In 10 s, $E = Pt = 120$ J
-- Check independently: $Q = It = 20$ C and $E = VQ = 6.0\times20 = 120$ J ✓
+- $`I = V/R = 6.0/3.0 = 2.0`$ A
+- $`P = VI = 6.0 \times 2.0 = 12`$ W
+- In 10 s, $`E = Pt = 120`$ J
+- Check independently: $`Q = It = 20`$ C and $`E = VQ = 6.0\times20 = 120`$ J ✓
 
 **Worked example (combination).** A 4.0 Ω and a 12 Ω resistor in parallel, the pair in series with a 3.0 Ω resistor, across 12 V.
 
-- Parallel pair: $\dfrac{4\times12}{4+12} = 3.0$ Ω
-- Total: $3.0 + 3.0 = 6.0$ Ω
-- Supply current: $12/6.0 = 2.0$ A
-- P.d. across the parallel pair: $2.0 \times 3.0 = 6.0$ V, so the 4.0 Ω branch carries 1.5 A and the 12 Ω branch 0.5 A (summing to 2.0 A ✓)
+- Parallel pair: $`\dfrac{4\times12}{4+12} = 3.0`$ Ω
+- Total: $`3.0 + 3.0 = 6.0`$ Ω
+- Supply current: $`12/6.0 = 2.0`$ A
+- P.d. across the parallel pair: $`2.0 \times 3.0 = 6.0`$ V, so the 4.0 Ω branch carries 1.5 A and the 12 Ω branch 0.5 A (summing to 2.0 A ✓)
 
 ## Electrical power and energy
 
-$$P = IV \qquad E = IVt$$
+```math
+P = IV \qquad E = IVt
+```
 
-$P$ in W, $I$ in A, $V$ in V, $E$ in J, $t$ in s. A circuit transfers energy from the supply to the components, and the components transfer it onwards to the surroundings — as light, sound, motion or heating.
+$`P`$ in W, $`I`$ in A, $`V`$ in V, $`E`$ in J, $`t`$ in s. A circuit transfers energy from the supply to the components, and the components transfer it onwards to the surroundings — as light, sound, motion or heating.
 
-**The kilowatt-hour.** Electricity companies charge per **kilowatt-hour (kWh)**: the energy transferred by a 1 kW appliance in 1 hour. $1\ \text{kWh} = 1000\ \text{W} \times 3600\ \text{s} = 3.6\times10^6$ J.
+**The kilowatt-hour.** Electricity companies charge per **kilowatt-hour (kWh)**: the energy transferred by a 1 kW appliance in 1 hour. $`1\ \text{kWh} = 1000\ \text{W} \times 3600\ \text{s} = 3.6\times10^6`$ J.
 
-$$\text{energy (kWh)} = \text{power (kW)} \times \text{time (h)} \qquad \text{cost} = \text{kWh} \times \text{price per kWh}$$
+```math
+\text{energy (kWh)} = \text{power (kW)} \times \text{time (h)} \qquad \text{cost} = \text{kWh} \times \text{price per kWh}
+```
 
-*Example.* A 2.5 kW heater runs for 4 hours a day for 30 days at 32 c per kWh. Energy $= 2.5 \times 4 \times 30 = 300$ kWh; cost $= 300 \times 0.32 = 96$ dollars.
+*Example.* A 2.5 kW heater runs for 4 hours a day for 30 days at 32 c per kWh. Energy $`= 2.5 \times 4 \times 30 = 300`$ kWh; cost $`= 300 \times 0.32 = 96`$ dollars.
 
 **This loses marks:** multiplying watts by hours (convert W to kW first); using minutes instead of hours.
 
@@ -165,15 +179,17 @@ $$\text{energy (kWh)} = \text{power (kW)} \times \text{time (h)} \qquad \text{co
 
 Learn to draw and read: cell, battery, switch, fixed resistor, variable resistor, heater, thermistor, LDR, lamp, ammeter, voltmeter, galvanometer, magnetising coil, transformer, bell, fuse, relay, diode.
 
-**Potential divider.** Two resistors in series across a supply share the supply p.d. in the **ratio of their resistances** (the same current flows through both, and $V = IR$):
+**Potential divider.** Two resistors in series across a supply share the supply p.d. in the **ratio of their resistances** (the same current flows through both, and $`V = IR`$):
 
-$$\frac{V_1}{V_2} = \frac{R_1}{R_2} \qquad V_{out} = V_{in}\times\frac{R_2}{R_1+R_2}$$
+```math
+\frac{V_1}{V_2} = \frac{R_1}{R_2} \qquad V_{out} = V_{in}\times\frac{R_2}{R_1+R_2}
+```
 
 ![Potential divider: R1 and R2 in series across a 6.0 V cell, with Vout taken across R2, plus the ratio equations and the thermistor and LDR versions](phys-potential-divider.svg)
 
 The bigger resistor takes the bigger share of the p.d. A **variable potential divider** (potentiometer — a resistance track with a sliding contact) lets you set any output p.d. from zero to the full supply: a volume control or a dimmer.
 
-*Worked example.* $R_1 = 2.0$ kΩ and $R_2 = 4.0$ kΩ across 6.0 V: $V_{out} = 6.0 \times 4.0/6.0 = 4.0$ V across $R_2$, and 2.0 V across $R_1$ (ratio 1 : 2 ✓).
+*Worked example.* $`R_1 = 2.0`$ kΩ and $`R_2 = 4.0`$ kΩ across 6.0 V: $`V_{out} = 6.0 \times 4.0/6.0 = 4.0`$ V across $`R_2`$, and 2.0 V across $`R_1`$ (ratio 1 : 2 ✓).
 
 **Thermistor** — resistance **falls** sharply as temperature rises. **LDR** — resistance **falls** as light intensity rises. Both are **input transducers**: put one in a potential divider and the output p.d. changes with temperature or light.
 
@@ -181,7 +197,7 @@ The bigger resistor takes the bigger share of the p.d. A **variable potential di
 
 **Diode** — conducts in one direction only (the direction of the arrow in its symbol). As a **rectifier**, it converts a.c. to d.c. by blocking the reverse half of the cycle. A **light-emitting diode (LED)** behaves the same way and also gives out light when it conducts — an indicator lamp that only lights if connected the right way round.
 
-**Light-sensitive switch.** LDR in a potential divider → output p.d. rises as it gets dark → that p.d. operates a relay → the relay switches on a lamp. Swap in a thermistor and the same circuit becomes a **temperature-operated alarm**. Which resistor you take $V_{out}$ across decides whether the output **rises or falls** — reason it through with the ratio rule each time.
+**Light-sensitive switch.** LDR in a potential divider → output p.d. rises as it gets dark → that p.d. operates a relay → the relay switches on a lamp. Swap in a thermistor and the same circuit becomes a **temperature-operated alarm**. Which resistor you take $`V_{out}`$ across decides whether the output **rises or falls** — reason it through with the ratio rule each time.
 
 **Logic gates** (Unit 5.4 Digital electronics) were removed from the Pre-Q syllabus in 2022 and are no longer in IGCSE 0625 either.
 
@@ -200,7 +216,7 @@ Three-pin plug wiring: **live = brown**, **neutral = blue**, **earth = green/yel
 
 A **fuse** is a thin wire that melts and breaks the circuit if the current exceeds its rating. It protects the **appliance and the wiring**, not the person — it does not blow fast enough to prevent a shock. A **trip switch (circuit breaker)** does the same job electromagnetically: too much current makes an electromagnet strong enough to pull open a switch. It acts faster and can be reset instead of replaced. Choose the trip setting, like the fuse rating, just above the normal working current.
 
-Choose the fuse just above the appliance's normal current. A 230 V, 700 W appliance draws $I = P/V = 700/230 = 3.0$ A, so a 5 A fuse suits it; a 13 A fuse would let a dangerous fault current flow.
+Choose the fuse just above the appliance's normal current. A 230 V, 700 W appliance draws $`I = P/V = 700/230 = 3.0`$ A, so a 5 A fuse suits it; a 13 A fuse would let a dangerous fault current flow.
 
 **Earthing** connects a metal case to earth by a low-resistance path. If a fault makes the case live, a very large current flows straight to earth, blowing the fuse at once and disconnecting the supply — so the case can never stay live.
 
@@ -246,25 +262,31 @@ Spinning faster gives **higher peaks and more cycles per second** (higher freque
 
 A **soft-iron core** carries two coils. **Principle of operation, as a causal chain:** alternating current in the **primary** coil → a continuously **changing magnetic field** in the soft-iron core → the core carries this changing field through the **secondary** coil → the changing field linking the secondary **induces** an alternating e.m.f. in it. It only works with a.c., because a steady (d.c.) field induces nothing. Soft iron is used because it magnetises and demagnetises easily.
 
-$$\frac{V_p}{V_s} = \frac{N_p}{N_s}$$
+```math
+\frac{V_p}{V_s} = \frac{N_p}{N_s}
+```
 
-**Step-up** has more secondary turns ($V_s > V_p$); **step-down** has fewer.
+**Step-up** has more secondary turns ($`V_s > V_p`$); **step-down** has fewer.
 
 For a 100% efficient transformer, power in = power out:
 
-$$I_pV_p = I_sV_s$$
+```math
+I_pV_p = I_sV_s
+```
 
-**Worked example.** A transformer steps 230 V to 11.5 V with 2000 primary turns. Secondary turns: $N_s = N_p V_s/V_p = 2000 \times 11.5/230 = 100$. If the secondary draws 2.0 A, the primary current is $I_p = I_sV_s/V_p = 2.0\times11.5/230 = 0.10$ A.
+**Worked example.** A transformer steps 230 V to 11.5 V with 2000 primary turns. Secondary turns: $`N_s = N_p V_s/V_p = 2000 \times 11.5/230 = 100`$. If the secondary draws 2.0 A, the primary current is $`I_p = I_sV_s/V_p = 2.0\times11.5/230 = 0.10`$ A.
 
-**High-voltage transmission.** Power is transmitted at very high voltage because, for a given power $P = IV$, raising $V$ lowers $I$. Cable losses are
+**High-voltage transmission.** Power is transmitted at very high voltage because, for a given power $`P = IV`$, raising $`V`$ lowers $`I`$. Cable losses are
 
-$$P_{loss} = I^2R$$
+```math
+P_{loss} = I^2R
+```
 
 so halving the current cuts the loss to a quarter. Advantages: much less energy wasted as heat in the cables, and thinner, cheaper cables can be used. Step-up transformers raise the voltage at the power station; step-down transformers lower it again for consumers.
 
-**Worked example.** A power station sends 20 MW through cables of total resistance 5.0 Ω. At 25 kV: $I = P/V = 2.0\times10^7/2.5\times10^4 = 800$ A, loss $= I^2R = 800^2 \times 5.0 = 3.2$ MW (16%). At 400 kV: $I = 50$ A, loss $= 50^2 \times 5.0 = 12.5$ kW (0.06%).
+**Worked example.** A power station sends 20 MW through cables of total resistance 5.0 Ω. At 25 kV: $`I = P/V = 2.0\times10^7/2.5\times10^4 = 800`$ A, loss $`= I^2R = 800^2 \times 5.0 = 3.2`$ MW (16%). At 400 kV: $`I = 50`$ A, loss $`= 50^2 \times 5.0 = 12.5`$ kW (0.06%).
 
-**This loses marks:** using $P = V^2/R$ with the transmission voltage (that $V$ is not the p.d. across the cable); saying high voltage "reduces resistance".
+**This loses marks:** using $`P = V^2/R`$ with the transmission voltage (that $`V`$ is not the p.d. across the cable); saying high voltage "reduces resistance".
 
 ## Magnetic effect of a current
 

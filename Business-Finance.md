@@ -113,7 +113,9 @@ A forecast depends on **estimated** timings and amounts, so test it against a pe
 
 ## Working capital
 
-$$\text{working capital} = \text{current assets} - \text{current liabilities}$$
+```math
+\text{working capital} = \text{current assets} - \text{current liabilities}
+```
 
 It is the finance available for day-to-day operations. **It is not the bank balance** — it includes inventory and trade receivables and nets off what is owed in the short term. The school slides also express working capital as current assets **compared with** current liabilities, as a ratio: above 1:1 means positive working capital; below 1:1 (say 0.8:1, only 80 cents of current assets per \$1 owed) means negative working capital, so suppliers and banks may stop giving credit. (That ratio is the same calculation as the current ratio.)
 
@@ -194,24 +196,34 @@ Current items last less than 12 months; non-current items more than 12 months. *
 
 **Profitability:**
 
-$$\text{gross profit margin} = \frac{\text{gross profit}}{\text{revenue}}\times100$$
-$$\text{operating profit margin} = \frac{\text{operating profit}}{\text{revenue}}\times100$$
-$$\text{ROCE} = \frac{\text{operating profit}}{\text{capital employed}}\times100$$
+```math
+\text{gross profit margin} = \frac{\text{gross profit}}{\text{revenue}}\times100
+```
+```math
+\text{operating profit margin} = \frac{\text{operating profit}}{\text{revenue}}\times100
+```
+```math
+\text{ROCE} = \frac{\text{operating profit}}{\text{capital employed}}\times100
+```
 
 This course uses **operating profit** as the ROCE numerator — do not silently substitute another figure. **Capital employed** is the long-term finance in the business: equity + non-current liabilities.
 
-Using the statements above: gross margin $= 80/200 \times 100 = 40\%$, operating margin $= 30/200 \times 100 = 15\%$. Capital employed $= 100{,}000 + 70{,}000 = 170{,}000$, so ROCE $= 30/170 \times 100 = 17.6\%$.
+Using the statements above: gross margin $`= 80/200 \times 100 = 40\%`$, operating margin $`= 30/200 \times 100 = 15\%`$. Capital employed $`= 100{,}000 + 70{,}000 = 170{,}000`$, so ROCE $`= 30/170 \times 100 = 17.6\%`$.
 
 A GPM of 40% means 40 cents of gross profit per \$1 of sales. ROCE should be higher than a bank's interest rate, or the owners would do better to leave their money in the bank. Margins and ROCE rise if costs fall, prices rise without losing many customers, or capital is used more efficiently.
 
 **Liquidity:**
 
-$$\text{current ratio} = \frac{\text{current assets}}{\text{current liabilities}}$$
-$$\text{acid-test ratio} = \frac{\text{current assets} - \text{inventory}}{\text{current liabilities}}$$
+```math
+\text{current ratio} = \frac{\text{current assets}}{\text{current liabilities}}
+```
+```math
+\text{acid-test ratio} = \frac{\text{current assets} - \text{inventory}}{\text{current liabilities}}
+```
 
-Current ratio $= 60/40 = 1.5$, written 1.5:1 — 1.50 dollars of current assets for every dollar of current liabilities. Below 1:1 the business could become insolvent; too high suggests cash or stock sitting idle. The school slides give an "ideal" range of **1:1 to 1.5:1** for both liquidity ratios.
+Current ratio $`= 60/40 = 1.5`$, written 1.5:1 — 1.50 dollars of current assets for every dollar of current liabilities. Below 1:1 the business could become insolvent; too high suggests cash or stock sitting idle. The school slides give an "ideal" range of **1:1 to 1.5:1** for both liquidity ratios.
 
-The **acid-test** removes inventory because stock may not sell quickly — the stricter test of whether short-term debts can actually be met. *Example:* current assets 60,000 including inventory of 30,000, current liabilities 40,000 → acid test $= (60{,}000 - 30{,}000)/40{,}000 = 0.75{:}1$. Much lower than the current ratio, so the firm relies heavily on inventory; it could hold less stock (JIT) or, if urgent, sell stock off.
+The **acid-test** removes inventory because stock may not sell quickly — the stricter test of whether short-term debts can actually be met. *Example:* current assets 60,000 including inventory of 30,000, current liabilities 40,000 → acid test $`= (60{,}000 - 30{,}000)/40{,}000 = 0.75{:}1`$. Much lower than the current ratio, so the firm relies heavily on inventory; it could hold less stock (JIT) or, if urgent, sell stock off.
 
 | Ratio | Tells you | Higher is… | Ways to improve it |
 |---|---|---|---|

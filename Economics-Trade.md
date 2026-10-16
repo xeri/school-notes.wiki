@@ -107,7 +107,7 @@ A **multinational company (MNC)** has its headquarters in one country — the **
 
 ![Tariff diagram: domestic demand and supply with a horizontal world price Pw. Without the tariff domestic firms supply Q1, consumers buy Q4 and imports are Q1 to Q4. A tariff raises the price to Pw+t: domestic supply rises to Q2, consumption falls to Q3, imports shrink to Q2 to Q3, and the shaded rectangle is the tariff revenue](econ-tariff.svg)
 
-*Reading the tariff diagram* (the standard textbook version; the Cambridge syllabus asks for the effects of a tariff, not this diagram). With free trade the domestic price is the **world price** $P_w$: domestic firms supply $Q_1$, consumers buy $Q_4$, and the gap $Q_1$–$Q_4$ is imported. A tariff raises the price to $P_w + t$: **domestic output rises** ($Q_1$ to $Q_2$) and with it domestic jobs, **consumption falls** ($Q_4$ to $Q_3$), **imports shrink** to $Q_2$–$Q_3$, and the government collects **tariff × imports** — the shaded rectangle. Consumers pay more and buy less: that is the cost of the protection.
+*Reading the tariff diagram* (the standard textbook version; the Cambridge syllabus asks for the effects of a tariff, not this diagram). With free trade the domestic price is the **world price** $`P_w`$: domestic firms supply $`Q_1`$, consumers buy $`Q_4`$, and the gap $`Q_1`$–$`Q_4`$ is imported. A tariff raises the price to $`P_w + t`$: **domestic output rises** ($`Q_1`$ to $`Q_2`$) and with it domestic jobs, **consumption falls** ($`Q_4`$ to $`Q_3`$), **imports shrink** to $`Q_2`$–$`Q_3`$, and the government collects **tariff × imports** — the shaded rectangle. Consumers pay more and buy less: that is the cost of the protection.
 
 | Argument **for** protection | The counter-argument |
 |---|---|
@@ -143,9 +143,9 @@ An **exchange rate** is **the value of one currency compared with another** (or 
 | Japanese yen | 77.11 | 86.6 |
 | Indian rupee | 52.26 | 49.43 |
 
-Between the two dates the NZ dollar **depreciated** against the pound, euro, US and Australian dollars, yuan and rupee, but **appreciated** against the rand and the yen. A currency can rise against one currency and fall against another at the same time. *Using the data:* against the US dollar the change was $(0.59 - 0.70) \div 0.70 \times 100 \approx -15.7\%$ — the NZ dollar lost about 16% of its value.
+Between the two dates the NZ dollar **depreciated** against the pound, euro, US and Australian dollars, yuan and rupee, but **appreciated** against the rand and the yen. A currency can rise against one currency and fall against another at the same time. *Using the data:* against the US dollar the change was $`(0.59 - 0.70) \div 0.70 \times 100 \approx -15.7\%`$ — the NZ dollar lost about 16% of its value.
 
-**Converting.** With the rate quoted as "1 NZD = $x$ foreign", **multiply** to turn NZ dollars into foreign currency and **divide** to turn foreign currency into NZ dollars. At 1 NZD = 0.70 USD, NZ\$25 is $25 \times 0.70 = 17.50$ — US\$17.50. (Banks buy and sell at slightly different rates, so real conversions differ a little.)
+**Converting.** With the rate quoted as "1 NZD = $`x`$ foreign", **multiply** to turn NZ dollars into foreign currency and **divide** to turn foreign currency into NZ dollars. At 1 NZD = 0.70 USD, NZ\$25 is $`25 \times 0.70 = 17.50`$ — US\$17.50. (Banks buy and sell at slightly different rates, so real conversions differ a little.)
 
 | Term | Meaning | Example |
 |---|---|---|
@@ -172,14 +172,14 @@ As the value of the NZ dollar **falls**, NZ exports become **cheaper** for Austr
 | NZ\$1.00 = AU\$0.90 | \$100 | \$111.11 |
 | NZ\$1.00 = AU\$0.85 | \$100 | \$117.65 |
 
-NZ exports: **multiply** the NZ price by the rate ($50 \times 0.90 = 45$). Australian imports: **divide** the Australian price by the rate ($100 \div 0.90 = 111.11$).
+NZ exports: **multiply** the NZ price by the rate ($`50 \times 0.90 = 45`$). Australian imports: **divide** the Australian price by the rate ($`100 \div 0.90 = 111.11`$).
 
 ### The exercises — worked
 
 1. *A Ford Mustang cost NZ\$50 000 in 2022 and the same car costs NZ\$60 000 in 2023. What has happened to the exchange rate?* The NZ dollar has **depreciated** against the US dollar — we have to pay more NZ dollars for the US dollars needed to buy the car from the American supplier.
 2. *A tray of NZ apples cost Japanese buyers 2000 yen in May but 1500 yen in June.* Again the NZ dollar has **depreciated** — it has lost value, becoming cheaper in comparison with the yen, so Japanese buyers need fewer yen.
 3. *A bottle of Chinese soy sauce cost NZ\$3.50 in 2021. What would happen to its price if the NZ dollar appreciated?* The price in NZ dollars would **fall** — fewer NZ dollars would be needed to get the yuan to buy the sauce.
-4. *Italian exporters charge 120 000 euro for a Ferrari Roma. Find the NZ price at NZ\$1.00 = 0.60 euro and at NZ\$1.00 = 0.62 euro.* $120\,000 \div 0.60 = 200\,000$ — **NZ\$200 000**; $120\,000 \div 0.62 = 193\,548$ — **NZ\$193 548**. Each NZ dollar now buys more euros: the NZ dollar has **appreciated**, so the import is cheaper.
+4. *Italian exporters charge 120 000 euro for a Ferrari Roma. Find the NZ price at NZ\$1.00 = 0.60 euro and at NZ\$1.00 = 0.62 euro.* $`120\,000 \div 0.60 = 200\,000`$ — **NZ\$200 000**; $`120\,000 \div 0.62 = 193\,548`$ — **NZ\$193 548**. Each NZ dollar now buys more euros: the NZ dollar has **appreciated**, so the import is cheaper.
 
 **Write the quotation direction down before you multiply or divide** — getting it upside down is the commonest error in this topic.
 
@@ -244,7 +244,7 @@ A fixed rate held **above** equilibrium acts like a **minimum price** for the cu
 | **Balance of payments** (what we earn from exports against what we pay for imports) | exports decrease and imports increase, so the balance of payments will usually **worsen** |
 | **Employment** | if exports decrease, jobs will likely be **lost in exporting industries** |
 | **Inflation** | decreased consumer spending will usually **reduce inflationary pressures** — and cheaper imports lower prices directly |
-| **Economic growth** | using $C + I + G + (X - M)$: consumer spending falls if export jobs are lost, and net exports $(X - M)$ should fall, so economic growth is **likely to fall** |
+| **Economic growth** | using $`C + I + G + (X - M)`$: consumer spending falls if export jobs are lost, and net exports $`(X - M)`$ should fall, so economic growth is **likely to fall** |
 
 A **depreciation** reverses each effect. In full:
 
@@ -298,8 +298,12 @@ The **balance of payments (BoP)** is a financial record of a country's transacti
 
 **Visible** trade is trade in **goods**; **invisible** trade is trade in **services** such as insurance, banking and tourism. A New Zealander spending on hotels and meals in Europe is an **invisible import**; a British tourist paying for a Queenstown backpackers is an **invisible export** for NZ.
 
-$$\text{balance of trade} = \text{visible exports} - \text{visible imports}$$
-$$\text{balance on services} = \text{invisible exports} - \text{invisible imports}$$
+```math
+\text{balance of trade} = \text{visible exports} - \text{visible imports}
+```
+```math
+\text{balance on services} = \text{invisible exports} - \text{invisible imports}
+```
 
 Spending more on imported goods than is earned from exports is a **trade deficit**; the reverse is a **trade surplus**.
 
@@ -310,7 +314,9 @@ Spending more on imported goods than is earned from exports is a **trade deficit
 | **Balance on primary income** | investment and employment income | interest on savings abroad, dividends on foreign shares, profits from overseas subsidiaries, wages sent home by residents working abroad, minus the same paid to foreigners |
 | **Balance on secondary income** | current transfers | one-way transfers with nothing in return — foreign aid and grants, migrants' remittances, contributions to international organisations, pensions and gifts across borders |
 
-$$\text{current account} = \text{goods} + \text{services} + \text{primary income} + \text{secondary income}$$
+```math
+\text{current account} = \text{goods} + \text{services} + \text{primary income} + \text{secondary income}
+```
 
 Each item is a **credit** (money in) or a **debit** (money out); the current account is in surplus or deficit depending on which is larger. Overseas aid received, donations from abroad and taxes paid by overseas visitors on goods bought here are credits; pensions paid to residents of other countries and membership fees to international organisations are debits.
 
@@ -328,7 +334,7 @@ Each item is a **credit** (money in) or a **debit** (money out); the current acc
 | Net secondary income | −58.6 |
 | **Current account balance** | **−417.3** |
 
-So $-446.2 + 66.5 + 21.0 - 58.6 = -417.3$: a current account **deficit** of \$417.3bn. A **goods-trade deficit is not the same as a current-account deficit** — services and income flows can offset part of it.
+So $`-446.2 + 66.5 + 21.0 - 58.6 = -417.3`$: a current account **deficit** of \$417.3bn. A **goods-trade deficit is not the same as a current-account deficit** — services and income flows can offset part of it.
 
 If a country spends more than it earns, the gap must be paid for by capital flowing in from overseas, recorded in the other two accounts, which are usually small next to the current account:
 
@@ -351,7 +357,7 @@ A **surplus** is not automatically good either: it may mean weak domestic demand
 
 | On | Effect of a deficit caused by rising imports or falling exports |
 |---|---|
-| **GDP** | net exports $(X - M)$ are negative or falling, which reduces aggregate demand and growth |
+| **GDP** | net exports $`(X - M)`$ are negative or falling, which reduces aggregate demand and growth |
 | **Employment** | jobs are lost in export industries and in domestic firms losing sales to imports |
 | **Inflation** | less pressure on prices (spending leaks abroad), unless a falling currency raises import prices |
 | **Exchange rate** | more of the currency is supplied to buy imports than is demanded for exports, so it tends to **depreciate** |

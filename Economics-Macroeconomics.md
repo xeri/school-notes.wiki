@@ -39,15 +39,17 @@ Reasons for choosing an aim depend on the economy's problems at the time — a g
 
 **Gross domestic product (GDP)** is the **monetary value of the goods and services produced within a country over a given period**, usually a year. It is a measure of **output**.
 
-$$\text{GDP} = C + I + G + (X - M)$$
+```math
+\text{GDP} = C + I + G + (X - M)
+```
 
 | Component | Meaning |
 |---|---|
-| $C$ — **consumption** | households' spending on goods and services (transport, holidays, food, clothing) |
-| $I$ — **investment** | firms' capital spending that expands productive capacity (machines, factories) |
-| $G$ — **government spending** | government consumption and investment (infrastructure, new schools and hospitals) |
-| $X$ — **exports** | the value of goods and services sold to foreign buyers (NZ dairy to China) |
-| $M$ — **imports** | spending on foreign goods and services (cars, technology); this money leaves the economy, so it is **subtracted** |
+| $`C`$ — **consumption** | households' spending on goods and services (transport, holidays, food, clothing) |
+| $`I`$ — **investment** | firms' capital spending that expands productive capacity (machines, factories) |
+| $`G`$ — **government spending** | government consumption and investment (infrastructure, new schools and hospitals) |
+| $`X`$ — **exports** | the value of goods and services sold to foreign buyers (NZ dairy to China) |
+| $`M`$ — **imports** | spending on foreign goods and services (cars, technology); this money leaves the economy, so it is **subtracted** |
 
 **Economic growth** is an increase in national output — the **annual percentage change in real GDP**. It raises the economy's long-term productive capacity, and on a PPC it is an **outward shift**.
 
@@ -55,7 +57,7 @@ $$\text{GDP} = C + I + G + (X - M)$$
 
 - **Factor endowments** — the quantity and quality of land, labour, capital and enterprise (NZ's tourist attractions and dairy farms, Saudi Arabia's oil, Australia's minerals)
 - **The labour force** — its size, skill and **mobility** (how easily workers change jobs and move to where the work is)
-- **Labour productivity** — output per worker ($\text{GDP} \div \text{workforce}$), raised by education, training and technology; a more productive workforce is more competitive internationally
+- **Labour productivity** — output per worker ($`\text{GDP} \div \text{workforce}`$), raised by education, training and technology; a more productive workforce is more competitive internationally
 - **Investment** in capital, which increases productive capacity
 
 | Benefits of growth | Drawbacks of growth |
@@ -71,7 +73,7 @@ $$\text{GDP} = C + I + G + (X - M)$$
 
 A **recession** is a fall in real GDP for **two successive quarters** (six months) or more. In a recession the economy moves to a point **inside** its PPC — resources lie idle — and a rise in total demand moves it back towards the curve. **Economic growth** in the long run is an **outward shift** of the PPC, caused by more investment, better technology, and more or better factors of production.
 
-*Worked example — measuring growth.* GDP by expenditure: $C = 120$, $I = 30$, $G = 40$, $X = 60$, $M = 50$ (\$bn), so $\text{GDP} = 120 + 30 + 40 + (60 - 50) = \$200$bn. If real GDP rises from \$200bn to \$206bn the next year, the growth rate is $(206 - 200) \div 200 \times 100 = 3\%$.
+*Worked example — measuring growth.* GDP by expenditure: $`C = 120`$, $`I = 30`$, $`G = 40`$, $`X = 60`$, $`M = 50`$ (\$bn), so $`\text{GDP} = 120 + 30 + 40 + (60 - 50) = \$200`$bn. If real GDP rises from \$200bn to \$206bn the next year, the growth rate is $`(206 - 200) \div 200 \times 100 = 3\%`$.
 
 **Policies to promote growth:** expansionary fiscal policy (spending on infrastructure, tax cuts) and monetary policy (lower interest rates) raise demand and use spare capacity; supply-side policies (education, training, deregulation, incentives to invest) raise long-run capacity. Their effectiveness depends on whether there is spare capacity, on confidence, and on time lags — and growth that is too fast brings inflation, a worse current account and environmental cost.
 
@@ -79,17 +81,19 @@ A **recession** is a fall in real GDP for **two successive quarters** (six month
 
 **Nominal GDP** is measured at **current prices**, so it rises whenever prices rise, even if output does not. People may not be better off — they may even be worse off. **Real GDP** removes the effect of inflation, so it shows whether output genuinely changed.
 
-$$\text{real GDP} = \frac{\text{nominal GDP}}{\text{GDP deflator}} \qquad \text{where the deflator} = 1 + \text{inflation since the base year}$$
+```math
+\text{real GDP} = \frac{\text{nominal GDP}}{\text{GDP deflator}} \qquad \text{where the deflator} = 1 + \text{inflation since the base year}
+```
 
-Equivalently, $\text{real GDP} = \text{nominal GDP} \div (\text{price index}/100)$.
+Equivalently, $`\text{real GDP} = \text{nominal GDP} \div (\text{price index}/100)`$.
 
-*Worked example — with a price index.* Nominal GDP is \$220bn and the price index is 110 (base year = 100). Real GDP is $220 \div (110/100) = \$200$bn at base-year prices.
+*Worked example — with a price index.* Nominal GDP is \$220bn and the price index is 110 (base year = 100). Real GDP is $`220 \div (110/100) = \$200`$bn at base-year prices.
 
-*Worked example 1.* Prices have risen 1% since the base year, so the deflator is 1.01. Nominal GDP of \$1 000 000 gives real GDP of $1\,000\,000 \div 1.01 = \$990\,099$.
+*Worked example 1.* Prices have risen 1% since the base year, so the deflator is 1.01. Nominal GDP of \$1 000 000 gives real GDP of $`1\,000\,000 \div 1.01 = \$990\,099`$.
 
-*Worked example 2.* Nominal GDP rises from \$100bn to \$110bn while prices rise 10%. Real GDP is $110 \div 1.10 = \$100$bn — output has **not grown at all**; the whole rise was inflation.
+*Worked example 2.* Nominal GDP rises from \$100bn to \$110bn while prices rise 10%. Real GDP is $`110 \div 1.10 = \$100`$bn — output has **not grown at all**; the whole rise was inflation.
 
-**Real GDP per head (per capita)** divides real GDP by the population, giving average income per person. It allows for population change: if GDP grows more slowly than the population, average income is **falling**. With real GDP of \$100bn and a population of 5 million, real GDP per head is $100\,000\,000\,000 \div 5\,000\,000 = \$20\,000$. Real figures are more reliable than nominal ones.
+**Real GDP per head (per capita)** divides real GDP by the population, giving average income per person. It allows for population change: if GDP grows more slowly than the population, average income is **falling**. With real GDP of \$100bn and a population of 5 million, real GDP per head is $`100\,000\,000\,000 \div 5\,000\,000 = \$20\,000`$. Real figures are more reliable than nominal ones.
 
 **Never claim people are better off because nominal GDP rose.** Check prices, then check population.
 
@@ -135,11 +139,17 @@ The **economic cycle** (or business cycle) is the pattern of recurring ups and d
 
 It is impossible to track every price, so statisticians use the **consumer price index (CPI)**: the price of a **basket** of goods and services commonly bought by the average household. Each item is **weighted** by its share of household spending — if 20% of spending is on food, food has a 20% weighting. Very volatile prices may be excluded, and the basket is revised as spending patterns change. In NZ the three heaviest groups are **housing and household utilities**, **food** and **transport**. The **base year** has an index of **100**.
 
-$$\text{weighted average price} = \sum (\text{weight} \times \text{average price})$$
+```math
+\text{weighted average price} = \sum (\text{weight} \times \text{average price})
+```
 
-$$\text{CPI} = \frac{\text{weighted average price this year}}{\text{weighted average price in the base year}}\times100$$
+```math
+\text{CPI} = \frac{\text{weighted average price this year}}{\text{weighted average price in the base year}}\times100
+```
 
-$$\text{inflation rate} = \frac{\text{index}_{\text{new}} - \text{index}_{\text{old}}}{\text{index}_{\text{old}}}\times100$$
+```math
+\text{inflation rate} = \frac{\text{index}_{\text{new}} - \text{index}_{\text{old}}}{\text{index}_{\text{old}}}\times100
+```
 
 *Worked example — building the basket.*
 
@@ -151,13 +161,13 @@ $$\text{inflation rate} = \frac{\text{index}_{\text{new}} - \text{index}_{\text{
 | Transport | 20% | \$25 | \$5.00 | 15% | \$20 | \$3.00 |
 | **Basket** | | | **\$30.00** | | | **\$33.30** |
 
-- Year 1: CPI $= 33.30/30\times100 = 111$ — prices are **11% above the base year**.
-- Year 2 basket \$36: CPI $= 36/30\times100 = 120$ — 20% above the base year, and $(120-111)/111\times100 = 8.1\%$ inflation over that single year.
+- Year 1: CPI $`= 33.30/30\times100 = 111`$ — prices are **11% above the base year**.
+- Year 2 basket \$36: CPI $`= 36/30\times100 = 120`$ — 20% above the base year, and $`(120-111)/111\times100 = 8.1\%`$ inflation over that single year.
 - Year 3 basket \$40.32 → CPI 134.4; year 4 basket \$45.20 → CPI 150.67.
 
-*Chained example.* From a base of 100, prices rise 15% → index 115. A further 10% rise gives $115 + 115\times0.10 = 126.5$, not 125.
+*Chained example.* From a base of 100, prices rise 15% → index 115. A further 10% rise gives $`115 + 115\times0.10 = 126.5`$, not 125.
 
-*Reading an index.* A CPI of 112 means average prices are **12% higher than in the base year**. If it then reaches 127, prices are 27% above the base year, and they rose $(127-112)/112\times100 = 13.4\%$ between the two years.
+*Reading an index.* A CPI of 112 means average prices are **12% higher than in the base year**. If it then reaches 127, prices are 27% above the base year, and they rose $`(127-112)/112\times100 = 13.4\%`$ between the two years.
 
 **An index of 120 means prices are 20% higher than in the base year — not 120% higher, and not 20% inflation this year.** That is the classic mistake.
 
@@ -231,9 +241,11 @@ Effectiveness depends on the **cause**: higher interest rates tackle **demand-pu
 
 The **labour force** is people of working age who are **both willing and able** to work. Someone willing but unable, or able but unwilling, is not counted. Those outside it — stay-at-home parents, students, the retired, children, those unable or unwilling to work — are the **dependent population**. In NZ, **full-time** work is 30 hours a week or more.
 
-$$\text{unemployment rate} = \frac{\text{number unemployed}}{\text{labour force}}\times100$$
+```math
+\text{unemployment rate} = \frac{\text{number unemployed}}{\text{labour force}}\times100
+```
 
-*Worked example.* A country has a labour force of 35 million and 30 million employed, so 5 million are unemployed: $5/35\times100 \approx 14.3\%$. Another has a labour force of 4.5 million and 3.5 million employed: $1/4.5\times100 \approx 22.2\%$. Divide by the **labour force**, not the population.
+*Worked example.* A country has a labour force of 35 million and 30 million employed, so 5 million are unemployed: $`5/35\times100 \approx 14.3\%`$. Another has a labour force of 4.5 million and 3.5 million employed: $`1/4.5\times100 \approx 22.2\%`$. Divide by the **labour force**, not the population.
 
 Measurement is contested: the figure excludes those unable or unwilling to work, students and the armed forces, and it misses **under-utilisation** — people in part-time or short-hours work who want more hours. So **"unemployed" is not the same as "not in work"**, and politicians can exploit the difference.
 
@@ -335,9 +347,9 @@ The rates are unchanged in the current brackets, but the thresholds have risen (
 
 Tax each slice of income at its own rate:
 
-- \$36 000: $14\,000\times0.105 + 22\,000\times0.175 = 1470 + 3850 = \$5320$; effective rate $5320/36\,000 \approx 14.8\%$
-- \$75 000: $1470 + 34\,000\times0.175 + 22\,000\times0.30 + 5000\times0.33 = 1470 + 5950 + 6600 + 1650 = \$15\,670$; effective rate $\approx 20.9\%$
-- \$500 000: $1470 + 5950 + 6600 + 110\,000\times0.33 + 320\,000\times0.39 = \$175\,120$; effective rate $\approx 35.0\%$
+- \$36 000: $`14\,000\times0.105 + 22\,000\times0.175 = 1470 + 3850 = \$5320`$; effective rate $`5320/36\,000 \approx 14.8\%`$
+- \$75 000: $`1470 + 34\,000\times0.175 + 22\,000\times0.30 + 5000\times0.33 = 1470 + 5950 + 6600 + 1650 = \$15\,670`$; effective rate $`\approx 20.9\%`$
+- \$500 000: $`1470 + 5950 + 6600 + 110\,000\times0.33 + 320\,000\times0.39 = \$175\,120`$; effective rate $`\approx 35.0\%`$
 
 The **effective (average) rate** rises with income, which is what makes the system progressive — but it is always below the top **marginal** rate (39%), because the lower slices are taxed at lower rates. Read which rate a question wants.
 
@@ -350,9 +362,11 @@ The **effective (average) rate** rises with income, which is what makes the syst
 
 The **government budget** is its plan of spending and revenue (mostly taxation) for the coming year; in NZ it is presented by the Minister of Finance each May.
 
-$$\text{budget balance} = \text{government revenue} - \text{government spending}$$
+```math
+\text{budget balance} = \text{government revenue} - \text{government spending}
+```
 
-*Worked example.* Revenue is \$120bn and spending \$128bn: the budget balance is $120 - 128 = -\$8$bn, a **budget deficit** of \$8bn, financed by borrowing (adding to the national debt). Revenue of \$130bn against spending of \$125bn would be a **budget surplus** of \$5bn. A deficit is often expressed as a percentage of GDP: \$8bn with GDP of \$400bn is 2% of GDP.
+*Worked example.* Revenue is \$120bn and spending \$128bn: the budget balance is $`120 - 128 = -\$8`$bn, a **budget deficit** of \$8bn, financed by borrowing (adding to the national debt). Revenue of \$130bn against spending of \$125bn would be a **budget surplus** of \$5bn. A deficit is often expressed as a percentage of GDP: \$8bn with GDP of \$400bn is 2% of GDP.
 
 **The impact of taxation.**
 
@@ -442,7 +456,7 @@ Read across a row to find the **conflict**: expansionary policy helps growth and
 1. Explain the difference between saving and borrowing. *Model points:* saving is income not spent, borrowing is money obtained from a lender; saving means spending less than income, borrowing more; saving builds wealth and earns interest, borrowing builds debt and costs interest; saving allows spending later, borrowing spending now.
 2. The CPI was 127 in year Y. What does this show? *Model points:* average prices have risen 27% compared with the base year (and, if it was 112 in year X, by 13.4% between X and Y).
 3. Discuss whether a government should raise indirect taxes and cut direct taxes. *Model points:* for — stronger incentives to work, lower poverty traps, taxes on demerit goods cut external costs; against — indirect taxes are regressive so inequality worsens, both changes may be inflationary, tax cuts may be saved or spent on imports, and indirect taxes can be avoided so revenue may fall; conclude on the government's priority.
-4. A government's revenue is \$95bn and its spending \$102bn. Calculate the budget balance. *Answer:* $95 - 102 = -\$7$bn, a budget deficit of \$7bn.
+4. A government's revenue is \$95bn and its spending \$102bn. Calculate the budget balance. *Answer:* $`95 - 102 = -\$7`$bn, a budget deficit of \$7bn.
 5. Explain the difference between the claimant count and a labour force survey. *Model points:* claimant count counts those on unemployment benefits — cheap, quick, but misses those not claiming; a labour force survey asks a sample of households, using the international definition — comparable and fuller, but costly and subject to sampling error; NZ uses the HLFS.
 6. Analyse two possible conflicts between government aims. *Model points:* use two rows of the conflicts table, each with its full causal chain.
 

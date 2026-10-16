@@ -129,7 +129,9 @@ An **external cost** (negative externality) is a negative effect on an unrelated
 
 A **private cost** or **private benefit** falls on the firm or individual directly involved in a transaction (for a firm, its expenses and its profit). So:
 
-$$\text{social cost} = \text{private cost} + \text{external cost} \qquad \text{social benefit} = \text{private benefit} + \text{external benefit}$$
+```math
+\text{social cost} = \text{private cost} + \text{external cost} \qquad \text{social benefit} = \text{private benefit} + \text{external benefit}
+```
 
 If social costs exceed social benefits, the government may step in with fines or taxes such as a carbon tax. A **cost-benefit analysis** weighs all the costs and benefits — private and external — before a decision, such as whether to build a new motorway.
 

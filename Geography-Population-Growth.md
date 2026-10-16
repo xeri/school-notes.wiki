@@ -45,26 +45,28 @@ Almost all of today's growth is in **sub-Saharan Africa and South Asia**. Much o
 
 ## Measuring population change
 
-$$\text{population change} = (\text{births} - \text{deaths}) \pm \text{net migration}$$
+```math
+\text{population change} = (\text{births} - \text{deaths}) \pm \text{net migration}
+```
 
 | Measure | Definition | Calculation |
 |---|---|---|
-| Birth rate (crude) | live births per 1000 people per year | $\dfrac{\text{births}}{\text{population}}\times1000$ |
-| Death rate (crude) | deaths per 1000 people per year | $\dfrac{\text{deaths}}{\text{population}}\times1000$ |
-| Natural increase rate | birth rate minus death rate; a natural decrease if negative | $\text{BR} - \text{DR}$ (per 1000) |
-| Natural increase as a % | the same figure as a percentage | $\dfrac{\text{BR}-\text{DR}}{10}$ |
+| Birth rate (crude) | live births per 1000 people per year | $`\dfrac{\text{births}}{\text{population}}\times1000`$ |
+| Death rate (crude) | deaths per 1000 people per year | $`\dfrac{\text{deaths}}{\text{population}}\times1000`$ |
+| Natural increase rate | birth rate minus death rate; a natural decrease if negative | $`\text{BR} - \text{DR}`$ (per 1000) |
+| Natural increase as a % | the same figure as a percentage | $`\dfrac{\text{BR}-\text{DR}}{10}`$ |
 | Net migration | immigrants minus emigrants over a given period | a total, or per 1000 |
-| Net migration rate | net migration per 1000 people per year | $\dfrac{\text{immigrants}-\text{emigrants}}{\text{population}}\times1000$ |
+| Net migration rate | net migration per 1000 people per year | $`\dfrac{\text{immigrants}-\text{emigrants}}{\text{population}}\times1000`$ |
 | Fertility rate (total) | average number of children per woman over her lifetime | per woman, not per 1000 |
 | Infant mortality rate | deaths under one year old per 1000 live births | per 1000 *live births* |
 | Life expectancy | average number of years a newborn can expect to live | years |
 | Replacement level | fertility at which a population just replaces itself | about 2.1 children per woman |
 
-**Worked example.** BR 28/1000 and DR 9/1000. Natural increase $= 28 - 9 = 19$ per 1000, which is $19/10 = 1.9\%$ a year. If net migration is $-3$ per 1000, the total change $= 19 - 3 = 16$ per 1000.
+**Worked example.** BR 28/1000 and DR 9/1000. Natural increase $`= 28 - 9 = 19`$ per 1000, which is $`19/10 = 1.9\%`$ a year. If net migration is $`-3`$ per 1000, the total change $`= 19 - 3 = 16`$ per 1000.
 
-**Worked example (a rate from raw numbers).** 1260 births in a population of 45 000: $1260 \div 45\,000 \times 1000 = 28$ per 1000.
+**Worked example (a rate from raw numbers).** 1260 births in a population of 45 000: $`1260 \div 45\,000 \times 1000 = 28`$ per 1000.
 
-**Worked example (net migration rate).** 12 000 immigrants and 9000 emigrants in a population of 600 000: $(12\,000-9000)\div600\,000\times1000 = 5$ per 1000.
+**Worked example (net migration rate).** 12 000 immigrants and 9000 emigrants in a population of 600 000: $`(12\,000-9000)\div600\,000\times1000 = 5`$ per 1000.
 
 **How the three parts combine.**
 - A country grows when natural increase plus net migration is positive.

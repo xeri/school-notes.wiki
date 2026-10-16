@@ -138,7 +138,7 @@ The model conclusion: the margins show he *can* expand, but the business is tiny
 | 160 | 300 | 240 | 540 | 640 | 100 |
 | 200 | 300 | 300 | 600 | 800 | 200 |
 
-Check: contribution $= 4 - 1.50 = 2.50$ dollars a coffee, so break-even $= 300/2.50 = 120$ coffees a month. At 200 coffees the margin of safety is $200 - 120 = 80$ coffees. Each extra coffee beyond break-even adds \$2.50 of profit: 40 more coffees, \$100 more profit, as the table shows.
+Check: contribution $`= 4 - 1.50 = 2.50`$ dollars a coffee, so break-even $`= 300/2.50 = 120`$ coffees a month. At 200 coffees the margin of safety is $`200 - 120 = 80`$ coffees. Each extra coffee beyond break-even adds \$2.50 of profit: 40 more coffees, \$100 more profit, as the table shows.
 
 **Cash-flow forecast** — the missing values, January to May:
 
@@ -167,7 +167,9 @@ The question sheet printed May's closing balance as 1290, which does not follow 
 | Tax at 20% | (183) |
 | **Profit after tax** | **732** |
 
-$$\text{GPM} = \frac{1130}{1610}\times100 = 70.2\% \qquad \text{OPM} = \frac{915}{1610}\times100 = 56.8\%$$
+```math
+\text{GPM} = \frac{1130}{1610}\times100 = 70.2\% \qquad \text{OPM} = \frac{915}{1610}\times100 = 56.8\%
+```
 
 ROCE cannot be calculated: the case gives no capital employed. Say so rather than inventing a figure.
 

@@ -20,9 +20,11 @@ Specification objective 2.7. You must be able to name **and locate on a map** an
 - A question asking you to *describe the distribution* wants locations and the pattern between them, not a single density figure.
 - *Densely populated* (many people per km²) and *sparsely populated* (few) are the describing words.
 
-$$\text{population density} = \frac{\text{total population}}{\text{area in km}^2}$$
+```math
+\text{population density} = \frac{\text{total population}}{\text{area in km}^2}
+```
 
-**Worked example.** A region with 2400 people in 300 km²: $2400 \div 300 = 8$ people/km².
+**Worked example.** A region with 2400 people in 300 km²: $`2400 \div 300 = 8`$ people/km².
 
 Density is an **average**: a region's figure hides empty mountains and crowded cities inside it. This is the weakness of choropleth maps.
 

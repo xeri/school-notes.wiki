@@ -40,7 +40,7 @@ The Cambridge IGCSE syllabus names two indicators of living standards to know in
 | Advantages | data widely available and regularly updated; adjusts for inflation and population; measures the goods and services available per person | broader — includes health and education as well as income; shows that countries with similar incomes can have very different living standards |
 | Disadvantages | an average that hides inequality; ignores non-market output, leisure, the environment and what is produced; exchange-rate conversion can mislead | ignores distribution, gender equality, human rights and the environment; the weighting is a judgement; data quality varies |
 
-*Worked example — GDP per head.* Country A has real GDP of \$400bn and 10 million people: $400\,000\,000\,000 \div 10\,000\,000 = \$40\,000$ per head. Country B has \$600bn and 30 million people: \$20 000 per head. B's economy is larger, but A's people are on average twice as well off.
+*Worked example — GDP per head.* Country A has real GDP of \$400bn and 10 million people: $`400\,000\,000\,000 \div 10\,000\,000 = \$40\,000`$ per head. Country B has \$600bn and 30 million people: \$20 000 per head. B's economy is larger, but A's people are on average twice as well off.
 
 ## Composite and distribution measures
 
@@ -151,10 +151,14 @@ Development is uneven **inside** national borders as well as between them. A cap
 
 A population grows through **more births**, **fewer deaths** or **higher net migration**. In most countries births exceed deaths; much of the increase is in LEDCs, where birth rates stay high while death rates have fallen.
 
-$$\text{natural increase rate} = \text{birth rate} - \text{death rate}$$
-$$\text{population growth} = \text{natural increase} + \text{net migration}$$
+```math
+\text{natural increase rate} = \text{birth rate} - \text{death rate}
+```
+```math
+\text{population growth} = \text{natural increase} + \text{net migration}
+```
 
-*Worked example.* A country of 10 million has a birth rate of 22 and a death rate of 9 per 1000, with net migration of +20 000. Natural increase is $13/1000 \times 10\,000\,000 = 130\,000$. Total growth is $130\,000 + 20\,000 = 150\,000$, a growth rate of $150\,000/10\,000\,000 = 1.5\%$.
+*Worked example.* A country of 10 million has a birth rate of 22 and a death rate of 9 per 1000, with net migration of +20 000. Natural increase is $`13/1000 \times 10\,000\,000 = 130\,000`$. Total growth is $`130\,000 + 20\,000 = 150\,000`$, a growth rate of $`150\,000/10\,000\,000 = 1.5\%`$.
 
 | Factors affecting the **birth rate** | Direction |
 |---|---|
@@ -216,11 +220,13 @@ Age and sex structure is drawn as a **population pyramid**. An LEDC with a young
 | **More young people** | spending on education and childcare; a future workforce if jobs can be created |
 | **Gender imbalance** (e.g. more males after sex-selective births, or male labour migration) | fewer marriages and births later; a labour force skewed towards particular occupations; social problems |
 
-$$\text{dependency ratio} = \frac{\text{population aged } 0\text{–}14 + \text{population aged } 65+}{\text{population aged } 15\text{–}64}\times100$$
+```math
+\text{dependency ratio} = \frac{\text{population aged } 0\text{–}14 + \text{population aged } 65+}{\text{population aged } 15\text{–}64}\times100
+```
 
 This uses the standard 15–64 working-age band; the age table above uses 60 as the boundary instead, so always use the bands a question gives.
 
-*Worked example.* With 3 million under 15, 1 million over 64 and 6 million of working age: $(3+1)/6\times100 = 66.7$ — about 67 dependants per 100 people of working age.
+*Worked example.* With 3 million under 15, 1 million over 64 and 6 million of working age: $`(3+1)/6\times100 = 66.7`$ — about 67 dependants per 100 people of working age.
 
 **The ratio is an age calculation, not an employment one.** It does not prove that every working-age person has a job or that every older person is dependent.
 
