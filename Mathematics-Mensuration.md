@@ -105,4 +105,4 @@ The circle where the hemisphere joins the cylinder is **not** part of the surfac
 
 ---
 
-[← Mathematics syllabus](Mathematics-Syllabus) · [← Geometry](Mathematics-Geometry) · [Trigonometry →](Mathematics-Trigonometry)
+[← Mathematics syllabus](Mathematics-Syllabus) · [← Trigonometry](Mathematics-Trigonometry) · [Vectors, transformations and matrices →](Mathematics-Vectors-Matrices)
