@@ -283,4 +283,4 @@ Developing new technology is very expensive, and the return depends on how fast 
 
 ---
 
-[← Business syllabus](Business-Syllabus) · [People in business →](Business-People)
+[← Business syllabus](Business-Syllabus) · [← Business vs Economics: shared topics, different answers](Business-Econ-Overlap) · [People in business →](Business-People)

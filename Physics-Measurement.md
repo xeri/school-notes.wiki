@@ -118,4 +118,4 @@ Forces at right angles: calculate with Pythagoras and trigonometry instead of dr
 
 ---
 
-[← Physics syllabus](Physics-Syllabus) · [Motion →](Physics-Motion)
+[← Physics syllabus](Physics-Syllabus) · [← Units, symbols and rearranging](Physics-Units-And-Rearranging) · [Motion →](Physics-Motion)

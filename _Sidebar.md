@@ -1,7 +1,13 @@
+**[Study plan](Study-Plan)**
+
 ### Subjects
 
 **[Business](Business-Syllabus)**
 
+- [Business study guide (exam Fri 30 Oct)](Business-Study-Guide)
+- [Term 3 decisions: answer chains and 12-mark models](Business-T3-Decisions)
+- [CCC case: missing answers and predicted questions](Business-Ccc-Extension)
+- [Business vs Economics: shared topics, different answers](Business-Econ-Overlap)
 - [Understanding business activity](Business-Activity)
 - [People in business](Business-People)
 - [Marketing](Business-Marketing)
@@ -14,6 +20,9 @@
 
 **[Economics](Economics-Syllabus)**
 
+- [Economics study guide (exam Tue 27 Oct, afternoon)](Economics-Study-Guide)
+- [Government policy chains: which tool, how it works, when it fails](Economics-Policy-Chains)
+- [Exam practice: data response and 20-mark questions](Economics-Exam-Practice)
 - [Scarcity, choice and economic systems](Economics-Foundations)
 - [The New Zealand economy](Economics-Nz-Economy)
 - [Money and exchange](Economics-Money)
@@ -27,6 +36,11 @@
 
 **[English](English-Syllabus)**
 
+- [English study guide (exam Wed 28 Oct)](English-Study-Guide)
+- [Othello quote bank](English-Othello-Quotes)
+- [Othello key scenes, beat by beat](English-Othello-Scenes)
+- [Tinker Tailor Soldier Spy: the full story](English-Film-Story)
+- [Authors and context](English-Context)
 - [Unfamiliar texts](English-Unfamiliar-Texts)
 - [Othello](English-Othello)
 - [Film analysis](English-Film)
@@ -36,6 +50,9 @@
 
 **[Geography](Geography-Syllabus)**
 
+- [Geography study guide (exam Wed 4 Nov)](Geography-Study-Guide)
+- [Named models, processes and solutions: the index](Geography-Models-Index)
+- [How the topics overlap — and where to keep them apart](Geography-Overlaps)
 - [The geomorphic cycle and plate tectonics](Geography-Tectonics)
 - [Weathering, mass movement and wind](Geography-Weathering)
 - [Glaciation](Geography-Glaciation)
@@ -69,6 +86,9 @@
 
 **[Mathematics](Mathematics-Syllabus)**
 
+- [Maths study guide (exam Tue 27 Oct)](Mathematics-Study-Guide)
+- [Exam errors: the small mistakes that cost marks](Mathematics-Exam-Errors)
+- [Big ideas: how the whole course fits together](Mathematics-Big-Ideas)
 - [Number](Mathematics-Number)
 - [Algebra](Mathematics-Algebra)
 - [Coordinate geometry and graphs](Mathematics-Graphs)
@@ -82,6 +102,9 @@
 
 **[Physics](Physics-Syllabus)**
 
+- [Physics study guide (exam Tue 3 Nov)](Physics-Study-Guide)
+- [Which formula when](Physics-Formula-Chooser)
+- [Units, symbols and rearranging](Physics-Units-And-Rearranging)
 - [Measurement, units and vectors](Physics-Measurement)
 - [Motion](Physics-Motion)
 - [Forces and momentum](Physics-Forces)

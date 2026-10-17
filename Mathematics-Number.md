@@ -266,4 +266,4 @@ Selling price \$95 includes a 25% profit on cost. Cost $`= 95\div1.25 = \$76`$.
 
 ---
 
-[← Mathematics syllabus](Mathematics-Syllabus) · [Algebra →](Mathematics-Algebra)
+[← Mathematics syllabus](Mathematics-Syllabus) · [← Big ideas: how the whole course fits together](Mathematics-Big-Ideas) · [Algebra →](Mathematics-Algebra)

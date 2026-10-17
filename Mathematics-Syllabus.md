@@ -1,5 +1,7 @@
 # Mathematics — Pre-Q Syllabus
 
+**Start here:** [Study guide](Mathematics-Study-Guide) · [Exam errors](Mathematics-Exam-Errors) · [Big ideas](Mathematics-Big-Ideas)
+
 Pre-Q Advanced follows the **IGCSE Extended Mathematics** objectives (codes E1–E9 below), plus **calculus**, which is taught in Term 3 and examined in the final. Term 4 is the terminal examination covering the whole year.
 
 2026 course outline by term, with the notes for each topic:
@@ -32,6 +34,8 @@ Flashcards: [anki/](https://github.com/xeri/school-notes/tree/main/T4-MAQ/anki) 
 
 | # | Topic | Codes | Notes | Cards |
 |---|---|---|---|---|
+| 0a | Exam errors: the small mistakes that cost marks | — | [notes](Mathematics-Exam-Errors) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/exam-errors.txt) |
+| 0b | Big ideas: how the whole course fits together | — | [notes](Mathematics-Big-Ideas) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/exam-errors.txt) |
 | 1 | Number | E1 | [notes](Mathematics-Number) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/number.txt) |
 | 2 | Algebra | E2.1–2.8, 2.12 | [notes](Mathematics-Algebra) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/algebra.txt) |
 | 3 | Coordinate geometry and graphs | E2.6, E2.9–2.11, E5 | [notes](Mathematics-Graphs) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/graphs.txt) |

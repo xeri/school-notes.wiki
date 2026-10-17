@@ -405,4 +405,4 @@ Note that each paragraph passes through all three levels: **language → form or
 
 ---
 
-[← English syllabus](English-Syllabus) · [Othello →](English-Othello)
+[← English syllabus](English-Syllabus) · [← Authors and context](English-Context) · [Othello →](English-Othello)

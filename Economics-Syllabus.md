@@ -1,5 +1,7 @@
 # Economics — Pre-Q Syllabus
 
+**Start here:** [Study guide](Economics-Study-Guide) · [Policy chains](Economics-Policy-Chains) · [Exam practice](Economics-Exam-Practice)
+
 **Final exam (Term 4) — the school's stated 2026 format.** One **3-hour** exam at the end of Term 4, **100 marks** in total:
 
 | Section | What you do | Weight |
@@ -15,6 +17,8 @@ Flashcards: [anki/](https://github.com/xeri/school-notes/tree/main/T4-ECQ/anki) 
 
 | # | Topic | Notes | Cards |
 |---|---|---|---|
+| 0a | Government policy chains: which tool, how it works, when it fails | [notes](Economics-Policy-Chains) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/policy-chains.txt) |
+| 0b | Exam practice: data response and 20-mark questions | [notes](Economics-Exam-Practice) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/policy-chains.txt) |
 | 1 | Scarcity, choice and economic systems | [notes](Economics-Foundations) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/foundations.txt) |
 | 2 | The New Zealand economy | [notes](Economics-Nz-Economy) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/nz-economy.txt) |
 | 3 | Money and exchange | [notes](Economics-Money) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/money.txt) |

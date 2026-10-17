@@ -206,4 +206,4 @@ The limits are the examinable point: the price mechanism **ignores** external co
 
 ---
 
-[← Economics syllabus](Economics-Syllabus) · [The New Zealand economy →](Economics-Nz-Economy)
+[← Economics syllabus](Economics-Syllabus) · [← Exam practice: data response and 20-mark questions](Economics-Exam-Practice) · [The New Zealand economy →](Economics-Nz-Economy)

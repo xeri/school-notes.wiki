@@ -1,5 +1,7 @@
 # Physics — Pre-Q Syllabus
 
+**Start here:** [Study guide](Physics-Study-Guide) · [Which formula when](Physics-Formula-Chooser) · [Units and rearranging](Physics-Units-And-Rearranging)
+
 **Final exam (Term 4):** 3 hours, no formula sheet.
 Paper 1 — 1 hour, 40 multiple-choice questions, 1 mark each, answer grid. Paper 2 cannot be started until the hour has elapsed.
 Paper 2 — 2 hours, 10 short-answer sections of 15 marks. Q1–8 theory, Q9–10 practical skills. Full marks need the equation, the substitution, and a final answer with a unit and appropriate significant figures.
@@ -13,6 +15,9 @@ Flashcards: [anki/](https://github.com/xeri/school-notes/tree/main/T4-PHQ/anki) 
 
 | # | Topic | Notes | Cards |
 |---|---|---|---|
+| — | Study guide: exam format, answer format, priority order | [notes](Physics-Study-Guide) | — |
+| — | Which formula when | [notes](Physics-Formula-Chooser) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/formula-chooser.txt) |
+| — | Units, symbols and rearranging | [notes](Physics-Units-And-Rearranging) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/formula-chooser.txt) |
 | 1 | Measurement, units and vectors | [notes](Physics-Measurement) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/measurement.txt) |
 | 2 | Motion | [notes](Physics-Motion) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/motion.txt) |
 | 3 | Forces and momentum | [notes](Physics-Forces) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/forces.txt) |

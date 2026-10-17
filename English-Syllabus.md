@@ -1,5 +1,7 @@
 # English — Pre-Q Syllabus
 
+**Start here:** [Study guide](English-Study-Guide) · [Othello quotes](English-Othello-Quotes) · [Othello scenes](English-Othello-Scenes) · [Film story](English-Film-Story) · [Context](English-Context)
+
 **Final exam (Term 4):** Papers **1, 3 and 4**. Paper 2 (the studied novel) is sat in Term 2, not Term 4.
 The 2026 details state **one hour and 25 marks for each paper**. The 2025 final (Friday 24 October 2025) used the same three-paper set in a single sitting: three hours, 75 marks, one question from each paper. Its exact structure is set out [below](#the-2025-term-4-paper-exactly). The final Pre-Q grade aggregates Papers 1, 2, 3 and 4 at **25% each**: Paper 2 from the Term 2 exam, and Papers 1, 3 and 4 from Term 4.
 
@@ -21,6 +23,11 @@ Flashcards: [anki/](https://github.com/xeri/school-notes/tree/main/T4-ENQ/anki) 
 | 3 | Paper 4 film analysis | [notes](English-Film) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/film.txt) |
 | 4 | Writing and argument | [notes](English-Writing) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/writing.txt) |
 | 5 | Biblical and mythical allusions (Paper 1) | [notes](English-Allusions) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/allusions.txt) |
+| 6 | Study guide: priority order and method | [notes](English-Study-Guide) | — |
+| 7 | Othello quote bank and essay plans (Paper 3) | [notes](English-Othello-Quotes) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/quotes.txt) |
+| 8 | Othello key scenes, beat by beat (Paper 3) | [notes](English-Othello-Scenes) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/quotes.txt) |
+| 9 | Film story, dialogue and plans (Paper 4) | [notes](English-Film-Story) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/quotes.txt) |
+| 10 | Authors and context (Papers 3 and 4) | [notes](English-Context) | — |
 
 Topic 4 is assessed in all three papers, through the organisation and expression criteria on every paper and the response-to-question criterion on Papers 3 and 4.
 
