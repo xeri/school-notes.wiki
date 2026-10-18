@@ -16,17 +16,20 @@ Flashcards: [anki/](https://github.com/xeri/school-notes/tree/main/T4-BUQ/anki) 
 
 | # | Unit | Notes | Cards |
 |---|---|---|---|
+| **Start here** | | | |
+| G | Study guide: exam timing and priority order | [notes](Business-Study-Guide) | — |
+| D | Term 3 decisions: answer chains and 12-mark models | [notes](Business-T3-Decisions) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/t3-decisions.txt) |
+| C | CCC case: missing answers and predicted questions | [notes](Business-Ccc-Extension) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/t3-decisions.txt) |
+| E | Business vs Economics: shared topics, different answers | [notes](Business-Econ-Overlap) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/t3-decisions.txt) |
+| **Units** | | | |
 | 1 | Understanding business activity | [notes](Business-Activity) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/activity.txt) |
 | 2 | People in business | [notes](Business-People) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/people.txt) |
 | 3 | Marketing | [notes](Business-Marketing) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/marketing.txt) |
 | 4 | Operations management | [notes](Business-Operations) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/operations.txt) |
 | 5 | Financial information and decisions | [notes](Business-Finance) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/finance.txt) |
 | 6 | External influences on business activity | [notes](Business-External) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/external.txt) |
+| **Practice** | | | |
 | P | Practice case: applying answers to a business (CCC whole-course revision case) | [notes](Business-Case-Study) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/case-study.txt) |
-| G | Study guide: exam timing and priority order | [notes](Business-Study-Guide) | — |
-| D | Term 3 decisions: answer chains and 12-mark models | [notes](Business-T3-Decisions) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/t3-decisions.txt) |
-| C | CCC case: missing answers and predicted questions | [notes](Business-Ccc-Extension) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/t3-decisions.txt) |
-| E | Business vs Economics: shared topics, different answers | [notes](Business-Econ-Overlap) | [deck](https://github.com/xeri/school-notes/blob/main/T4-BUQ/anki/t3-decisions.txt) |
 
 ---
 

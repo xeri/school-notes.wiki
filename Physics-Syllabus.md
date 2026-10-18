@@ -15,17 +15,22 @@ Flashcards: [anki/](https://github.com/xeri/school-notes/tree/main/T4-PHQ/anki) 
 
 | # | Topic | Notes | Cards |
 |---|---|---|---|
+| **Start here** | | | |
 | — | Study guide: exam format, answer format, priority order | [notes](Physics-Study-Guide) | — |
 | — | Which formula when | [notes](Physics-Formula-Chooser) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/formula-chooser.txt) |
 | — | Units, symbols and rearranging | [notes](Physics-Units-And-Rearranging) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/formula-chooser.txt) |
+| **Mechanics** | | | |
 | 1 | Measurement, units and vectors | [notes](Physics-Measurement) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/measurement.txt) |
 | 2 | Motion | [notes](Physics-Motion) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/motion.txt) |
 | 3 | Forces and momentum | [notes](Physics-Forces) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/forces.txt) |
 | 4 | Density, energy and pressure | [notes](Physics-Energy-Pressure) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/energy-pressure.txt) |
+| **Thermal physics and waves** | | | |
 | 5 | Thermal physics | [notes](Physics-Thermal) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/thermal.txt) |
 | 6 | Waves, light and sound | [notes](Physics-Waves) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/waves.txt) |
+| **Electricity, atoms and space** | | | |
 | 7 | Electricity and magnetism | [notes](Physics-Electricity) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/electricity.txt) |
 | 8 | Atomic physics and space | [notes](Physics-Atomic-Space) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/atomic-space.txt), [space deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/space.txt) |
+| **Skills** | | | |
 | 9 | Practical skills | [notes](Physics-Practical) | [deck](https://github.com/xeri/school-notes/blob/main/T4-PHQ/anki/practical.txt) |
 
 ---

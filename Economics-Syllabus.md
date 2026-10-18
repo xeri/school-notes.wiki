@@ -17,14 +17,19 @@ Flashcards: [anki/](https://github.com/xeri/school-notes/tree/main/T4-ECQ/anki) 
 
 | # | Topic | Notes | Cards |
 |---|---|---|---|
+| **Start here** | | | |
+| — | Study guide: exam timing and priority order | [notes](Economics-Study-Guide) | — |
 | 0a | Government policy chains: which tool, how it works, when it fails | [notes](Economics-Policy-Chains) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/policy-chains.txt) |
 | 0b | Exam practice: data response and 20-mark questions | [notes](Economics-Exam-Practice) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/policy-chains.txt) |
+| **Foundations** | | | |
 | 1 | Scarcity, choice and economic systems | [notes](Economics-Foundations) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/foundations.txt) |
 | 2 | The New Zealand economy | [notes](Economics-Nz-Economy) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/nz-economy.txt) |
 | 3 | Money and exchange | [notes](Economics-Money) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/money.txt) |
+| **Markets and firms** | | | |
 | 4 | Demand, supply and the market | [notes](Economics-Markets) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/markets.txt) |
 | 5 | Elasticity, market failure and market structures | [notes](Economics-Elasticity-Failure) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/elasticity-failure.txt) |
 | 6 | Firms, costs and labour markets | [notes](Economics-Firms-Labour) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/firms-labour.txt) |
+| **Macroeconomics and the world** | | | |
 | 7 | Macroeconomics and policy | [notes](Economics-Macroeconomics) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/macroeconomics.txt) |
 | 8 | International trade and exchange rates | [notes](Economics-Trade) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/trade.txt) |
 | 9 | Development, population and poverty | [notes](Economics-Development) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ECQ/anki/development.txt) |

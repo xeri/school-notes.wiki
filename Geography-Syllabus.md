@@ -68,30 +68,37 @@ Flashcards: [anki/](https://github.com/xeri/school-notes/tree/main/T4-GEQ/anki):
 | 00 | Named models, processes and solutions: the index | [notes](Geography-Models-Index) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/models-overlaps.txt) |
 | 00 | How the topics overlap, and where to keep them apart | [notes](Geography-Overlaps) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/models-overlaps.txt) |
 | **Theme 1: Natural Environment** | | | |
+| *Landforms and processes* | | | |
 | 20 | The geomorphic cycle and plate tectonics | [notes](Geography-Tectonics) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/tectonics.txt) |
 | 21 | Weathering, mass movement and wind | [notes](Geography-Weathering) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/weathering.txt) |
 | 22 | Glaciation | [notes](Geography-Glaciation) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/glaciation.txt) |
 | 23 | Rivers: drainage basins, processes and landforms | [notes](Geography-Rivers) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/rivers.txt) |
 | 24 | Rivers: flooding, management and fieldwork | [notes](Geography-River-Flooding) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/river-flooding.txt) |
 | 25 | Coasts | [notes](Geography-Coasts) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/coasts.txt) |
+| *Weather and climate* | | | |
 | 26 | Weather | [notes](Geography-Weather) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/weather.txt) |
 | 27 | Climate and global circulation | [notes](Geography-Climate) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/climate.txt) |
+| *Ecosystems* | | | |
 | 28 | Ecosystems: tropical rainforest and hot desert | [notes](Geography-Ecosystems) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/ecosystems.txt) |
 | **Theme 2: Population and Settlement** | | | |
+| *Population* | | | |
 | 01 | Population growth and change | [notes](Geography-Population-Growth) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/population-growth.txt) |
 | 02 | Population structure and policies | [notes](Geography-Population-Structure) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/population-structure.txt) |
 | 03 | Migration | [notes](Geography-Migration) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/migration.txt) |
 | 04 | Population density and distribution | [notes](Geography-Population-Density) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/population-density.txt) |
+| *Settlement and urban areas* | | | |
 | 05 | Settlement and service provision | [notes](Geography-Settlement-Services) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/settlement-services.txt) |
 | 06 | Urban land use and models (HICs) | [notes](Geography-Urban-Land-Use) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/urban-land-use.txt) |
 | 07 | Urban change and issues in HICs | [notes](Geography-Urban-Change-Hics) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/urban-change-hics.txt) |
 | 08 | Urbanisation in LICs and MICs | [notes](Geography-Urbanisation-Lics) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/urbanisation-lics.txt) |
 | **Theme 3: Development and the use of resources** | | | |
+| *Development and the economy* | | | |
 | 40 | Development and inequality | [notes](Geography-Development) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/development.txt) |
 | 41 | Sectors, economic transition and globalisation | [notes](Geography-Globalisation) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/globalisation.txt) |
 | 42 | Farming and food shortages | [notes](Geography-Farming) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/farming.txt) |
 | 43 | Manufacturing industry: VW Wolfsburg | [notes](Geography-Manufacturing) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/manufacturing.txt) |
 | 44 | Tourism: Vietnam | [notes](Geography-Tourism) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/tourism.txt) |
+| *Resources and the environment* | | | |
 | 45 | Energy resources | [notes](Geography-Energy) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/energy.txt) |
 | 46 | Global warming and climate change | [notes](Geography-Global-Warming) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/global-warming.txt) |
 | 47 | Water and the environmental risks of development | [notes](Geography-Environmental-Risks) | [deck](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/environmental-risks.txt) |
@@ -165,7 +172,7 @@ The pages are grouped by the specification's own theme numbers: **Theme 1 is the
 
 **2.4 Population issues and policies** ([Population structure and policies](Geography-Population-Structure))
 - Describe and evaluate population policies aimed at high rates of natural increase and at ageing populations.
-- *Named examples:* a country with a high rate of natural increase (Niger, with Bangladesh and China's one-child policy); a country with an ageing population (Japan, with Italy and Germany).
+- *Named examples:* a country with a high rate of natural increase (The Gambia, with Bangladesh and China's one-child policy); a country with an ageing population (Japan, with Italy and Germany).
 
 **2.5 Reasons for migration** ([Migration](Geography-Migration))
 - Explain and give reasons for international migration, distinguishing voluntary, forced and economic movement.

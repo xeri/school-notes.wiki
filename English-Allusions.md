@@ -584,4 +584,4 @@ For the technique side of the paragraph and the worked 2025 models, see [the unf
 
 ---
 
-[← English syllabus](English-Syllabus) · [← Writing and argument](English-Writing)
+[← English syllabus](English-Syllabus) · [← Unfamiliar texts](English-Unfamiliar-Texts) · [Othello →](English-Othello)

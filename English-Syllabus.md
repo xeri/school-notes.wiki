@@ -18,16 +18,21 @@ Flashcards: [anki/](https://github.com/xeri/school-notes/tree/main/T4-ENQ/anki) 
 
 | # | Topic | Notes | Cards |
 |---|---|---|---|
-| 1 | Paper 1 unfamiliar texts | [notes](English-Unfamiliar-Texts) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/unfamiliar-texts.txt) |
-| 2 | Paper 3 Othello | [notes](English-Othello) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/othello.txt) |
-| 3 | Paper 4 film analysis | [notes](English-Film) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/film.txt) |
-| 4 | Writing and argument | [notes](English-Writing) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/writing.txt) |
-| 5 | Biblical and mythical allusions (Paper 1) | [notes](English-Allusions) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/allusions.txt) |
+| **Start here** | | | |
 | 6 | Study guide: priority order and method | [notes](English-Study-Guide) | — |
+| **Paper 1: unfamiliar texts** | | | |
+| 1 | Paper 1 unfamiliar texts | [notes](English-Unfamiliar-Texts) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/unfamiliar-texts.txt) |
+| 5 | Biblical and mythical allusions (Paper 1) | [notes](English-Allusions) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/allusions.txt) |
+| **Paper 3: Othello** | | | |
+| 2 | Paper 3 Othello | [notes](English-Othello) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/othello.txt) |
 | 7 | Othello quote bank and essay plans (Paper 3) | [notes](English-Othello-Quotes) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/quotes.txt) |
 | 8 | Othello key scenes, beat by beat (Paper 3) | [notes](English-Othello-Scenes) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/quotes.txt) |
+| **Paper 4: film** | | | |
+| 3 | Paper 4 film analysis | [notes](English-Film) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/film.txt) |
 | 9 | Film story, dialogue and plans (Paper 4) | [notes](English-Film-Story) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/quotes.txt) |
+| **All papers** | | | |
 | 10 | Authors and context (Papers 3 and 4) | [notes](English-Context) | — |
+| 4 | Writing and argument | [notes](English-Writing) | [deck](https://github.com/xeri/school-notes/blob/main/T4-ENQ/anki/writing.txt) |
 
 Topic 4 is assessed in all three papers, through the organisation and expression criteria on every paper and the response-to-question criterion on Papers 3 and 4.
 

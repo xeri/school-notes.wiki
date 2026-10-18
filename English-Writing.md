@@ -203,4 +203,4 @@ If you run out of time mid-paragraph, stop and write the conclusion. A complete 
 
 ---
 
-[← English syllabus](English-Syllabus) · [← Film analysis](English-Film) · [Biblical and mythical allusions →](English-Allusions)
+[← English syllabus](English-Syllabus) · [← Film analysis](English-Film)

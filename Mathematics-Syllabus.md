@@ -34,15 +34,20 @@ Flashcards: [anki/](https://github.com/xeri/school-notes/tree/main/T4-MAQ/anki) 
 
 | # | Topic | Codes | Notes | Cards |
 |---|---|---|---|---|
+| **Start here** | | | | |
+| — | Study guide: exam timing and priority order | — | [notes](Mathematics-Study-Guide) | — |
 | 0a | Exam errors: the small mistakes that cost marks | — | [notes](Mathematics-Exam-Errors) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/exam-errors.txt) |
 | 0b | Big ideas: how the whole course fits together | — | [notes](Mathematics-Big-Ideas) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/exam-errors.txt) |
+| **Number and algebra** | | | | |
 | 1 | Number | E1 | [notes](Mathematics-Number) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/number.txt) |
 | 2 | Algebra | E2.1–2.8, 2.12 | [notes](Mathematics-Algebra) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/algebra.txt) |
 | 3 | Coordinate geometry and graphs | E2.6, E2.9–2.11, E5 | [notes](Mathematics-Graphs) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/graphs.txt) |
+| **Geometry and measurement** | | | | |
 | 4 | Geometry | E3 | [notes](Mathematics-Geometry) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/geometry.txt) |
 | 5 | Trigonometry | E6 | [notes](Mathematics-Trigonometry) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/trigonometry.txt) |
 | 6 | Mensuration (Measurement) | E4 | [notes](Mathematics-Mensuration) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/mensuration.txt) |
 | 7 | Vectors, transformations and matrices | E7 | [notes](Mathematics-Vectors-Matrices) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/vectors-matrices.txt) |
+| **Statistics and calculus** | | | | |
 | 8 | Statistics and probability | E8, E9 | [notes](Mathematics-Statistics) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/statistics.txt) |
 | 9 | Calculus | — (see section 9) | [notes](Mathematics-Calculus) | [deck](https://github.com/xeri/school-notes/blob/main/T4-MAQ/anki/calculus.txt) |
 

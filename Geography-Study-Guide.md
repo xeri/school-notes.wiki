@@ -111,10 +111,10 @@ Wednesday 4 November, 9 am. Three hours, 130 marks.
 | ☐ | Settlement and services | B | 2 | [notes](Geography-Settlement-Services) | [05](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/settlement-services.txt) |
 | ☐ | Global warming | C | 2 | [notes](Geography-Global-Warming) | [46](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/global-warming.txt) |
 | ☐ | Energy | C | 2 | [notes](Geography-Energy) | [45](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/energy.txt) |
+| ☐ | Farming: NZ dairy (primary) and food shortages | C | 2 | [notes](Geography-Farming) | [42](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/farming.txt) |
 | ☐ | Manufacturing (VW Wolfsburg) | C | 2 | [notes](Geography-Manufacturing) | [43](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/manufacturing.txt) |
 | ☐ | Tourism (Vietnam) | C | 2 | [notes](Geography-Tourism) | [44](https://github.com/xeri/school-notes/blob/main/T4-GEQ/anki/tourism.txt) |
 | ☐ | Ecosystems | A | 3 | [notes](Geography-Ecosystems) | practise |
-| ☐ | Farming and food shortages | C | 3 | [notes](Geography-Farming) | practise |
 | ☐ | Water and environmental risks | C | 3 | [notes](Geography-Environmental-Risks) | practise |
 | ☐ | Population density | B | 3 | [notes](Geography-Population-Density) | practise |
 | ☐ | Map skills | A–C | 3 | [notes](Geography-Map-Skills) | practise |
